@@ -250,7 +250,7 @@ def main() -> int:
     canais = json.loads((BASE / "canais.json").read_text(encoding="utf-8"))
     state = json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {}
     if not a.dry_run and a.modo != "facebook" and not os.environ.get("TELEGRAM_BOT_TOKEN"):
-        print("Falta TELEGRAM_BOT_TOKEN"); return 1
+        print("Falta TELEGRAM_BOT_TOKEN nos Secrets do repositório: nada foi postado."); return 0
 
     if a.modo == "ofertas":
         modo_ofertas(canais, state, a)
