@@ -1,0 +1,277 @@
+"""Robô dos 10 canais Achados em Oferta (Telegram + páginas do Facebook).
+
+Modos (um por execução):
+  --modo ofertas    a cada 30 min: para cada canal, busca um achado novo na API de afiliados da Shopee
+                    (palavras-chave do nicho, mais vendidos, nota boa, sem repetir), gera o link de afiliado
+                    com Sub ID <nicho>/telegram e publica no canal. Sem credenciais da Shopee, usa filas/<slug>.csv.
+  --modo facebook   4x por dia: pega o achado mais recente de cada canal que ainda não foi ao Facebook e
+                    AGENDA um post simples (texto + link + hashtags) na página do nicho, no próximo horário
+                    (06h, 12h, 18h ou 21h de Brasília). Link com Sub ID <nicho>/facebook.
+  --modo bom_dia | boa_noite   mensagem da persona.
+
+Variáveis de ambiente (GitHub Secrets):
+  TELEGRAM_BOT_TOKEN   token do @BotFather (bot admin dos 10 canais)
+  SHOPEE_APP_ID, SHOPEE_SECRET   credenciais da Open API de afiliados da Shopee
+  FB_PAGES             JSON {"futebol": {"id": "...", "token": "..."}, ...} gerado por fb_tokens.py
+
+Teste local:  python bot_canais.py --modo ofertas --dry-run [--so futebol]
+              python bot_canais.py --modo facebook --dry-run
+"""
+from __future__ import annotations
+
+import argparse, csv, html, json, os, random, sys
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+import requests
+
+from shopee import MAIOR_COMISSAO, MAIS_VENDIDOS, Shopee, para_item
+
+BASE = Path(__file__).resolve().parent
+STATE = BASE / "state.json"
+HIST = BASE / "historico"
+BRT = timezone(timedelta(hours=-3))
+LINKS_OK = ("https://s.shopee.com.br/", "https://shope.ee/", "https://meli.la/", "https://mercadolivre.com/sec/")
+ABERTURAS = ["ACHADO DO DIA", "OLHA ESSE PREÇO", "CORRE QUE ACABA", "SEPAREI PRA VOCÊS", "OFERTA CONFERIDA", "TÁ BARATINHO"]
+SLOTS_FB = [6, 12, 18, 21]          # horários dos posts no Facebook (Brasília)
+NOTA_MIN, VENDAS_MIN = 4.5, 30      # filtro de qualidade dos achados da API
+SEM_REPETIR = 400                   # quantos itens recentes por canal nunca repetem
+
+
+# ---------- histórico ----------
+def hist_ler(slug: str) -> list[dict]:
+    p = HIST / f"{slug}.json"
+    return json.loads(p.read_text(encoding="utf-8")) if p.exists() else []
+
+
+def hist_salvar(slug: str, h: list[dict]) -> None:
+    HIST.mkdir(exist_ok=True)
+    (HIST / f"{slug}.json").write_text(json.dumps(h[-SEM_REPETIR:], ensure_ascii=False, indent=0), encoding="utf-8")
+
+
+# ---------- escolha do achado ----------
+def bloqueado(c: dict, nome: str) -> bool:
+    n = nome.lower()
+    return any(b in n for b in c.get("bloqueio", []))
+
+
+def achado_shopee(sp: Shopee, c: dict, state: dict, hist: list[dict]) -> dict | None:
+    """Tenta até 4 palavras-chave do nicho (em rodízio) e devolve o melhor item ainda não postado."""
+    vistos = {h.get("item_id") for h in hist}
+    termos = c.get("kws", []) + c.get("itens", [])
+    if not termos:
+        return None
+    k0 = state.get(f"kw_{c['slug']}", 0)
+    for t in range(4):
+        termo = termos[(k0 + t) % len(termos)]
+        ordem = MAIS_VENDIDOS if (k0 + t) % 3 else MAIOR_COMISSAO
+        try:
+            nos = sp.buscar(termo, ordem=ordem, pagina=random.randint(1, 3), limite=30)
+        except Exception as e:
+            print(f"[{c['slug']}] Shopee erro em '{termo}': {e}")
+            continue
+        cands = [para_item(n) for n in nos]
+        cands = [i for i in cands if i["item_id"] not in vistos and i["nome"] and i["url_produto"]
+                 and i["nota"] >= NOTA_MIN and i["vendas"] >= VENDAS_MIN and not bloqueado(c, i["nome"])]
+        if cands:
+            # prioriza desconto, depois vendas e comissão
+            cands.sort(key=lambda i: (i["desconto"] >= 10, i["vendas"] * (1 + i["comissao"])), reverse=True)
+            it = random.choice(cands[:3])
+            it["termo"] = termo
+            state[f"kw_{c['slug']}"] = k0 + t + 1
+            return it
+    state[f"kw_{c['slug']}"] = k0 + 4
+    return None
+
+
+def achado_fila(c: dict, state: dict) -> dict | None:
+    p = BASE / "filas" / f"{c['slug']}.csv"
+    if not p.exists():
+        return None
+    with p.open(encoding="utf-8-sig", newline="") as f:
+        fila = [r for r in csv.DictReader(f) if (r.get("link") or "").strip().startswith(LINKS_OK)
+                and not bloqueado(c, r.get("nome", ""))]
+    if not fila:
+        return None
+    pos = state.get(c["slug"], 0) % len(fila)
+    state[c["slug"]] = pos + 1
+    it = dict(fila[pos])
+    it["item_id"] = "csv:" + it["link"].strip()
+    it["url_produto"] = ""
+    return it
+
+
+# ---------- textos ----------
+def linhas_preco(it: dict, esc=html.escape, html_ok=True) -> list[str]:
+    out = []
+    de, por = (it.get("preco_de") or "").strip(), (it.get("preco") or "").strip()
+    if de and por:
+        out.append(f"De: <s>R$ {esc(de)}</s>" if html_ok else f"De R$ {de}")
+    if por:
+        out.append(f"<b>POR: R$ {esc(por)}</b> ✅" if html_ok else f"Por R$ {por} ✅")
+    if (it.get("cupom") or "").strip():
+        out.append(f"🎟️ Use o cupom <b>{esc(it['cupom'].strip())}</b>" if html_ok else f"🎟️ Cupom: {it['cupom'].strip()}")
+    return out
+
+
+def legenda_tg(c: dict, it: dict, link: str) -> str:
+    linhas = [f"<b>{random.choice(ABERTURAS)}</b> {c['emoji']}", "", html.escape(it["nome"]), ""]
+    linhas += linhas_preco(it)
+    linhas += ["", f"🛒 Compre aqui: {html.escape(link)}", "",
+               f"<i>{html.escape(random.choice(c['falas']))}</i>", "<i>Preço e estoque podem mudar a qualquer momento.</i>"]
+    return "\n".join(linhas)
+
+
+def texto_fb(c: dict, it: dict, link: str) -> str:
+    linhas = [f"{c['emoji']} {it['nome']}", ""] + linhas_preco(it, esc=str, html_ok=False)
+    linhas += ["", f"🛒 Compre aqui: {link}"]
+    if c.get("wa_grupo"):
+        linhas.append(f"📲 Mais ofertas no grupo VIP do WhatsApp: {c['wa_grupo']}")
+    linhas += ["", "Preço e estoque podem mudar. Link de afiliado: você paga o mesmo preço.", "", c.get("hashtags", "")]
+    return "\n".join(linhas).strip()
+
+
+# ---------- APIs ----------
+def tg(token: str, metodo: str, **dados):
+    r = requests.post(f"https://api.telegram.org/bot{token}/{metodo}", json=dados, timeout=30)
+    if not r.ok:
+        raise RuntimeError(f"{metodo}: {r.status_code} {r.text[:300]}")
+    return r.json()
+
+
+def fb_post(page: dict, msg: str, link: str, quando: datetime | None) -> str:
+    dados = {"message": msg, "link": link, "access_token": page["token"]}
+    if quando:
+        dados.update(published="false", scheduled_publish_time=str(int(quando.timestamp())))
+    r = requests.post(f"https://graph.facebook.com/v21.0/{page['id']}/feed", data=dados, timeout=30)
+    if not r.ok:
+        raise RuntimeError(f"facebook: {r.status_code} {r.text[:300]}")
+    return r.json().get("id", "")
+
+
+# ---------- modos ----------
+def modo_ofertas(canais, state, a) -> None:
+    token = os.environ.get("TELEGRAM_BOT_TOKEN", "")
+    sp = Shopee()
+    print("Fonte:", "API Shopee" if sp.ok else "filas CSV (sem SHOPEE_APP_ID/SHOPEE_SECRET)")
+    hora = datetime.now(BRT).hour
+    silencioso = hora >= 22 or hora < 8
+    for c in canais:
+        if a.so and c["slug"] != a.so:
+            continue
+        hist = hist_ler(c["slug"])
+        it = achado_shopee(sp, c, state, hist) if sp.ok else None
+        if not it:
+            it = achado_fila(c, state)
+        if not it:
+            print(f"[{c['slug']}] nenhum achado disponível"); continue
+        link = (it.get("link") or "").strip()
+        if it.get("url_produto") and sp.ok:
+            try:
+                link = sp.link_curto(it["url_produto"], [c["slug"], "telegram"])
+            except Exception as e:
+                print(f"[{c['slug']}] erro no link curto: {e}"); continue
+        cap = legenda_tg(c, it, link)
+        print(f"[{c['slug']}] {it['nome'][:70]} | R$ {it.get('preco')} | {link}")
+        if a.dry_run:
+            continue
+        botao = {"inline_keyboard": [[{"text": "🛒 Ver oferta", "url": link}]]}
+        try:
+            if (it.get("imagem") or "").startswith("http"):
+                tg(token, "sendPhoto", chat_id=c["chat_id"], photo=it["imagem"], caption=cap, parse_mode="HTML",
+                   reply_markup=botao, disable_notification=silencioso)
+            else:
+                tg(token, "sendMessage", chat_id=c["chat_id"], text=cap, parse_mode="HTML", reply_markup=botao,
+                   link_preview_options={"url": link, "prefer_large_media": True, "show_above_text": True},
+                   disable_notification=silencioso)
+        except Exception as e:  # um canal com erro não derruba os outros
+            print(f"[{c['slug']}] ERRO Telegram {e}"); continue
+        hist.append({"ts": datetime.now(BRT).isoformat(timespec="minutes"), "item_id": it["item_id"],
+                     "nome": it["nome"], "preco": it.get("preco", ""), "preco_de": it.get("preco_de", ""),
+                     "cupom": it.get("cupom", ""), "imagem": it.get("imagem", ""), "link_tg": link,
+                     "url_produto": it.get("url_produto", ""), "fb": False})
+        hist_salvar(c["slug"], hist)
+
+
+def proximo_slot(agora: datetime) -> datetime:
+    for h in SLOTS_FB:
+        s = agora.replace(hour=h, minute=0, second=0, microsecond=0)
+        if s > agora + timedelta(minutes=11):
+            return s
+    return (agora + timedelta(days=1)).replace(hour=SLOTS_FB[0], minute=0, second=0, microsecond=0)
+
+
+def modo_facebook(canais, state, a) -> None:
+    pages = json.loads(os.environ.get("FB_PAGES") or "{}")
+    sp = Shopee()
+    agora = datetime.now(BRT)
+    slot = proximo_slot(agora)
+    print("Agendando para", slot.strftime("%d/%m %H:%M"))
+    for c in canais:
+        if a.so and c["slug"] != a.so:
+            continue
+        page = pages.get(c["slug"])
+        if not page and not a.dry_run:
+            print(f"[{c['slug']}] sem página do Facebook configurada (FB_PAGES)"); continue
+        hist = hist_ler(c["slug"])
+        limite = (agora - timedelta(hours=24)).isoformat(timespec="minutes")
+        livres = [h for h in hist if not h.get("fb") and h["ts"] >= limite]
+        if not livres:
+            print(f"[{c['slug']}] nenhum achado recente para o Facebook"); continue
+        h = livres[-1]
+        link = h["link_tg"]
+        if h.get("url_produto") and sp.ok:
+            try:
+                link = sp.link_curto(h["url_produto"], [c["slug"], "facebook"])
+            except Exception as e:
+                print(f"[{c['slug']}] erro no link curto, usando o do Telegram: {e}")
+        msg = texto_fb(c, h, link)
+        print(f"[{c['slug']}] {h['nome'][:70]} -> {link}")
+        if a.dry_run:
+            print("   " + msg.replace("\n", " | ")[:300]); continue
+        try:
+            pid = fb_post(page, msg, link, slot)
+            h["fb"] = slot.isoformat(timespec="minutes")
+            print(f"[{c['slug']}] agendado ({pid})")
+        except Exception as e:
+            print(f"[{c['slug']}] ERRO {e}"); continue
+        hist_salvar(c["slug"], hist)
+
+
+def main() -> int:
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8")
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--modo", choices=["ofertas", "facebook", "bom_dia", "boa_noite"], default="ofertas")
+    ap.add_argument("--so", help="slug de um canal só")
+    ap.add_argument("--dry-run", action="store_true")
+    a = ap.parse_args()
+
+    canais = json.loads((BASE / "canais.json").read_text(encoding="utf-8"))
+    state = json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {}
+    if not a.dry_run and a.modo != "facebook" and not os.environ.get("TELEGRAM_BOT_TOKEN"):
+        print("Falta TELEGRAM_BOT_TOKEN"); return 1
+
+    if a.modo == "ofertas":
+        modo_ofertas(canais, state, a)
+    elif a.modo == "facebook":
+        modo_facebook(canais, state, a)
+    else:
+        token = os.environ.get("TELEGRAM_BOT_TOKEN", "")
+        for c in canais:
+            if a.so and c["slug"] != a.so:
+                continue
+            txt = c["saudacao"] + " As ofertas de hoje já vão começar." if a.modo == "bom_dia" else c["boa_noite"]
+            print(f"[{c['slug']}] {txt}")
+            if not a.dry_run:
+                try:
+                    tg(token, "sendMessage", chat_id=c["chat_id"], text=txt)
+                except Exception as e:
+                    print(f"[{c['slug']}] ERRO {e}")
+    if not a.dry_run:
+        STATE.write_text(json.dumps(state, indent=1), encoding="utf-8")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

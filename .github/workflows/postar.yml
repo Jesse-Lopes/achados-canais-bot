@@ -1,0 +1,53 @@
+name: Postar nos 10 canais e páginas
+on:
+  schedule:
+    # Horários em UTC (Brasília + 3h)
+    - cron: "0,30 * * * *"        # a cada 30 min: 1 achado novo da Shopee em cada um dos 10 canais
+    - cron: "5 11 * * *"          # 08:05 bom dia
+    - cron: "5 1 * * *"           # 22:05 boa noite
+    - cron: "0 8,14,20,23 * * *"  # 05h, 11h, 17h, 20h: agenda no Facebook os posts das 06h, 12h, 18h e 21h
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "ofertas | facebook | bom_dia | boa_noite"
+        default: "ofertas"
+concurrency:
+  group: robo
+  cancel-in-progress: false
+jobs:
+  postar:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Escolher modo
+        id: m
+        run: |
+          M="${{ github.event.inputs.modo }}"
+          if [ -z "$M" ]; then
+            case "${{ github.event.schedule }}" in
+              "5 11 * * *") M=bom_dia ;;
+              "5 1 * * *")  M=boa_noite ;;
+              "0 8,14,20,23 * * *") M=facebook ;;
+              *) M=ofertas ;;
+            esac
+          fi
+          echo "modo=$M" >> "$GITHUB_OUTPUT"
+      - run: python bot_canais.py --modo ${{ steps.m.outputs.modo }}
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID }}
+          SHOPEE_SECRET: ${{ secrets.SHOPEE_SECRET }}
+          FB_PAGES: ${{ secrets.FB_PAGES }}
+      - name: Salvar estado e histórico
+        run: |
+          git config user.name "robo"
+          git config user.email "robo@users.noreply.github.com"
+          git add state.json historico/ 2>/dev/null || true
+          git commit -m "estado ${{ steps.m.outputs.modo }}" || exit 0
+          for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done
