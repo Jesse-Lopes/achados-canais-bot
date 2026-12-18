@@ -17,6 +17,7 @@ W, H = 1080, 1350
 LARANJA = (255, 82, 10)
 BRANCO = (255, 255, 255)
 CINZA = (170, 170, 170)
+CLARO = (255, 226, 208)  # texto secundário sobre o laranja
 FUNDO_1, FUNDO_2 = (28, 28, 30), (10, 10, 12)
 PERFIL = "@jl_achadosemoferta"
 CHAMADAS = [  # (linha pequena, linha grande)
@@ -77,10 +78,10 @@ def gerar(c: dict, it: dict, destino: Path) -> Path | None:
         return None
 
     # fundo escuro liso com um brilho laranja suave atrás do produto
-    img = Image.new("RGB", (W, H), FUNDO_1)
+    img = Image.new("RGB", (W, H), LARANJA)
     cx, cy = W // 2, 610
     glow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    ImageDraw.Draw(glow).ellipse([cx - 420, cy - 420, cx + 420, cy + 420], fill=LARANJA + (55,))
+    ImageDraw.Draw(glow).ellipse([cx - 420, cy - 420, cx + 420, cy + 420], fill=(255, 140, 70, 120))
     glow = glow.filter(ImageFilter.GaussianBlur(120))
     img.paste(glow, (0, 0), glow)
     d = ImageDraw.Draw(img)
@@ -91,11 +92,12 @@ def gerar(c: dict, it: dict, destino: Path) -> Path | None:
         lg = ImageOps.fit(Image.open(logo_p).convert("RGB"), (64, 64))
         m = Image.new("L", (64, 64), 0)
         ImageDraw.Draw(m).rounded_rectangle([0, 0, 63, 63], radius=16, fill=255)
+        ImageDraw.Draw(img).rounded_rectangle([66, 60, 137, 131], radius=19, fill=BRANCO)
         img.paste(lg, (70, 64), m)
     d.text((152, 80), "ACHADOS EM OFERTA", font=fonte(28), fill=BRANCO)
     nicho = c.get("titulo", c["slug"]).upper()
     fn = fonte(24, False)
-    d.text((W - 70 - d.textlength(nicho, font=fn), 84), nicho, font=fn, fill=LARANJA)
+    d.text((W - 70 - d.textlength(nicho, font=fn), 84), nicho, font=fn, fill=CLARO)
 
     # produto: cartão branco grande e centralizado
     card = 760
@@ -106,7 +108,7 @@ def gerar(c: dict, it: dict, destino: Path) -> Path | None:
     m = Image.new("L", (card, card), 0)
     ImageDraw.Draw(m).rounded_rectangle([0, 0, card - 1, card - 1], radius=40, fill=255)
     sombra = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    ImageDraw.Draw(sombra).rounded_rectangle([cxp, cyp + 24, cxp + card, cyp + card + 24], radius=40, fill=(0, 0, 0, 150))
+    ImageDraw.Draw(sombra).rounded_rectangle([cxp, cyp + 24, cxp + card, cyp + card + 24], radius=40, fill=(120, 30, 0, 110))
     sombra = sombra.filter(ImageFilter.GaussianBlur(24))
     img.paste(sombra, (0, 0), sombra)
     img.paste(painel, (cxp, cyp), m)
@@ -125,11 +127,11 @@ def gerar(c: dict, it: dict, destino: Path) -> Path | None:
     t = f"{l1} {l2}"
     lw = d.textlength(t, font=fc) + 80
     py = H - 150
-    d.rounded_rectangle([(W - lw) / 2, py, (W + lw) / 2, py + 72], radius=36, fill=LARANJA)
-    d.text(((W - d.textlength(t, font=fc)) / 2, py + 19), t, font=fc, fill=BRANCO)
+    d.rounded_rectangle([(W - lw) / 2, py, (W + lw) / 2, py + 72], radius=36, fill=BRANCO)
+    d.text(((W - d.textlength(t, font=fc)) / 2, py + 19), t, font=fc, fill=LARANJA)
     t2 = "Link na bio  •  canal grátis no Telegram"
     f2 = fonte(24, False)
-    d.text(((W - d.textlength(t2, font=f2)) / 2, H - 58), t2, font=f2, fill=CINZA)
+    d.text(((W - d.textlength(t2, font=f2)) / 2, H - 58), t2, font=f2, fill=CLARO)
 
     destino.parent.mkdir(parents=True, exist_ok=True)
     img.save(destino, "JPEG", quality=90)
