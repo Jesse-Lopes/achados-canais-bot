@@ -19,7 +19,7 @@ Teste local:  python bot_canais.py --modo ofertas --dry-run [--so futebol]
 """
 from __future__ import annotations
 
-import argparse, csv, html, json, os, random, sys
+import argparse, csv, html, json, os, random, re, sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -102,9 +102,17 @@ def achado_fila(c: dict, state: dict) -> dict | None:
 
 
 # ---------- textos ----------
+PRECO_OK = re.compile(r"^\d{1,3}(\.\d{3})*,\d{2}$")  # só preço exato, ex.: 1.299,90 (nada de "1,3mil")
+
+
 def linhas_preco(it: dict, esc=html.escape, html_ok=True) -> list[str]:
     out = []
     de, por = (it.get("preco_de") or "").strip(), (it.get("preco") or "").strip()
+    if not PRECO_OK.match(por):
+        de, por = "", ""
+        out.append("💰 Confira o preço atualizado no link")
+    elif not PRECO_OK.match(de):
+        de = ""
     if de and por:
         out.append(f"De: <s>R$ {esc(de)}</s>" if html_ok else f"De R$ {de}")
     if por:
