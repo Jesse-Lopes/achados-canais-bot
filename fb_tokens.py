@@ -58,6 +58,17 @@ def main() -> int:
                 pages[slug] = {"id": p["id"], "token": p["access_token"]}
                 print(f"{slug:12} {p['name']}")
         url, params = d.get("paging", {}).get("next"), None
+    if "_instagram" not in pages:  # página ligada ao Instagram pode pertencer a um portfólio empresarial
+        r = requests.get("https://graph.facebook.com/v21.0/me/businesses", timeout=30, params={
+            "access_token": tok,
+            "fields": "name,owned_pages{name,access_token,instagram_business_account{id,username}}"})
+        if r.ok:
+            for b in r.json().get("data", []):
+                for p in (b.get("owned_pages") or {}).get("data", []):
+                    iga = p.get("instagram_business_account") or {}
+                    if iga.get("username", "").lower() == IG_PERFIL and p.get("access_token"):
+                        pages["_instagram"] = {"id": iga["id"], "token": p["access_token"]}
+                        print(f"instagram    @{iga['username']} (página {p['name']}, portfólio {b['name']})")
     if "_instagram" not in pages:
         print(f"ATENÇÃO: @{IG_PERFIL} não apareceu. Ele precisa ser conta profissional ligada a uma das páginas "
               "autorizadas, e o token precisa das permissões instagram_basic e instagram_content_publish.")
