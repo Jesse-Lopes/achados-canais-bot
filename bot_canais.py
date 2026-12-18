@@ -300,7 +300,7 @@ def modo_instagram_preparar(canais, a) -> None:
     from imagem import gerar
     if not a.dry_run and "_instagram" not in json.loads(os.environ.get("FB_PAGES") or "{}"):
         print("Instagram ainda não conectado (FB_PAGES sem _instagram): nada a preparar.")
-        PEND_IG.write_text("[]", encoding="utf-8"); return
+        return
     agora = datetime.now(BRT)
     slot = slot_atual(agora) or agora.replace(minute=0, second=0, microsecond=0)
     chave = slot.isoformat(timespec="minutes")
@@ -330,41 +330,68 @@ def modo_instagram_preparar(canais, a) -> None:
         h["ig"] = chave
         hist_salvar(c["slug"], hist)
         print(f"[{c['slug']}] arte pronta: {arq.name}")
-    PEND_IG.write_text(json.dumps(pend, ensure_ascii=False, indent=1), encoding="utf-8")
+    fila = json.loads(FILA_IG.read_text(encoding="utf-8")) if FILA_IG.exists() else []
+    FILA_IG.write_text(json.dumps(fila + pend, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"Instagram: {len(pend)} artes novas; fila com {len(fila) + len(pend)}.")
+
+
+FILA_IG = BASE / "fila_ig.json"
+IG_DIA = BASE / "ig_diario.json"
+IG_INICIO = (8, 30)   # primeiro post do dia
+IG_MAX_DIA = 10       # 1 a cada 30 min até bater 10 por dia
+
+
+def ig_publicar_um(ig: dict, p: dict, repo: str) -> bool:
+    import time
+    api = "https://graph.facebook.com/v21.0"
+    url = f"https://raw.githubusercontent.com/{repo}/main/{p['img']}"
+    r = requests.post(f"{api}/{ig['id']}/media", data={"image_url": url, "caption": p["legenda"],
+                                                      "access_token": ig["token"]}, timeout=60)
+    if not r.ok:
+        print(f"[{p['slug']}] ERRO ao criar mídia: {r.text[:300]}"); return False
+    cid = r.json()["id"]
+    for _ in range(12):  # espera o Instagram processar a imagem
+        st = requests.get(f"{api}/{cid}", params={"fields": "status_code", "access_token": ig["token"]}, timeout=30)
+        if st.ok and st.json().get("status_code") == "FINISHED":
+            break
+        time.sleep(5)
+    r = requests.post(f"{api}/{ig['id']}/media_publish", data={"creation_id": cid, "access_token": ig["token"]}, timeout=60)
+    print(f"[{p['slug']}] {'publicado' if r.ok else 'ERRO ' + r.text[:300]}")
+    return r.ok
 
 
 def modo_instagram_publicar(a) -> None:
-    import time
+    """Publica 1 post da fila por janela de 30 min, a partir das 8:30, até IG_MAX_DIA por dia."""
     pages = json.loads(os.environ.get("FB_PAGES") or "{}")
     ig = pages.get("_instagram")
     if not ig:
         print("Sem conta do Instagram em FB_PAGES (rode fb_tokens.py de novo)."); return
-    if not PEND_IG.exists():
-        print("Nada pendente."); return
-    pend = json.loads(PEND_IG.read_text(encoding="utf-8"))
+    agora = datetime.now(BRT)
+    if (agora.hour, agora.minute) < IG_INICIO:
+        print("Instagram: antes das 8:30, nada a publicar."); return
+    hoje = agora.strftime("%Y-%m-%d")
+    janela = agora.replace(minute=0 if agora.minute < 30 else 30, second=0, microsecond=0).isoformat(timespec="minutes")
+    dia = json.loads(IG_DIA.read_text(encoding="utf-8")) if IG_DIA.exists() else {}
+    if dia.get("data") != hoje:
+        dia = {"data": hoje, "n": 0, "janela": ""}
+    if dia["n"] >= IG_MAX_DIA:
+        print(f"Instagram: já foram {dia['n']} posts hoje."); return
+    if dia["janela"] == janela:
+        print("Instagram: já postei nesta janela de 30 min."); return
+    fila = json.loads(FILA_IG.read_text(encoding="utf-8")) if FILA_IG.exists() else []
+    if not fila:
+        print("Instagram: fila vazia."); return
+    p = fila[0]
+    if a.dry_run:
+        print(f"[{p['slug']}] (dry-run) publicaria {p['img']}"); return
     repo = os.environ.get("GITHUB_REPOSITORY", "Jesse-Lopes/achados-canais-bot")
-    api = "https://graph.facebook.com/v21.0"
-    for i, p in enumerate(pend):
-        url = f"https://raw.githubusercontent.com/{repo}/main/{p['img']}"
-        print(f"[{p['slug']}] {url}")
-        if a.dry_run:
-            continue
-        r = requests.post(f"{api}/{ig['id']}/media", data={"image_url": url, "caption": p["legenda"],
-                                                          "access_token": ig["token"]}, timeout=60)
-        if not r.ok:
-            print(f"[{p['slug']}] ERRO ao criar mídia: {r.text[:300]}"); continue
-        cid = r.json()["id"]
-        for _ in range(10):  # espera o Instagram processar a imagem
-            st = requests.get(f"{api}/{cid}", params={"fields": "status_code", "access_token": ig["token"]}, timeout=30)
-            if st.ok and st.json().get("status_code") == "FINISHED":
-                break
-            time.sleep(5)
-        r = requests.post(f"{api}/{ig['id']}/media_publish", data={"creation_id": cid, "access_token": ig["token"]},
-                          timeout=60)
-        print(f"[{p['slug']}] {'publicado' if r.ok else 'ERRO ' + r.text[:300]}")
-        if i < len(pend) - 1:
-            time.sleep(90)  # espaça os posts para não parecer spam
-    PEND_IG.unlink()
+    if ig_publicar_um(ig, p, repo):
+        fila.pop(0)
+        dia["n"] += 1
+        dia["janela"] = janela
+        FILA_IG.write_text(json.dumps(fila, ensure_ascii=False, indent=1), encoding="utf-8")
+        IG_DIA.write_text(json.dumps(dia, ensure_ascii=False), encoding="utf-8")
+        print(f"Instagram: {dia['n']}/{IG_MAX_DIA} hoje; {len(fila)} na fila.")
 
 
 def main() -> int:

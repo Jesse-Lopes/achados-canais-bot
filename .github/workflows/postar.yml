@@ -6,7 +6,8 @@ on:
     - cron: "5 11 * * *"          # 08:05 bom dia
     - cron: "5 1 * * *"           # 22:05 boa noite
     - cron: "0 8,14,20,23 * * *"  # 05h, 11h, 17h, 20h: agenda no Facebook os posts das 06h, 12h, 18h e 21h
-    - cron: "0 9,15,21,0 * * *"   # 06h, 12h, 18h, 21h: publica no Instagram @jl_achadosemoferta (todas as páginas)
+    - cron: "30 10 * * *"         # 07:30: monta a fila do dia do Instagram (1 arte por nicho)
+    # Instagram: cada execução de 30 em 30 min publica 1 post da fila, das 8:30 até 10 por dia
   workflow_dispatch:
     inputs:
       modo:
@@ -35,7 +36,7 @@ jobs:
               "5 11 * * *") M=bom_dia ;;
               "5 1 * * *")  M=boa_noite ;;
               "0 8,14,20,23 * * *") M=facebook ;;
-              "0 9,15,21,0 * * *") M=instagram ;;
+              "30 10 * * *") M=instagram ;;
               *) M=ofertas ;;
             esac
           fi
@@ -52,8 +53,8 @@ jobs:
           sleep 20
         env:
           FB_PAGES: ${{ secrets.FB_PAGES }}
-      - name: Instagram - publicar
-        if: steps.m.outputs.modo == 'instagram'
+      - name: Instagram - publicar 1 post da fila (8:30 em diante, até 10 por dia)
+        if: steps.m.outputs.modo == 'instagram' || steps.m.outputs.modo == 'ofertas'
         run: python -u bot_canais.py --modo instagram_publicar
         env:
           FB_PAGES: ${{ secrets.FB_PAGES }}
