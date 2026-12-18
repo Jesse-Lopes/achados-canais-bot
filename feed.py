@@ -39,7 +39,8 @@ GENERICOS = {("bola",), ("camera",), ("smart",), ("post",), ("protetor", "solar"
 BLOQ_EXTRA = {"barba": ["sobrancelha", "estilete", "depilacao", "feminin"],
               "futebol": ["academia", "muay", "kickboxing", "bicicleta", "maternidade", "tornozeleira"],
               "gospel": ["red bull", "f1 "], "catolico": ["body infantil"],
-              "pesca": ["piscina", "infantil"]}
+              "pesca": ["piscina", "infantil"],
+              "auto": ["papel higienico", "banheiro", "cozinha", "parede", "mesa"]}
 STOP = {"de", "da", "do", "das", "dos", "com", "para", "pra", "e", "em", "kit", "tamanho", "oficial", "unidade"}
 
 csv.field_size_limit(10_000_000)
