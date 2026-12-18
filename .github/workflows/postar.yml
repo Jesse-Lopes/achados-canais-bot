@@ -2,10 +2,10 @@ name: Postar nos 10 canais e páginas
 on:
   schedule:
     # Horários em UTC (Brasília + 3h)
-    - cron: "0,30 * * * *"        # a cada 30 min: 1 achado novo da Shopee em cada um dos 10 canais
+    - cron: "0 * * * *"           # de hora em hora: 1 achado em cada canal do Telegram + mesmo achado na página do Facebook
+    - cron: "30 * * * *"          # nos :30, só o Instagram (1 post da fila)
     - cron: "5 11 * * *"          # 08:05 bom dia
     - cron: "5 1 * * *"           # 22:05 boa noite
-    - cron: "0 8,14,20,23 * * *"  # 05h, 11h, 17h, 20h: agenda no Facebook os posts das 06h, 12h, 18h e 21h
     - cron: "30 10 * * *"         # 07:30: monta a fila do dia do Instagram (1 arte por nicho)
     # Instagram: cada execução de 30 em 30 min publica 1 post da fila, das 8:30 até 10 por dia
   workflow_dispatch:
@@ -35,7 +35,7 @@ jobs:
             case "${{ github.event.schedule }}" in
               "5 11 * * *") M=bom_dia ;;
               "5 1 * * *")  M=boa_noite ;;
-              "0 8,14,20,23 * * *") M=facebook ;;
+              "30 * * * *") M=instagram_so ;;
               "30 10 * * *") M=instagram ;;
               *) M=ofertas ;;
             esac
@@ -54,11 +54,11 @@ jobs:
         env:
           FB_PAGES: ${{ secrets.FB_PAGES }}
       - name: Instagram - publicar 1 post da fila (8:30 em diante, até 10 por dia)
-        if: steps.m.outputs.modo == 'instagram' || steps.m.outputs.modo == 'ofertas'
+        if: steps.m.outputs.modo == 'instagram' || steps.m.outputs.modo == 'ofertas' || steps.m.outputs.modo == 'instagram_so'
         run: python -u bot_canais.py --modo instagram_publicar
         env:
           FB_PAGES: ${{ secrets.FB_PAGES }}
-      - if: steps.m.outputs.modo != 'instagram'
+      - if: steps.m.outputs.modo != 'instagram' && steps.m.outputs.modo != 'instagram_so'
         run: python -u bot_canais.py --modo ${{ steps.m.outputs.modo }}
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}

@@ -159,7 +159,9 @@ def fb_post(page: dict, msg: str, link: str, quando: datetime | None) -> str:
 
 # ---------- modos ----------
 def modo_ofertas(canais, state, a) -> None:
+    """A cada execução (de hora em hora): 1 achado em cada canal do Telegram e o MESMO achado na página do Facebook."""
     token = os.environ.get("TELEGRAM_BOT_TOKEN", "")
+    pages = json.loads(os.environ.get("FB_PAGES") or "{}")
     sp = Shopee()
     print("Fonte:", "API Shopee" if sp.ok else "filas CSV (sem SHOPEE_APP_ID/SHOPEE_SECRET)")
     hora = datetime.now(BRT).hour
@@ -194,10 +196,25 @@ def modo_ofertas(canais, state, a) -> None:
                    disable_notification=silencioso)
         except Exception as e:  # um canal com erro não derruba os outros
             print(f"[{c['slug']}] ERRO Telegram {e}"); continue
-        hist.append({"ts": datetime.now(BRT).isoformat(timespec="minutes"), "item_id": it["item_id"],
-                     "nome": it["nome"], "preco": it.get("preco", ""), "preco_de": it.get("preco_de", ""),
-                     "cupom": it.get("cupom", ""), "imagem": it.get("imagem", ""), "link_tg": link,
-                     "url_produto": it.get("url_produto", ""), "fb": False})
+        h = {"ts": datetime.now(BRT).isoformat(timespec="minutes"), "item_id": it["item_id"],
+             "nome": it["nome"], "preco": it.get("preco", ""), "preco_de": it.get("preco_de", ""),
+             "cupom": it.get("cupom", ""), "imagem": it.get("imagem", ""), "link_tg": link,
+             "url_produto": it.get("url_produto", ""), "fb": False}
+        page = pages.get(c["slug"])
+        if page:  # mesmo achado na página do Facebook, publicado na hora
+            link_fb = link
+            if it.get("url_produto") and sp.ok:
+                try:
+                    link_fb = sp.link_curto(it["url_produto"], [c["slug"], "facebook"])
+                except Exception as e:
+                    print(f"[{c['slug']}] erro no link curto do Facebook, usando o do Telegram: {e}")
+            try:
+                pid = fb_post(page, texto_fb(c, h, link_fb), link_fb, None)
+                h["fb"] = h["ts"]
+                print(f"[{c['slug']}] Facebook ok ({pid})")
+            except Exception as e:
+                print(f"[{c['slug']}] ERRO Facebook {e}")
+        hist.append(h)
         hist_salvar(c["slug"], hist)
 
 
