@@ -4,7 +4,7 @@ on:
   # Despertadores (horário de Brasília), todos chamando este workflow com o "modo":
   #   toda hora :00 -> ofertas (Telegram + Facebook + 1 post do Instagram)
   #   toda hora :30 -> instagram_so (1 post do Instagram)
-  #   07:30 -> instagram (monta a fila do dia) | 08:05 -> bom_dia | 22:05 -> boa_noite
+  #   07:30 -> instagram (atualiza as filas pelo feed da Shopee e monta a fila do Instagram) | 08:05 -> bom_dia | 22:05 -> boa_noite
   workflow_dispatch:
     inputs:
       modo:
@@ -41,6 +41,7 @@ jobs:
       - name: Instagram - preparar artes e publicar as imagens no repositório
         if: steps.m.outputs.modo == 'instagram'
         run: |
+          python -u feed.py   # atualiza as filas com o Feed de Produto da Shopee (fotos + links de afiliado)
           python -u bot_canais.py --modo instagram_preparar
           git config user.name "robo"
           git config user.email "robo@users.noreply.github.com"
@@ -50,6 +51,7 @@ jobs:
           sleep 20
         env:
           FB_PAGES: ${{ secrets.FB_PAGES }}
+          SHOPEE_FEED_URLS: ${{ secrets.SHOPEE_FEED_URLS }}
       - name: Instagram - publicar 1 post da fila (8:30 em diante, até 10 por dia)
         if: steps.m.outputs.modo == 'instagram' || steps.m.outputs.modo == 'ofertas' || steps.m.outputs.modo == 'instagram_so'
         run: python -u bot_canais.py --modo instagram_publicar
