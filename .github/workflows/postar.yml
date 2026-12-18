@@ -3,7 +3,7 @@ on:
   # Os horários ficam no cron-job.org (o agendamento do GitHub atrasava e pulava execuções).
   # Despertadores (horário de Brasília), todos chamando este workflow com o "modo":
   #   toda hora :00 -> ofertas (Telegram + Facebook + 1 post do Instagram)
-  #   toda hora :30 -> instagram_so (1 post do Instagram)
+  #   toda hora :30 -> instagram_so (1 achado em cada canal do Telegram + 1 post do Instagram; sem Facebook)
   #   07:30 -> instagram (atualiza as filas pelo feed da Shopee e monta a fila do Instagram) | 08:05 -> bom_dia | 22:05 -> boa_noite
   workflow_dispatch:
     inputs:
@@ -59,6 +59,14 @@ jobs:
           FB_PAGES: ${{ secrets.FB_PAGES }}
       - if: steps.m.outputs.modo != 'instagram' && steps.m.outputs.modo != 'instagram_so'
         run: python -u bot_canais.py --modo ${{ steps.m.outputs.modo }}
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID }}
+          SHOPEE_SECRET: ${{ secrets.SHOPEE_SECRET }}
+          FB_PAGES: ${{ secrets.FB_PAGES }}
+      - name: Telegram nos :30 (só Telegram, sem Facebook)
+        if: steps.m.outputs.modo == 'instagram_so'
+        run: python -u bot_canais.py --modo ofertas --sem-facebook
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID }}

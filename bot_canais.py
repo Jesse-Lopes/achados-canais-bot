@@ -161,7 +161,7 @@ def fb_post(page: dict, msg: str, link: str, quando: datetime | None) -> str:
 def modo_ofertas(canais, state, a) -> None:
     """A cada execução (de hora em hora): 1 achado em cada canal do Telegram e o MESMO achado na página do Facebook."""
     token = os.environ.get("TELEGRAM_BOT_TOKEN", "")
-    pages = json.loads(os.environ.get("FB_PAGES") or "{}")
+    pages = {} if a.sem_facebook else json.loads(os.environ.get("FB_PAGES") or "{}")
     sp = Shopee()
     print("Fonte:", "API Shopee" if sp.ok else "filas CSV (sem SHOPEE_APP_ID/SHOPEE_SECRET)")
     hora = datetime.now(BRT).hour
@@ -418,6 +418,7 @@ def main() -> int:
     ap.add_argument("--modo", choices=["ofertas", "facebook", "fb_corrigir", "instagram_preparar", "instagram_publicar", "bom_dia", "boa_noite"], default="ofertas")
     ap.add_argument("--so", help="slug de um canal só")
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--sem-facebook", action="store_true", help="ofertas só no Telegram (execuções dos :30)")
     a = ap.parse_args()
 
     canais = json.loads((BASE / "canais.json").read_text(encoding="utf-8"))
