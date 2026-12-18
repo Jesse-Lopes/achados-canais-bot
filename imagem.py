@@ -71,6 +71,68 @@ def preco_valido(p: str) -> bool:
     return bool(re.match(r"^\d{1,3}(\.\d{3})*,\d{2}$", (p or "").strip()))
 
 
+# ---------- textura do fundo: ícones de compras em linha fina + pontilhado nos cantos ----------
+def _icone(tipo: str, t: int, cor, lw: int) -> Image.Image:
+    im = Image.new("RGBA", (t, t), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    m = lw * 2
+    if tipo == "sacola":
+        d.rounded_rectangle([m, t * .35, t - m, t - m], radius=t * .08, outline=cor, width=lw)
+        d.arc([t * .3, t * .1, t * .7, t * .55], 180, 360, fill=cor, width=lw)
+    elif tipo == "etiqueta":
+        d.polygon([(t * .35, m), (t - m, m), (t - m, t * .65), (t * .35, t - m), (m, t * .5)], outline=cor, width=lw)
+        r = t * .08
+        d.ellipse([t * .68 - r, t * .25 - r, t * .68 + r, t * .25 + r], outline=cor, width=lw)
+    elif tipo == "presente":
+        d.rectangle([m, t * .4, t - m, t - m], outline=cor, width=lw)
+        d.rectangle([m / 2, t * .28, t - m / 2, t * .4], outline=cor, width=lw)
+        d.line([t / 2, t * .28, t / 2, t - m], fill=cor, width=lw)
+        d.arc([t * .25, t * .08, t * .5, t * .3], 90, 360, fill=cor, width=lw)
+        d.arc([t * .5, t * .08, t * .75, t * .3], 180, 450, fill=cor, width=lw)
+    elif tipo == "brilho":
+        c, a, b = t / 2, t / 2 - m, t * .1
+        d.polygon([(c, c - a), (c + b, c - b), (c + a, c), (c + b, c + b), (c, c + a), (c - b, c + b), (c - a, c), (c - b, c - b)],
+                  outline=cor, width=lw)
+    elif tipo == "coracao":
+        r = t * .22
+        d.arc([m, t * .15, m + 2 * r, t * .15 + 2 * r], 135, 360, fill=cor, width=lw)
+        d.arc([t - m - 2 * r, t * .15, t - m, t * .15 + 2 * r], 180, 405, fill=cor, width=lw)
+        d.line([(m + r * .3, t * .15 + r * 1.7), (t / 2, t - m * 2), (t - m - r * .3, t * .15 + r * 1.7)], fill=cor, width=lw, joint="curve")
+    return im
+
+
+def textura(img: Image.Image) -> None:
+    import random
+    rnd = random.Random(7)  # mesma textura em todos os posts (identidade fixa)
+    camada = Image.new("RGBA", img.size, (0, 0, 0, 0))
+    d = ImageDraw.Draw(camada)
+    # pontilhado (halftone) diminuindo a partir dos cantos superior-esquerdo e inferior-direito
+    for (ox, oy) in ((0, 0), (W, H)):
+        for x in range(0, 420, 26):
+            for y in range(0, 420, 26):
+                dist = (x * x + y * y) ** .5
+                r = max(0, 6 - dist / 70)
+                if r > .6:
+                    px, py = abs(ox - x), abs(oy - y)
+                    d.ellipse([px - r, py - r, px + r, py + r], fill=(255, 255, 255, 45))
+    # ícones espalhados numa grade com variação, deixando livres as áreas de texto
+    livres = [(50, 40, 540, 150), (860, 60, 1040, 130), (90, 1020, 990, 1160), (230, 1180, 850, 1350)]
+    tipos = ["sacola", "etiqueta", "presente", "brilho", "coracao"]
+    passo = 190
+    for gy in range(0, H // passo + 1):
+        for gx in range(0, W // passo + 1):
+            t = rnd.randint(56, 80)
+            ic = _icone(rnd.choice(tipos), t, (255, 255, 255, rnd.randint(26, 38)), 4)
+            ic = ic.rotate(rnd.randint(-25, 25), resample=Image.BICUBIC, expand=True)
+            x = gx * passo + (passo // 2 if gy % 2 else 0) + rnd.randint(-15, 15)
+            y = gy * passo + 20 + rnd.randint(-15, 15)
+            x, y = max(0, min(W - ic.width, x)), max(0, min(H - ic.height, y))
+            if any(x < a2 and x + ic.width > a1 and y < b2 and y + ic.height > b1 for a1, b1, a2, b2 in livres):
+                continue
+            camada.alpha_composite(ic, (x, y))
+    img.paste(camada, (0, 0), camada)
+
+
 def gerar(c: dict, it: dict, destino: Path) -> Path | None:
     """Gera a arte. Devolve None se o produto não tiver foto (o Instagram só posta achados com foto)."""
     foto = baixar(it["imagem"]) if (it.get("imagem") or "").startswith("http") else None
@@ -84,6 +146,7 @@ def gerar(c: dict, it: dict, destino: Path) -> Path | None:
     ImageDraw.Draw(glow).ellipse([cx - 420, cy - 420, cx + 420, cy + 420], fill=(255, 140, 70, 120))
     glow = glow.filter(ImageFilter.GaussianBlur(120))
     img.paste(glow, (0, 0), glow)
+    textura(img)
     d = ImageDraw.Draw(img)
 
     # cabeçalho discreto: logo + marca à esquerda, nicho à direita
