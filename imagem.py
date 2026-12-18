@@ -116,9 +116,11 @@ def textura(img: Image.Image) -> None:
                     px, py = abs(ox - x), abs(oy - y)
                     d.ellipse([px - r, py - r, px + r, py + r], fill=(255, 255, 255, 45))
     # ícones espalhados numa grade com variação, deixando livres as áreas de texto
-    livres = [(50, 40, 540, 150), (860, 60, 1040, 130), (90, 1020, 990, 1160), (230, 1180, 850, 1350)]
+    livres = [(50, 40, 540, 150), (860, 60, 1040, 130), (90, 1020, 990, 1160), (230, 1180, 850, 1350),
+              (140, 210, 940, 1020)]  # textos e cartão do produto
+    ocupados: list[tuple] = []
     tipos = ["sacola", "etiqueta", "presente", "brilho", "coracao"]
-    passo = 190
+    passo = 130
     for gy in range(0, H // passo + 1):
         for gx in range(0, W // passo + 1):
             t = rnd.randint(56, 80)
@@ -127,8 +129,14 @@ def textura(img: Image.Image) -> None:
             x = gx * passo + (passo // 2 if gy % 2 else 0) + rnd.randint(-15, 15)
             y = gy * passo + 20 + rnd.randint(-15, 15)
             x, y = max(0, min(W - ic.width, x)), max(0, min(H - ic.height, y))
-            if any(x < a2 and x + ic.width > a1 and y < b2 and y + ic.height > b1 for a1, b1, a2, b2 in livres):
+            caixa = (x - 22, y - 22, x + ic.width + 22, y + ic.height + 22)  # folga entre ícones
+            if any(caixa[0] < a2 and caixa[2] > a1 and caixa[1] < b2 and caixa[3] > b1
+                   for a1, b1, a2, b2 in livres + ocupados):
                 continue
+            mx, my = x + ic.width / 2, y + ic.height / 2
+            if min((mx ** 2 + my ** 2) ** .5, ((W - mx) ** 2 + (H - my) ** 2) ** .5) < 400:
+                continue  # não sobrepõe o pontilhado dos cantos
+            ocupados.append(caixa)
             camada.alpha_composite(ic, (x, y))
     img.paste(camada, (0, 0), camada)
 
