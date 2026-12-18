@@ -273,18 +273,109 @@ def modo_fb_corrigir(canais, a) -> None:
             print(f"[{c['slug']}] {'ok' if u.ok else 'ERRO ' + u.text[:200]}")
 
 
+# ---------- Instagram (um perfil só recebe os posts de todas as páginas) ----------
+PEND_IG = BASE / "pendentes_ig.json"
+IG_DIR = BASE / "ig"
+
+
+def slot_atual(agora: datetime) -> datetime | None:
+    for h in SLOTS_FB:
+        s = agora.replace(hour=h, minute=0, second=0, microsecond=0)
+        if abs((agora - s).total_seconds()) <= 50 * 60:
+            return s
+    return None
+
+
+def legenda_ig(c: dict, h: dict) -> str:
+    linhas = [f"{c['emoji']} {h['nome']}", ""] + linhas_preco(h, esc=str, html_ok=False)
+    canal = c["tg_link"].replace("https://", "")
+    linhas += ["", f"🛒 Link de compra no canal grátis do Telegram ({canal}). Link na bio!",
+               "Preço e estoque podem mudar. Link de afiliado: você paga o mesmo preço.", "",
+               c.get("hashtags", "") + " #achadosemoferta #ofertas #shopee"]
+    return "\n".join(linhas).strip()
+
+
+def modo_instagram_preparar(canais, a) -> None:
+    from imagem import gerar
+    if not a.dry_run and "_instagram" not in json.loads(os.environ.get("FB_PAGES") or "{}"):
+        print("Instagram ainda não conectado (FB_PAGES sem _instagram): nada a preparar.")
+        PEND_IG.write_text("[]", encoding="utf-8"); return
+    agora = datetime.now(BRT)
+    slot = slot_atual(agora) or agora.replace(minute=0, second=0, microsecond=0)
+    chave = slot.isoformat(timespec="minutes")
+    # limpa artes com mais de 3 dias
+    if IG_DIR.exists():
+        limite = (agora - timedelta(days=3)).strftime("%Y-%m-%d")
+        for p in IG_DIR.glob("*/"):
+            if p.name < limite:
+                for f in p.glob("*"):
+                    f.unlink()
+                p.rmdir()
+    pend = []
+    for c in canais:
+        if a.so and c["slug"] != a.so:
+            continue
+        hist = hist_ler(c["slug"])
+        cand = [h for h in hist if h.get("fb") == chave and not h.get("ig")] or \
+               [h for h in hist if not h.get("ig") and h["ts"] >= (agora - timedelta(hours=24)).isoformat(timespec="minutes")]
+        if not cand:
+            print(f"[{c['slug']}] nenhum achado para o Instagram"); continue
+        h = cand[-1]
+        arq = IG_DIR / slot.strftime("%Y-%m-%d") / f"{c['slug']}-{slot.strftime('%H')}.jpg"
+        gerar(c, h, arq)
+        pend.append({"slug": c["slug"], "img": arq.relative_to(BASE).as_posix(), "legenda": legenda_ig(c, h)})
+        h["ig"] = chave
+        hist_salvar(c["slug"], hist)
+        print(f"[{c['slug']}] arte pronta: {arq.name}")
+    PEND_IG.write_text(json.dumps(pend, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+def modo_instagram_publicar(a) -> None:
+    import time
+    pages = json.loads(os.environ.get("FB_PAGES") or "{}")
+    ig = pages.get("_instagram")
+    if not ig:
+        print("Sem conta do Instagram em FB_PAGES (rode fb_tokens.py de novo)."); return
+    if not PEND_IG.exists():
+        print("Nada pendente."); return
+    pend = json.loads(PEND_IG.read_text(encoding="utf-8"))
+    repo = os.environ.get("GITHUB_REPOSITORY", "Jesse-Lopes/achados-canais-bot")
+    api = "https://graph.facebook.com/v21.0"
+    for i, p in enumerate(pend):
+        url = f"https://raw.githubusercontent.com/{repo}/main/{p['img']}"
+        print(f"[{p['slug']}] {url}")
+        if a.dry_run:
+            continue
+        r = requests.post(f"{api}/{ig['id']}/media", data={"image_url": url, "caption": p["legenda"],
+                                                          "access_token": ig["token"]}, timeout=60)
+        if not r.ok:
+            print(f"[{p['slug']}] ERRO ao criar mídia: {r.text[:300]}"); continue
+        cid = r.json()["id"]
+        for _ in range(10):  # espera o Instagram processar a imagem
+            st = requests.get(f"{api}/{cid}", params={"fields": "status_code", "access_token": ig["token"]}, timeout=30)
+            if st.ok and st.json().get("status_code") == "FINISHED":
+                break
+            time.sleep(5)
+        r = requests.post(f"{api}/{ig['id']}/media_publish", data={"creation_id": cid, "access_token": ig["token"]},
+                          timeout=60)
+        print(f"[{p['slug']}] {'publicado' if r.ok else 'ERRO ' + r.text[:300]}")
+        if i < len(pend) - 1:
+            time.sleep(90)  # espaça os posts para não parecer spam
+    PEND_IG.unlink()
+
+
 def main() -> int:
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser()
-    ap.add_argument("--modo", choices=["ofertas", "facebook", "fb_corrigir", "bom_dia", "boa_noite"], default="ofertas")
+    ap.add_argument("--modo", choices=["ofertas", "facebook", "fb_corrigir", "instagram_preparar", "instagram_publicar", "bom_dia", "boa_noite"], default="ofertas")
     ap.add_argument("--so", help="slug de um canal só")
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()
 
     canais = json.loads((BASE / "canais.json").read_text(encoding="utf-8"))
     state = json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {}
-    if not a.dry_run and a.modo not in ("facebook", "fb_corrigir") and not os.environ.get("TELEGRAM_BOT_TOKEN"):
+    if not a.dry_run and a.modo not in ("facebook", "fb_corrigir", "instagram_preparar", "instagram_publicar") and not os.environ.get("TELEGRAM_BOT_TOKEN"):
         print("Falta TELEGRAM_BOT_TOKEN nos Secrets do repositório: nada foi postado."); return 0
 
     if a.modo == "ofertas":
@@ -293,6 +384,10 @@ def main() -> int:
         modo_facebook(canais, state, a)
     elif a.modo == "fb_corrigir":
         modo_fb_corrigir(canais, a)
+    elif a.modo == "instagram_preparar":
+        modo_instagram_preparar(canais, a)
+    elif a.modo == "instagram_publicar":
+        modo_instagram_publicar(a)
     else:
         token = os.environ.get("TELEGRAM_BOT_TOKEN", "")
         for c in canais:

@@ -1,6 +1,13 @@
 [
  {
   "slug": "futebol",
+  "n": "01",
+  "titulo": "Futebol",
+  "cores": [
+   "#0B7A34",
+   "#043D19",
+   "#FFD400"
+  ],
   "chat_id": "@achadosemoferta_futebol",
   "emoji": "⚽",
   "persona": "Tio da Resenha",
@@ -85,6 +92,13 @@
  },
  {
   "slug": "gospel",
+  "n": "02",
+  "titulo": "Gospel",
+  "cores": [
+   "#4B2A9B",
+   "#1C0F45",
+   "#F5C542"
+  ],
   "chat_id": "@achadosemoferta_gospel",
   "emoji": "📖",
   "persona": "Irmã Cida",
@@ -137,6 +151,13 @@
  },
  {
   "slug": "catolico",
+  "n": "03",
+  "titulo": "Católico",
+  "cores": [
+   "#9A1F33",
+   "#4A0D16",
+   "#E8C26A"
+  ],
   "chat_id": "@achadosemoferta_catolico",
   "emoji": "📿",
   "persona": "Dona Graça",
@@ -189,6 +210,13 @@
  },
  {
   "slug": "portateis",
+  "n": "04",
+  "titulo": "Eletroportáteis",
+  "cores": [
+   "#F06A0F",
+   "#9D2A00",
+   "#FFE066"
+  ],
   "chat_id": "@achadosemoferta_portateis",
   "emoji": "🍳",
   "persona": "Chef Lu",
@@ -242,6 +270,13 @@
  },
  {
   "slug": "eletros",
+  "n": "05",
+  "titulo": "Eletrodomésticos",
+  "cores": [
+   "#0A63C9",
+   "#002B5C",
+   "#4DD0E1"
+  ],
   "chat_id": "@achadosemoferta_eletros",
   "emoji": "🏠",
   "persona": "Seu Antônio",
@@ -295,6 +330,13 @@
  },
  {
   "slug": "auto",
+  "n": "06",
+  "titulo": "Carro e Moto",
+  "cores": [
+   "#2A2A2E",
+   "#050505",
+   "#FF3B30"
+  ],
   "chat_id": "@achadosemoferta_auto",
   "emoji": "🚗",
   "persona": "Zé da Oficina",
@@ -349,6 +391,13 @@
  },
  {
   "slug": "pesca",
+  "n": "07",
+  "titulo": "Pesca e Camping",
+  "cores": [
+   "#0E6F82",
+   "#06303A",
+   "#F4A259"
+  ],
   "chat_id": "@achadosemoferta_pesca",
   "emoji": "🎣",
   "persona": "Tião Pescador",
@@ -402,6 +451,13 @@
  },
  {
   "slug": "ferramentas",
+  "n": "08",
+  "titulo": "Ferramentas",
+  "cores": [
+   "#33364F",
+   "#14151F",
+   "#FFB703"
+  ],
   "chat_id": "@achadosemoferta_ferramentas",
   "emoji": "🛠️",
   "persona": "Mestre Mário",
@@ -455,6 +511,13 @@
  },
  {
   "slug": "papelaria",
+  "n": "09",
+  "titulo": "Papelaria",
+  "cores": [
+   "#F2457F",
+   "#A80F55",
+   "#FFE45E"
+  ],
   "chat_id": "-1005915640212",
   "emoji": "✏️",
   "persona": "Prof.ª Bia",
@@ -508,6 +571,13 @@
  },
  {
   "slug": "barba",
+  "n": "10",
+  "titulo": "Cuidados Masculinos",
+  "cores": [
+   "#5A3A2E",
+   "#1B0F0B",
+   "#D4A373"
+  ],
   "chat_id": "-1005734046466",
   "emoji": "💈",
   "persona": "Barbeiro Léo",

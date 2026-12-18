@@ -17,6 +17,8 @@ import requests
 
 BASE = Path(__file__).resolve().parent
 
+IG_PERFIL = "jl_achadosemoferta"  # perfil do Instagram que recebe os posts de todas as páginas
+
 # Começo do nome de cada página no Facebook -> slug do canal
 NOMES = {
     "achados da resenha": "futebol", "achados gospel": "gospel", "achados catolicos": "catolico",
@@ -39,7 +41,7 @@ def main() -> int:
     if not tok.startswith("EAA"):
         print("Token não encontrado: copie o token longo (começa com EAA) ou defina FB_USER_TOKEN."); return 1
     url, pages = "https://graph.facebook.com/v21.0/me/accounts", {}
-    params = {"access_token": tok, "fields": "id,name,access_token", "limit": 100}
+    params = {"access_token": tok, "fields": "id,name,access_token,instagram_business_account{id,username}", "limit": 100}
     while url:
         r = requests.get(url, params=params, timeout=30)
         if not r.ok:
@@ -47,16 +49,23 @@ def main() -> int:
             print(f"Facebook recusou o token ({r.status_code}): {erro}"); return 1
         d = r.json()
         for p in d.get("data", []):
+            iga = p.get("instagram_business_account") or {}
+            if iga.get("username", "").lower() == IG_PERFIL:
+                pages["_instagram"] = {"id": iga["id"], "token": p["access_token"]}
+                print(f"instagram    @{iga['username']} (ligado à página {p['name']})")
             slug = next((s for n, s in NOMES.items() if norm(p["name"]).startswith(n)), None)
             if slug:
                 pages[slug] = {"id": p["id"], "token": p["access_token"]}
                 print(f"{slug:12} {p['name']}")
         url, params = d.get("paging", {}).get("next"), None
-    falta = sorted(set(NOMES.values()) - set(pages))
+    if "_instagram" not in pages:
+        print(f"ATENÇÃO: @{IG_PERFIL} não apareceu. Ele precisa ser conta profissional ligada a uma das páginas "
+              "autorizadas, e o token precisa das permissões instagram_basic e instagram_content_publish.")
+    falta = sorted(set(NOMES.values()) - set(pages) - {"_instagram"})
     if falta:
         print("Sem página ainda:", ", ".join(falta), "(rode de novo depois de criá-las)")
     (BASE / "fb_pages.json").write_text(json.dumps(pages), encoding="utf-8")
-    print(f"\nfb_pages.json gravado com {len(pages)} páginas. Cole o conteúdo no secret FB_PAGES do GitHub.")
+    print(f"\nfb_pages.json gravado com {len([k for k in pages if not k.startswith('_')])} páginas. Cole o conteúdo no secret FB_PAGES do GitHub.")
     return 0
 
 
