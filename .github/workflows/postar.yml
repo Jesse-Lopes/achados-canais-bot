@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
     inputs:
       modo:
-        description: "ofertas | facebook | bom_dia | boa_noite"
+        description: "ofertas | facebook | fb_corrigir | bom_dia | boa_noite"
         default: "ofertas"
 concurrency:
   group: robo

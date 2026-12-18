@@ -133,8 +133,8 @@ def legenda_tg(c: dict, it: dict, link: str) -> str:
 def texto_fb(c: dict, it: dict, link: str) -> str:
     linhas = [f"{c['emoji']} {it['nome']}", ""] + linhas_preco(it, esc=str, html_ok=False)
     linhas += ["", f"🛒 Compre aqui: {link}"]
-    if c.get("wa_grupo"):
-        linhas.append(f"📲 Mais ofertas no grupo VIP do WhatsApp: {c['wa_grupo']}")
+    if c.get("tg_link"):
+        linhas.append(f"📲 Mais achados todo dia no canal grátis do Telegram: {c['tg_link']}")
     linhas += ["", "Preço e estoque podem mudar. Link de afiliado: você paga o mesmo preço.", "", c.get("hashtags", "")]
     return "\n".join(linhas).strip()
 
@@ -246,24 +246,53 @@ def modo_facebook(canais, state, a) -> None:
         hist_salvar(c["slug"], hist)
 
 
+def modo_fb_corrigir(canais, a) -> None:
+    """Troca, nos posts JÁ agendados nas páginas, a linha do WhatsApp pela do canal do Telegram."""
+    pages = json.loads(os.environ.get("FB_PAGES") or "{}")
+    for c in canais:
+        page = pages.get(c["slug"])
+        if not page:
+            continue
+        r = requests.get(f"https://graph.facebook.com/v21.0/{page['id']}/scheduled_posts",
+                         params={"fields": "id,message", "access_token": page["token"]}, timeout=30)
+        if not r.ok:
+            print(f"[{c['slug']}] erro ao listar agendados: {r.status_code} {r.text[:200]}"); continue
+        for post in r.json().get("data", []):
+            msg = post.get("message") or ""
+            if "WhatsApp" not in msg:
+                continue
+            linhas = [l for l in msg.split("\n") if "WhatsApp" not in l]
+            i = next((k for k, l in enumerate(linhas) if l.startswith("🛒")), len(linhas) - 1)
+            linhas.insert(i + 1, f"📲 Mais achados todo dia no canal grátis do Telegram: {c['tg_link']}")
+            novo = "\n".join(linhas)
+            print(f"[{c['slug']}] corrigindo post agendado {post['id']}")
+            if a.dry_run:
+                continue
+            u = requests.post(f"https://graph.facebook.com/v21.0/{post['id']}",
+                              data={"message": novo, "access_token": page["token"]}, timeout=30)
+            print(f"[{c['slug']}] {'ok' if u.ok else 'ERRO ' + u.text[:200]}")
+
+
 def main() -> int:
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser()
-    ap.add_argument("--modo", choices=["ofertas", "facebook", "bom_dia", "boa_noite"], default="ofertas")
+    ap.add_argument("--modo", choices=["ofertas", "facebook", "fb_corrigir", "bom_dia", "boa_noite"], default="ofertas")
     ap.add_argument("--so", help="slug de um canal só")
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()
 
     canais = json.loads((BASE / "canais.json").read_text(encoding="utf-8"))
     state = json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {}
-    if not a.dry_run and a.modo != "facebook" and not os.environ.get("TELEGRAM_BOT_TOKEN"):
+    if not a.dry_run and a.modo not in ("facebook", "fb_corrigir") and not os.environ.get("TELEGRAM_BOT_TOKEN"):
         print("Falta TELEGRAM_BOT_TOKEN nos Secrets do repositório: nada foi postado."); return 0
 
     if a.modo == "ofertas":
         modo_ofertas(canais, state, a)
     elif a.modo == "facebook":
         modo_facebook(canais, state, a)
+    elif a.modo == "fb_corrigir":
+        modo_fb_corrigir(canais, a)
     else:
         token = os.environ.get("TELEGRAM_BOT_TOKEN", "")
         for c in canais:
