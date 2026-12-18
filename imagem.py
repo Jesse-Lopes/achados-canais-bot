@@ -76,76 +76,60 @@ def gerar(c: dict, it: dict, destino: Path) -> Path | None:
     if foto is None:
         return None
 
-    # fundo com degradê
-    img = Image.new("RGB", (W, H), FUNDO_2)
-    grad = Image.linear_gradient("L").resize((W, H))
-    img = Image.composite(Image.new("RGB", (W, H), FUNDO_2), Image.new("RGB", (W, H), FUNDO_1), grad)
-
-    # brilho e arco laranja atrás do produto
-    cx, cy, r = 600, 760, 380
+    # fundo escuro liso com um brilho laranja suave atrás do produto
+    img = Image.new("RGB", (W, H), FUNDO_1)
+    cx, cy = W // 2, 610
     glow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    ImageDraw.Draw(glow).ellipse([cx - r, cy - r, cx + r, cy + r], fill=LARANJA + (110,))
-    img.paste(glow.filter(ImageFilter.GaussianBlur(90)), (0, 0), glow.filter(ImageFilter.GaussianBlur(90)))
+    ImageDraw.Draw(glow).ellipse([cx - 420, cy - 420, cx + 420, cy + 420], fill=LARANJA + (55,))
+    glow = glow.filter(ImageFilter.GaussianBlur(120))
+    img.paste(glow, (0, 0), glow)
     d = ImageDraw.Draw(img)
-    d.arc([cx - r - 40, cy - r - 40, cx + r + 40, cy + r + 40], start=200, end=470, fill=LARANJA, width=38)
 
-    # cabeçalho: logo + marca + nicho
+    # cabeçalho discreto: logo + marca à esquerda, nicho à direita
     logo_p = BASE / "assets" / "logo.png"
     if logo_p.exists():
-        lg = ImageOps.fit(Image.open(logo_p).convert("RGB"), (96, 96))
-        m = Image.new("L", (96, 96), 0)
-        ImageDraw.Draw(m).rounded_rectangle([0, 0, 95, 95], radius=22, fill=255)
-        img.paste(lg, (50, 40), m)
-    d.text((166, 46), "ACHADOS EM OFERTA", font=fonte(36), fill=BRANCO)
-    d.text((166, 92), PERFIL, font=fonte(26, False), fill=CINZA)
+        lg = ImageOps.fit(Image.open(logo_p).convert("RGB"), (64, 64))
+        m = Image.new("L", (64, 64), 0)
+        ImageDraw.Draw(m).rounded_rectangle([0, 0, 63, 63], radius=16, fill=255)
+        img.paste(lg, (70, 64), m)
+    d.text((152, 80), "ACHADOS EM OFERTA", font=fonte(28), fill=BRANCO)
     nicho = c.get("titulo", c["slug"]).upper()
-    fn = fonte(26)
-    lw = d.textlength(nicho, font=fn) + 44
-    d.rounded_rectangle([W - 50 - lw, 58, W - 50, 112], radius=27, fill=LARANJA)
-    d.text((W - 50 - lw + 22, 70), nicho, font=fn, fill=BRANCO)
+    fn = fonte(24, False)
+    d.text((W - 70 - d.textlength(nicho, font=fn), 84), nicho, font=fn, fill=LARANJA)
 
-    # título
-    d.text((50, 180), "ACHADO DO DIA", font=fonte(30), fill=LARANJA)
-    ft = fonte(54)
-    y = 222
-    for l in quebrar(d, it["nome"], ft, W - 100, 2):
-        d.text((50, y), l, font=ft, fill=BRANCO)
-        y += 66
-
-    # foto do produto num cartão branco arredondado
-    card = 600
-    cxp, cyp = cx - card // 2, max(y + 30, cy - card // 2)
+    # produto: cartão branco grande e centralizado
+    card = 760
+    cxp, cyp = (W - card) // 2, cy - card // 2
     painel = Image.new("RGB", (card, card), BRANCO)
-    f = ImageOps.contain(foto, (card - 40, card - 40))
+    f = ImageOps.contain(foto, (card - 60, card - 60))
     painel.paste(f, ((card - f.width) // 2, (card - f.height) // 2))
     m = Image.new("L", (card, card), 0)
-    ImageDraw.Draw(m).rounded_rectangle([0, 0, card - 1, card - 1], radius=48, fill=255)
+    ImageDraw.Draw(m).rounded_rectangle([0, 0, card - 1, card - 1], radius=40, fill=255)
     sombra = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    ImageDraw.Draw(sombra).rounded_rectangle([cxp + 12, cyp + 22, cxp + card + 12, cyp + card + 22], radius=48,
-                                             fill=(0, 0, 0, 160))
-    sombra = sombra.filter(ImageFilter.GaussianBlur(18))
+    ImageDraw.Draw(sombra).rounded_rectangle([cxp, cyp + 24, cxp + card, cyp + card + 24], radius=40, fill=(0, 0, 0, 150))
+    sombra = sombra.filter(ImageFilter.GaussianBlur(24))
     img.paste(sombra, (0, 0), sombra)
     img.paste(painel, (cxp, cyp), m)
     d = ImageDraw.Draw(img)
 
+    # nome do produto, centralizado, no máximo 2 linhas
+    ft = fonte(40)
+    y = cyp + card + 56
+    for l in quebrar(d, it["nome"], ft, W - 180, 2):
+        d.text(((W - d.textlength(l, font=ft)) / 2, y), l, font=ft, fill=BRANCO)
+        y += 52
+
     # chamada de curiosidade (sem preço: o valor muda e não queremos objeção na arte)
     l1, l2 = CHAMADAS[sum(map(ord, it.get("nome", ""))) % len(CHAMADAS)]
-    f1, f2 = fonte(34), fonte(64)
-    larg = max(d.textlength(l1, font=f1), d.textlength(l2, font=f2)) + 70
-    px, py = 50, cyp + card - 120
-    d.rounded_rectangle([px, py, px + larg, py + 170], radius=30, fill=LARANJA)
-    d.text((px + 35, py + 24), l1, font=f1, fill=BRANCO)
-    d.text((px + 35, py + 72), l2, font=f2, fill=BRANCO)
-
-    # rodapé
-    d.rectangle([0, H - 130, W, H], fill=(18, 18, 20))
-    d.rectangle([0, H - 130, W, H - 124], fill=LARANJA)
-    t1 = "LINK NA BIO  •  CANAL GRÁTIS NO TELEGRAM"
-    f1 = fonte(36)
-    d.text(((W - d.textlength(t1, font=f1)) / 2, H - 104), t1, font=f1, fill=BRANCO)
-    t2 = "Achados novos todos os dias na Shopee"
+    fc = fonte(30)
+    t = f"{l1} {l2}"
+    lw = d.textlength(t, font=fc) + 80
+    py = H - 150
+    d.rounded_rectangle([(W - lw) / 2, py, (W + lw) / 2, py + 72], radius=36, fill=LARANJA)
+    d.text(((W - d.textlength(t, font=fc)) / 2, py + 19), t, font=fc, fill=BRANCO)
+    t2 = "Link na bio  •  canal grátis no Telegram"
     f2 = fonte(24, False)
-    d.text(((W - d.textlength(t2, font=f2)) / 2, H - 52), t2, font=f2, fill=CINZA)
+    d.text(((W - d.textlength(t2, font=f2)) / 2, H - 58), t2, font=f2, fill=CINZA)
 
     destino.parent.mkdir(parents=True, exist_ok=True)
     img.save(destino, "JPEG", quality=90)
