@@ -19,6 +19,12 @@ BRANCO = (255, 255, 255)
 CINZA = (170, 170, 170)
 FUNDO_1, FUNDO_2 = (28, 28, 30), (10, 10, 12)
 PERFIL = "@jl_achadosemoferta"
+CHAMADAS = [  # (linha pequena, linha grande)
+    ("QUER SABER O PREÇO?", "LINK NA BIO"),
+    ("O PREÇO VAI", "TE SURPREENDER"),
+    ("VEJA ANTES QUE", "O PREÇO MUDE"),
+    ("QUEM ESTÁ NO CANAL", "VÊ PRIMEIRO"),
+]
 FONTES_BOLD = ["/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", "C:/Windows/Fonts/arialbd.ttf"]
 FONTES_REG = ["/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", "C:/Windows/Fonts/arial.ttf"]
 
@@ -122,40 +128,14 @@ def gerar(c: dict, it: dict, destino: Path) -> Path | None:
     img.paste(painel, (cxp, cyp), m)
     d = ImageDraw.Draw(img)
 
-    # selo de desconto
-    desc = int(it.get("desconto") or 0)
-    if desc >= 5:
-        bx, by, br = cxp + card - 30, cyp + 30, 78
-        d.ellipse([bx - br, by - br, bx + br, by + br], fill=LARANJA, outline=BRANCO, width=6)
-        t = f"-{desc}%"
-        fd = fonte(44)
-        d.text((bx - d.textlength(t, font=fd) / 2, by - 28), t, font=fd, fill=BRANCO)
-
-    # selo de preço
-    px, py = 50, cyp + card - 150
-    por, de = (it.get("preco") or "").strip(), (it.get("preco_de") or "").strip()
-    if preco_valido(por):
-        inteiro, cent = por.split(",")
-        fi, fc, fr = fonte(96), fonte(46), fonte(40)
-        largura = 40 + d.textlength("R$", font=fr) + 12 + d.textlength(inteiro, font=fi) + d.textlength("," + cent, font=fc) + 40
-        largura = max(largura, 330)
-        d.rounded_rectangle([px, py, px + largura, py + 190], radius=30, fill=LARANJA)
-        d.text((px + 30, py + 18), "Por apenas:", font=fonte(30, False), fill=BRANCO)
-        x = px + 30
-        d.text((x, py + 92), "R$", font=fr, fill=BRANCO)
-        x += d.textlength("R$", font=fr) + 12
-        d.text((x, py + 58), inteiro, font=fi, fill=BRANCO)
-        x += d.textlength(inteiro, font=fi)
-        d.text((x, py + 66), "," + cent, font=fc, fill=BRANCO)
-        if preco_valido(de):
-            fde = fonte(30, False)
-            t = f"De R$ {de}"
-            d.text((px + 4, py - 46), t, font=fde, fill=CINZA)
-            tw = d.textlength(t, font=fde)
-            d.line([px + 4, py - 30, px + 4 + tw, py - 30], fill=CINZA, width=3)
-    else:
-        d.rounded_rectangle([px, py + 60, px + 420, py + 170], radius=30, fill=LARANJA)
-        d.text((px + 30, py + 90), "CONFIRA O PREÇO", font=fonte(40), fill=BRANCO)
+    # chamada de curiosidade (sem preço: o valor muda e não queremos objeção na arte)
+    l1, l2 = CHAMADAS[sum(map(ord, it.get("nome", ""))) % len(CHAMADAS)]
+    f1, f2 = fonte(34), fonte(64)
+    larg = max(d.textlength(l1, font=f1), d.textlength(l2, font=f2)) + 70
+    px, py = 50, cyp + card - 120
+    d.rounded_rectangle([px, py, px + larg, py + 170], radius=30, fill=LARANJA)
+    d.text((px + 35, py + 24), l1, font=f1, fill=BRANCO)
+    d.text((px + 35, py + 72), l2, font=f2, fill=BRANCO)
 
     # rodapé
     d.rectangle([0, H - 130, W, H], fill=(18, 18, 20))
@@ -163,7 +143,7 @@ def gerar(c: dict, it: dict, destino: Path) -> Path | None:
     t1 = "LINK NA BIO  •  CANAL GRÁTIS NO TELEGRAM"
     f1 = fonte(36)
     d.text(((W - d.textlength(t1, font=f1)) / 2, H - 104), t1, font=f1, fill=BRANCO)
-    t2 = "Preço e estoque podem mudar a qualquer momento."
+    t2 = "Achados novos todos os dias na Shopee"
     f2 = fonte(24, False)
     d.text(((W - d.textlength(t2, font=f2)) / 2, H - 52), t2, font=f2, fill=CINZA)
 

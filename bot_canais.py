@@ -287,10 +287,11 @@ def slot_atual(agora: datetime) -> datetime | None:
 
 
 def legenda_ig(c: dict, h: dict) -> str:
-    linhas = [f"{c['emoji']} {h['nome']}", ""] + linhas_preco(h, esc=str, html_ok=False)
+    # sem preço no Instagram: o valor muda e vira objeção; a ideia é gerar curiosidade para o clique
     canal = c["tg_link"].replace("https://", "")
-    linhas += ["", f"🛒 Link de compra no canal grátis do Telegram ({canal}). Link na bio!",
-               "Preço e estoque podem mudar. Link de afiliado: você paga o mesmo preço.", "",
+    linhas = [f"{c['emoji']} {h['nome']}", "",
+              "👀 Quer saber quanto está hoje? O link de compra está no nosso canal grátis do Telegram.",
+              f"👉 Link na bio ou {canal}", "",
                c.get("hashtags", "") + " #achadosemoferta #ofertas #shopee"]
     return "\n".join(linhas).strip()
 
