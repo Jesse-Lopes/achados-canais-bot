@@ -34,7 +34,9 @@ GENERICOS = {("bola",), ("camera",), ("smart",), ("post",), ("protetor", "solar"
              ("sabonete", "facial"), ("necessaire", "couro"), ("perfume", "masculino"), ("ferro", "vapor"),
              ("aspirador", "portatil"), ("panela", "pressao"), ("escada", "dobravel"), ("lancheira", "termica"),
              ("mochila", "porta"), ("caneleira",), ("bomba", "encher"), ("camiseta", "infantil"), ("marca", "texto"),
-             ("marcador", "pagina")}
+             ("marcador", "pagina"), ("suporte", "celular")}
+# termos extras (mais específicos) por nicho
+TERMOS_EXTRA = {"auto": [["suporte", "veicular"], ["suporte", "carro"], ["suporte", "moto"], ["celular", "carro"]]}
 # palavras que tiram o produto do nicho (além do "bloqueio" do canais.json)
 BLOQ_EXTRA = {"barba": ["sobrancelha", "estilete", "depilacao", "feminin"],
               "futebol": ["academia", "muay", "kickboxing", "bicicleta", "maternidade", "tornozeleira"],
@@ -58,7 +60,7 @@ def termos(c: dict) -> list[list[str]]:
         ps = [p for p in re.findall(r"[a-z0-9]+", norm(t)) if len(p) >= 3 and p not in STOP and not p.isdigit()]
         if ps and tuple(ps[:2]) not in GENERICOS:
             out.append(ps[:2])
-    return out
+    return out + TERMOS_EXTRA.get(c.get("slug", ""), [])
 
 
 def preco_br(v: str) -> str:
