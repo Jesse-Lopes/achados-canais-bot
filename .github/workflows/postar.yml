@@ -1,17 +1,14 @@
 name: Postar nos 10 canais e páginas
 on:
-  schedule:
-    # Horários em UTC (Brasília + 3h)
-    - cron: "0 * * * *"           # de hora em hora: 1 achado em cada canal do Telegram + mesmo achado na página do Facebook
-    - cron: "30 * * * *"          # nos :30, só o Instagram (1 post da fila)
-    - cron: "5 11 * * *"          # 08:05 bom dia
-    - cron: "5 1 * * *"           # 22:05 boa noite
-    - cron: "30 10 * * *"         # 07:30: monta a fila do dia do Instagram (1 arte por nicho)
-    # Instagram: cada execução de 30 em 30 min publica 1 post da fila, das 8:30 até 10 por dia
+  # Os horários ficam no cron-job.org (o agendamento do GitHub atrasava e pulava execuções).
+  # Despertadores (horário de Brasília), todos chamando este workflow com o "modo":
+  #   toda hora :00 -> ofertas (Telegram + Facebook + 1 post do Instagram)
+  #   toda hora :30 -> instagram_so (1 post do Instagram)
+  #   07:30 -> instagram (monta a fila do dia) | 08:05 -> bom_dia | 22:05 -> boa_noite
   workflow_dispatch:
     inputs:
       modo:
-        description: "ofertas | facebook | instagram | fb_corrigir | bom_dia | boa_noite"
+        description: "ofertas | instagram | instagram_so | facebook | fb_corrigir | bom_dia | boa_noite"
         default: "ofertas"
 concurrency:
   group: robo
