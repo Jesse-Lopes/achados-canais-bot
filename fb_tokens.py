@@ -31,13 +31,21 @@ def norm(s: str) -> str:
 
 
 def main() -> int:
-    tok = os.environ.get("FB_USER_TOKEN")
-    if not tok:
-        print("Defina FB_USER_TOKEN (veja as instruções no topo do arquivo)."); return 1
+    tok = os.environ.get("FB_USER_TOKEN") or ""
+    if not tok and sys.platform == "win32":  # sem variável: lê o token da área de transferência (copiado pelo dono)
+        import subprocess
+        tok = subprocess.run(["powershell", "-NoProfile", "-Command", "Get-Clipboard"],
+                             capture_output=True, text=True).stdout.strip()
+    if not tok.startswith("EAA"):
+        print("Token não encontrado: copie o token longo (começa com EAA) ou defina FB_USER_TOKEN."); return 1
     url, pages = "https://graph.facebook.com/v21.0/me/accounts", {}
     params = {"access_token": tok, "fields": "id,name,access_token", "limit": 100}
     while url:
-        r = requests.get(url, params=params, timeout=30); r.raise_for_status(); d = r.json()
+        r = requests.get(url, params=params, timeout=30)
+        if not r.ok:
+            erro = (r.json().get("error") or {}).get("message", "") if r.headers.get("content-type", "").startswith("application/json") else ""
+            print(f"Facebook recusou o token ({r.status_code}): {erro}"); return 1
+        d = r.json()
         for p in d.get("data", []):
             slug = next((s for n, s in NOMES.items() if norm(p["name"]).startswith(n)), None)
             if slug:
