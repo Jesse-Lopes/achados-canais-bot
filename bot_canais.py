@@ -316,13 +316,15 @@ def modo_instagram_preparar(canais, a) -> None:
         if a.so and c["slug"] != a.so:
             continue
         hist = hist_ler(c["slug"])
-        cand = [h for h in hist if h.get("fb") == chave and not h.get("ig")] or \
-               [h for h in hist if not h.get("ig") and h["ts"] >= (agora - timedelta(hours=24)).isoformat(timespec="minutes")]
+        com_foto = [h for h in hist if not h.get("ig") and (h.get("imagem") or "").startswith("http")]
+        cand = [h for h in com_foto if h.get("fb") == chave] or \
+               [h for h in com_foto if h["ts"] >= (agora - timedelta(hours=24)).isoformat(timespec="minutes")]
         if not cand:
-            print(f"[{c['slug']}] nenhum achado para o Instagram"); continue
+            print(f"[{c['slug']}] nenhum achado com foto do produto para o Instagram"); continue
         h = cand[-1]
         arq = IG_DIR / slot.strftime("%Y-%m-%d") / f"{c['slug']}-{slot.strftime('%H')}.jpg"
-        gerar(c, h, arq)
+        if not gerar(c, h, arq):
+            print(f"[{c['slug']}] não consegui baixar a foto do produto; pulando"); continue
         pend.append({"slug": c["slug"], "img": arq.relative_to(BASE).as_posix(), "legenda": legenda_ig(c, h)})
         h["ig"] = chave
         hist_salvar(c["slug"], hist)

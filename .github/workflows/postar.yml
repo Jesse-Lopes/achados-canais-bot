@@ -43,7 +43,7 @@ jobs:
       - name: Instagram - preparar artes e publicar as imagens no repositório
         if: steps.m.outputs.modo == 'instagram'
         run: |
-          python bot_canais.py --modo instagram_preparar
+          python -u bot_canais.py --modo instagram_preparar
           git config user.name "robo"
           git config user.email "robo@users.noreply.github.com"
           git add -A
@@ -54,11 +54,11 @@ jobs:
           FB_PAGES: ${{ secrets.FB_PAGES }}
       - name: Instagram - publicar
         if: steps.m.outputs.modo == 'instagram'
-        run: python bot_canais.py --modo instagram_publicar
+        run: python -u bot_canais.py --modo instagram_publicar
         env:
           FB_PAGES: ${{ secrets.FB_PAGES }}
       - if: steps.m.outputs.modo != 'instagram'
-        run: python bot_canais.py --modo ${{ steps.m.outputs.modo }}
+        run: python -u bot_canais.py --modo ${{ steps.m.outputs.modo }}
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID }}
