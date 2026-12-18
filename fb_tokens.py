@@ -66,9 +66,11 @@ def main() -> int:
             for b in r.json().get("data", []):
                 for p in (b.get("owned_pages") or {}).get("data", []):
                     iga = p.get("instagram_business_account") or {}
-                    if iga.get("username", "").lower() == IG_PERFIL and p.get("access_token"):
-                        pages["_instagram"] = {"id": iga["id"], "token": p["access_token"]}
-                        print(f"instagram    @{iga['username']} (página {p['name']}, portfólio {b['name']})")
+                    if iga.get("username", "").lower() == IG_PERFIL:
+                        # sem token da página (página de portfólio): o token de usuário longo também publica no IG
+                        pages["_instagram"] = {"id": iga["id"], "token": p.get("access_token") or tok}
+                        tipo = "token da página" if p.get("access_token") else "token de usuário"
+                        print(f"instagram    @{iga['username']} (página {p['name']}, portfólio {b['name']}, {tipo})")
     if "_instagram" not in pages:
         print(f"ATENÇÃO: @{IG_PERFIL} não apareceu. Ele precisa ser conta profissional ligada a uma das páginas "
               "autorizadas, e o token precisa das permissões instagram_basic e instagram_content_publish.")
