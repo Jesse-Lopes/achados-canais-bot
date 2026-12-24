@@ -20,6 +20,7 @@ Teste local:  python bot_canais.py --modo ofertas --dry-run [--so futebol]
 from __future__ import annotations
 
 import argparse, csv, html, json, os, random, re, sys
+import urllib.parse as up
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -122,10 +123,43 @@ def linhas_preco(it: dict, esc=html.escape, html_ok=True) -> list[str]:
     return out
 
 
+LINKS_CURTOS = ("https://s.shopee.com.br/", "https://meli.la/")
+NOME_MAX = 80
+
+
+def nome_curto(nome: str) -> str:
+    """Título da Shopee vem cheio de palavras-chave; corta em palavra inteira."""
+    nome = " ".join(nome.split())
+    if len(nome) <= NOME_MAX:
+        return nome
+    return nome[:NOME_MAX + 1].rsplit(" ", 1)[0].rstrip(" ,-|/+(") + "..."
+
+
+def cupom_canal(c: dict, it: dict) -> tuple[str, str]:
+    """(link de afiliado da página de cupons, destaque vigente). Destaque vencido some sozinho."""
+    p = BASE / "cupons.json"
+    try:
+        d = json.loads(p.read_text(encoding="utf-8"))
+    except (OSError, ValueError) as e:  # cupom nunca derruba a oferta
+        print(f"cupons.json ignorado: {e}"); return "", ""
+    agora = datetime.now(BRT).strftime("%Y-%m-%dT%H:%M")
+    por = (it.get("preco") or "").strip()
+    valor = float(por.replace(".", "").replace(",", ".")) if PRECO_OK.match(por) else 0
+    vale = [x for x in d.get("destaques", []) if x.get("de", "") <= agora <= x.get("ate", "") and valor >= x.get("minimo", 0)]
+    vale.sort(key=lambda x: x.get("minimo", 0), reverse=True)
+    return d.get("links", {}).get(c["slug"], ""), vale[0]["texto"] if vale else ""
+
+
 def legenda_tg(c: dict, it: dict, link: str) -> str:
-    linhas = [f"<b>{random.choice(ABERTURAS)}</b> {c['emoji']}", "", html.escape(it["nome"]), ""]
+    linhas = [f"<b>{random.choice(ABERTURAS)}</b> {c['emoji']}", "", html.escape(nome_curto(it["nome"])), ""]
     linhas += linhas_preco(it)
-    linhas += ["", f"🛒 Compre aqui: {html.escape(link)}", "",
+    lk = html.escape(link)
+    compra = f"🛒 Compre aqui: {lk}" if link.startswith(LINKS_CURTOS) else f'🛒 <a href="{lk}"><b>Compre aqui na Shopee</b></a>'
+    cupom, destaque = cupom_canal(c, it)
+    linhas.append("")
+    if cupom:
+        linhas.append(f"🎟️ Cupom {html.escape(destaque)}: {cupom}" if destaque else f"🎟️ Cupons do dia: {cupom}")
+    linhas += [compra, "",
                f"<i>{html.escape(random.choice(c['falas']))}</i>", "<i>Preço e estoque podem mudar a qualquer momento.</i>"]
     return "\n".join(linhas)
 
@@ -184,8 +218,16 @@ def modo_ofertas(canais, state, a) -> None:
         cap = legenda_tg(c, it, link)
         print(f"[{c['slug']}] {it['nome'][:70]} | R$ {it.get('preco')} | {link}")
         if a.dry_run:
+            print(cap + "\n")
             continue
-        botao = {"inline_keyboard": [[{"text": "🛒 Ver oferta", "url": link}]]}
+        cupom, _ = cupom_canal(c, it)
+        teclado = [[{"text": "🛒 Ver oferta", "url": link}]]
+        if cupom:
+            teclado[0].append({"text": "🎟️ Pegar cupom", "url": cupom})
+        if c.get("tg_link"):  # convite espontâneo: o próprio membro indica o canal
+            teclado.append([{"text": "📲 Indicar o canal a um amigo", "url": "https://t.me/share/url?" + up.urlencode(
+                {"url": c["tg_link"], "text": f"Olha esse canal grátis de ofertas de {c['titulo']}"}, quote_via=up.quote)}])
+        botao = {"inline_keyboard": teclado}
         try:
             if (it.get("imagem") or "").startswith("http"):
                 tg(token, "sendPhoto", chat_id=c["chat_id"], photo=it["imagem"], caption=cap, parse_mode="HTML",
