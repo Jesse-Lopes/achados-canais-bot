@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-18T11:30-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F410522123%2F22493636940&affiliate_id=18397350825&sub_id=barba",
-"nome": "Máquina de Cortar Cabelo e Barba Profissional Sem Fio Silenciosa Altomex",
-"preco": "52,90",
-"preco_de": "189,90",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820lp-mutcemh7i1og48",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F410522123%2F22493636940&affiliate_id=18397350825&sub_id=barba",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-18T12:01-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F450997010%2F4989892354&affiliate_id=18397350825&sub_id=barba",
 "nome": "Kemei Km-2600 Máquina De Cortar Cabelo Elétrico 9w Potente Recarregável 2200mah",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/cn-11134207-7ras8-mcd8wg8nd9kc9e",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F450997010%2F40859098065&affiliate_id=18397350825&sub_id=barba",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-26T20:30-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F450997010%2F40982948643&affiliate_id=18397350825&sub_id=barba",
+"nome": "Kemei 2299 + 90-4 Combinação De Máquina De Cortar Cabelo Branco Barbeiro Profissional Elétrico Sem Fio Aparadores Recarr",
+"preco": "239,50",
+"preco_de": "479,00",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mr1g6ibrmyo0e7",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F450997010%2F40982948643&affiliate_id=18397350825&sub_id=barba",
 "url_produto": "",
 "fb": false
 }
