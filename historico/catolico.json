@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-18T10:00-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F602531972%2F18999843562&affiliate_id=18397350825&sub_id=catolico",
-"nome": "Topo Aplique p/ Bolo Acrílico Espelhado Espirito Santo Batismo Primeira Comunhão Cruz",
-"preco": "16,90",
-"preco_de": "49,90",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mb379yv7isqh50",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F602531972%2F18999843562&affiliate_id=18397350825&sub_id=catolico",
-"url_produto": "",
-"fb": "2026-12-18T10:00-03:00"
-},
-{
 "ts": "2026-12-18T10:30-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1469395381%2F58262592688&affiliate_id=18397350825&sub_id=catolico",
 "nome": "Terço Dezena São Bento Dupla Face Hematita Proteção Carro Veículos",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-munw0e5c1ybn14",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1430626556%2F58221253240&affiliate_id=18397350825&sub_id=catolico",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-26T19:30-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F415039646%2F21471216107&affiliate_id=18397350825&sub_id=catolico",
+"nome": "Kit Imagem Nossa Senhora Aparecida e Sagrada Família Rica em Detalhes",
+"preco": "39,50",
+"preco_de": "70,00",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lrz1msjy33twe4",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F415039646%2F21471216107&affiliate_id=18397350825&sub_id=catolico",
 "url_produto": "",
 "fb": false
 }
