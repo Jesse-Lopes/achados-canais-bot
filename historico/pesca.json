@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-18T08:39-03:00",
-"item_id": "csv:https://s.shopee.com.br/7AfpfiG2qb",
-"nome": "Lanterna Grande tatica LED P120 Super Potente Mais Forte longa alcance usar 2",
-"preco": "139,99",
-"preco_de": "",
-"cupom": "",
-"imagem": "",
-"link_tg": "https://s.shopee.com.br/7AfpfiG2qb",
-"url_produto": "",
-"fb": "2026-12-18T08:39-03:00"
-},
-{
 "ts": "2026-12-18T09:01-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1314243679%2F23197898568&affiliate_id=18397350825&sub_id=pesca",
 "nome": "Barraca para Camping Transform Azul Marinho 5/6  Pessoas – Nautika",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-823r0-moh8psx83z0p18",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F951290141%2F22498680025&affiliate_id=18397350825&sub_id=pesca",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-26T20:00-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1687489154%2F23399490410&affiliate_id=18397350825&sub_id=pesca",
+"nome": "Barraca Camping Familiar 5-6 Pessoas FORESTDOG Automática Grande Com Toldo E Tela Mosquiteiro",
+"preco": "329,00",
+"preco_de": "699,00",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mp3ffrajlds335",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1687489154%2F23399490410&affiliate_id=18397350825&sub_id=pesca",
 "url_produto": "",
 "fb": false
 }

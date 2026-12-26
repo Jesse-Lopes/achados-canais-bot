@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-18T11:30-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F313968882%2F23797437061&affiliate_id=18397350825&sub_id=gospel",
-"nome": "Livro Infantil A História de Jesus Em Quebra-cabeça | Bíblia Infantil Leia E Divirta-se 4 A 12 Anos 45 Peças",
-"preco": "23,99",
-"preco_de": "39,90",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfjs8pm4f8cnbe",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F313968882%2F23797437061&affiliate_id=18397350825&sub_id=gospel",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-18T12:00-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F373289765%2F22898860068&affiliate_id=18397350825&sub_id=gospel",
 "nome": "Bíblia para Crianças | Capa Almofadado | Azul",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-ltibtx1wfdof85",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F313968882%2F22692937421&affiliate_id=18397350825&sub_id=gospel",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-26T20:00-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F651108134%2F23791599111&affiliate_id=18397350825&sub_id=gospel",
+"nome": "Bíblia Sagrada Tamanho Médio 12,5x19 cm Com Harpa Palavras de Jesus em Vermelho Capa Dura Leão Rei",
+"preco": "25,23",
+"preco_de": "28,99",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820mc-mut9bhfrkiyo5b",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F651108134%2F23791599111&affiliate_id=18397350825&sub_id=gospel",
 "url_produto": "",
 "fb": false
 }
