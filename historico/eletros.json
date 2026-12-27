@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-18T13:00-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1648122739%2F22599209040&affiliate_id=18397350825&sub_id=eletros",
-"nome": "Máquina de Lavar Cinza Platinum Brastemp 14kg com Smart Sensor e Função Reduzir Tempo - BWJ14A9",
-"preco": "1.999,00",
-"preco_de": "",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-8258j-mv2mmchyx0qu07",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1648122739%2F22599209040&affiliate_id=18397350825&sub_id=eletros",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-18T13:30-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F811879342%2F23797350991&affiliate_id=18397350825&sub_id=eletros",
 "nome": "Forno Elétrico Britânia 36L Dupla Resistência 1500W BFE41P",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lvnah1z3wvj242",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F308244953%2F19397686174&affiliate_id=18397350825&sub_id=eletros",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-26T22:30-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F308628919%2F23732618842&affiliate_id=18397350825&sub_id=eletros",
+"nome": "Paneleiro 2 Portas para Forno e Micro-ondas 62cm Veneza Multimóveis V3679",
+"preco": "363,78",
+"preco_de": "549,90",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-7reo2-m90putqvzxk292",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F308628919%2F23732618842&affiliate_id=18397350825&sub_id=eletros",
 "url_produto": "",
 "fb": false
 }
