@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-18T20:30-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F979730489%2F23797838450&affiliate_id=18397350825&sub_id=eletros",
-"nome": "Ventilador de Teto LED 80W Lâmpada E27 Com Controle Remoto Bivolt Luminária Economica de Energia 6 lâminas 110V-220V",
-"preco": "116,90",
-"preco_de": "300,00",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk2m35unwoowee",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F979730489%2F23797838450&affiliate_id=18397350825&sub_id=eletros",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-18T21:00-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F436104412%2F12696730743&affiliate_id=18397350825&sub_id=eletros",
 "nome": "Cera Cremosa Corporal Depilsam de Micro-Ondas Mel 100G",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwi6foqo47pre8",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F711418084%2F18240198975&affiliate_id=18397350825&sub_id=eletros",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-27T06:00-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F275158536%2F3878189271&affiliate_id=18397350825&sub_id=eletros",
+"nome": "Ventilador De Teto Ventisol Fenix Branco 3 Pas Dupla Face Econômico e Silencioso - 127v",
+"preco": "229,99",
+"preco_de": "279,90",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/590a7dbd8fa59992e1d9d252b4425750",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F275158536%2F3878189271&affiliate_id=18397350825&sub_id=eletros",
 "url_produto": "",
 "fb": false
 }
