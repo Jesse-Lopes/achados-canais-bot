@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-19T07:00-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F349777793%2F56417826707&affiliate_id=18397350825&sub_id=barba",
-"nome": "Máquina de Cortar Cabelo Profissional Wahl Legend 127V com Fio e 8 Pentes",
-"preco": "431,59",
-"preco_de": "719,32",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mts4sufio6bmdc",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F349777793%2F56417826707&affiliate_id=18397350825&sub_id=barba",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-19T07:31-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1454161052%2F46457492488&affiliate_id=18397350825&sub_id=barba",
 "nome": "Kit Masculino Imortal Amakha Paris - Hidratante de 80ML + Body Splash de 100ML",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m504hzpm3ueq01",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1356924405%2F22493645558&affiliate_id=18397350825&sub_id=barba",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-27T16:00-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1356924405%2F18498033745&affiliate_id=18397350825&sub_id=barba",
+"nome": "Kit 3 unidades  Grecin 5 Color Gel Tintura Barba e Bigode Castanho Claro M-80 28g - Cobre os fios grisalhos em 5 minutos",
+"preco": "155,47",
+"preco_de": "201,90",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m504hzpvxtg07d",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1356924405%2F18498033745&affiliate_id=18397350825&sub_id=barba",
 "url_produto": "",
 "fb": false
 }
