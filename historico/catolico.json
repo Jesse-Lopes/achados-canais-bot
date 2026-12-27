@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-18T23:00-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F939329537%2F55018531894&affiliate_id=18397350825&sub_id=catolico",
-"nome": "KIT 5/10/15 Entremeio São Bento Dourado Cataforético Dupla Face Para Fazer Terço Chaveiro Artesanato",
-"preco": "18,90",
-"preco_de": "25,90",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820l4-mto9k1v3jyf59b",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F939329537%2F55018531894&affiliate_id=18397350825&sub_id=catolico",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-18T23:30-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F756372197%2F58269245370&affiliate_id=18397350825&sub_id=catolico",
 "nome": "Trio Casinha de Natal em MDF Cru Porta Vela com Luz LED Decoração Natalina Presépio Enfeite Mesa",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820mg-mud0q0poya688d",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F367089147%2F58220592998&affiliate_id=18397350825&sub_id=catolico",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-27T08:30-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1938484007%2F58223979828&affiliate_id=18397350825&sub_id=catolico",
+"nome": "KIT PRESÉPIO SAGRADA FAMÍLIA COM ÁRVORE DE NATAL E BANDEJA DECORATIVA PORTA VELA E VELA LED – Decoração Natalina",
+"preco": "79,90",
+"preco_de": "",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mw72n3610ttv34",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1938484007%2F58223979828&affiliate_id=18397350825&sub_id=catolico",
 "url_produto": "",
 "fb": false
 }
