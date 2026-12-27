@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-18T15:00-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1219505571%2F22498648532&affiliate_id=18397350825&sub_id=barba",
-"nome": "Kemei 8539 Máquina De Cortar Cabelo Masculino Profissional Sem Fio Recarregável Aparador Display LED",
-"preco": "239,99",
-"preco_de": "499,99",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820m5-ms4763rs4t1j94",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1219505571%2F22498648532&affiliate_id=18397350825&sub_id=barba",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-18T15:30-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F450997010%2F22726999902&affiliate_id=18397350825&sub_id=barba",
 "nome": "Aparador De Cabelo Kemei Elétrico De Barbear 3 Em 1 De Nariz Homens Barba Sem Fio Recarregável",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mwraxf2cnvnk1a",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F495285432%2F22199542477&affiliate_id=18397350825&sub_id=barba",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-27T00:00-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F384064825%2F23398183151&affiliate_id=18397350825&sub_id=barba",
+"nome": "Máquina De Cabelo e Barba Kemei MAX-5090 Para Homens Profissional Máquina De Corte Barbeador Elétrico",
+"preco": "95,00",
+"preco_de": "188,00",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m5x1tlv7cww5d1",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F384064825%2F23398183151&affiliate_id=18397350825&sub_id=barba",
 "url_produto": "",
 "fb": false
 }
