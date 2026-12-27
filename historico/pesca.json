@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-18T16:30-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F442506479%2F19897656435&affiliate_id=18397350825&sub_id=pesca",
-"nome": "Caixa Térmica Cooler Bolsa 15 Litros Floripa Para Praia Camping Viagem Com Alça 22 Latas Termolar Cores Variadas",
-"preco": "65,90",
-"preco_de": "71,37",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-ltfncq5blgqne4",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F442506479%2F19897656435&affiliate_id=18397350825&sub_id=pesca",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-18T17:00-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F442506479%2F14306955746&affiliate_id=18397350825&sub_id=pesca",
 "nome": "Caixa Térmica 20 Litros Termolar Cooler Com Alça Trava Para Pesca Camping Praia Lazer 24 Latas",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lqkwpfawmw4nd9",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F408128510%2F19028001770&affiliate_id=18397350825&sub_id=pesca",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-27T03:30-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1063922972%2F44710954170&affiliate_id=18397350825&sub_id=pesca",
+"nome": "Tenda Gazebo Barraca Camping Portatil Tela Toldo 3m X 5m",
+"preco": "219,00",
+"preco_de": "499,00",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-mrsd0qb84mpy93",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1063922972%2F44710954170&affiliate_id=18397350825&sub_id=pesca",
 "url_produto": "",
 "fb": false
 }
