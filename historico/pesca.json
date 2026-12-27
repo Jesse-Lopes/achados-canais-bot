@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-19T04:00-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F881405757%2F22893486223&affiliate_id=18397350825&sub_id=pesca",
-"nome": "Caixa Térmica Cooler 75 Litros MOR com Alça Capacidade de 110 Latinhas",
-"preco": "319,99",
-"preco_de": "399,99",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2s3pbqkw3r955",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F881405757%2F22893486223&affiliate_id=18397350825&sub_id=pesca",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-19T04:31-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1932427736%2F58218879353&affiliate_id=18397350825&sub_id=pesca",
 "nome": "Colchão Inflável Casal Cama De Campanha 203*154*44cm Bomba Inflável Com Bateria De Lítio Integrada",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820lt-mvc1wtcn2vpf36",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1053378287%2F58216217566&affiliate_id=18397350825&sub_id=pesca",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-27T15:00-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1655406395%2F58263585660&affiliate_id=18397350825&sub_id=pesca",
+"nome": "Cooler De Cpu Air Cooler Gamer Dual Fan Conector 4 Pinos Rolamento Hidraulico Eficiente",
+"preco": "95,99",
+"preco_de": "300,00",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mq6jxo3wo6pudc",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1655406395%2F58263585660&affiliate_id=18397350825&sub_id=pesca",
 "url_produto": "",
 "fb": false
 }
