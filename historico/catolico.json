@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-19T04:30-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F983236013%2F58271405302&affiliate_id=18397350825&sub_id=catolico",
-"nome": "Porta crachá personalizado retrátil medalha São Bento",
-"preco": "29,90",
-"preco_de": "",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134201-820m1-muqq40r2n4eb8f",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F983236013%2F58271405302&affiliate_id=18397350825&sub_id=catolico",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-19T05:00-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F847663079%2F23395180338&affiliate_id=18397350825&sub_id=catolico",
 "nome": "Base Redonda para Crochê Fio de Malha Natal – Presépio Feliz Natal 13cm – Várias Cores",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-ln30bdihmt4r1f",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F614508245%2F23097065769&affiliate_id=18397350825&sub_id=catolico",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-27T14:30-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F480104131%2F19499550341&affiliate_id=18397350825&sub_id=catolico",
+"nome": "Manjedoura 46 cm Mdf Natal Casinha Presépio Decoração",
+"preco": "88,00",
+"preco_de": "",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1x5is6dujnsd8",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F480104131%2F19499550341&affiliate_id=18397350825&sub_id=catolico",
 "url_produto": "",
 "fb": false
 }
