@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-18T20:00-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F450997010%2F53100838889&affiliate_id=18397350825&sub_id=barba",
-"nome": "Kemei KM-1911 Máquina De Cortar Cabelo Profissional Para Homens Lâmina DLC Rotor Externo Motor Sem Escova Com Carregador",
-"preco": "235,00",
-"preco_de": "470,00",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mgos3zvwe77t87",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F450997010%2F53100838889&affiliate_id=18397350825&sub_id=barba",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-18T20:30-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F450997010%2F22896954639&affiliate_id=18397350825&sub_id=barba",
 "nome": "Aparador De Cabelo Kemei De Nariz E Orelha Homem Mulher USB Recarregável Barba Facial Kit De Para O Corpo",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820lt-mt6r5g4yp1508a",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F349777793%2F49617924982&affiliate_id=18397350825&sub_id=barba",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-27T05:00-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F349777793%2F22691127447&affiliate_id=18397350825&sub_id=barba",
+"nome": "Pente De Madeira Para Barba E Bigode Marco Boni Antiestático Ref 1405",
+"preco": "37,81",
+"preco_de": "57,25",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-7qukw-lgch604l6ni76f",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F349777793%2F22691127447&affiliate_id=18397350825&sub_id=barba",
 "url_produto": "",
 "fb": false
 }
