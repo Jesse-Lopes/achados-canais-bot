@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-18T23:30-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1177319319%2F58201881156&affiliate_id=18397350825&sub_id=auto",
-"nome": "Gancho Universal Para Encosto De Cabeça De Assento De Carro-Duplo Couro Premium Cabide De Liga Grande Com Suporte Carpei",
-"preco": "10,99",
-"preco_de": "27,99",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mqf44teu3bpc0b",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1177319319%2F58201881156&affiliate_id=18397350825&sub_id=auto",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-19T00:00-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F436682589%2F23994331671&affiliate_id=18397350825&sub_id=auto",
 "nome": "Kit 2 Capacete Fechado Pro Tork Stealth Solid Viseira Fumê",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/0503bc401d4bc80718ca5f0aa8b2ae1c",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F307813655%2F8106164941&affiliate_id=18397350825&sub_id=auto",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-27T12:00-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F688225509%2F58260289505&affiliate_id=18397350825&sub_id=auto",
+"nome": "Capacete Moto Aberto Race Tech Play Preto Fosco Urbano Ventilado Original Novo Feminino Masculino",
+"preco": "239,20",
+"preco_de": "299,00",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134201-820lt-mtsfpvlda41vb5",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F688225509%2F58260289505&affiliate_id=18397350825&sub_id=auto",
 "url_produto": "",
 "fb": false
 }

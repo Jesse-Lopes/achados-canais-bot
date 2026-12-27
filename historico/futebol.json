@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-19T01:30-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1689233909%2F58205327037&affiliate_id=18397350825&sub_id=futebol",
-"nome": "Chaveiro Personalizado Nome + Bola de Futebol 3D - Diversas Cores",
-"preco": "17,22",
-"preco_de": "22,95",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820mc-mqvakhay4f7l7f",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1689233909%2F58205327037&affiliate_id=18397350825&sub_id=futebol",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-19T02:00-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1614877278%2F45621670382&affiliate_id=18397350825&sub_id=futebol",
 "nome": "Chuteira Umbro Society UX Jr Infantil Juvenil Menino Sem Cadarço Original",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-82601-mkntrejj8ttzae",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1337527569%2F58255179646&affiliate_id=18397350825&sub_id=futebol",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-27T12:00-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1891322681%2F58266344484&affiliate_id=18397350825&sub_id=futebol",
+"nome": "Chuteira de Campo Mizuno Morelia Classic MD",
+"preco": "399,99",
+"preco_de": "",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-825a9-mwfwf0pzczyb1c",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1891322681%2F58266344484&affiliate_id=18397350825&sub_id=futebol",
 "url_produto": "",
 "fb": false
 }
