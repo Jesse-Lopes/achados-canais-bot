@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-18T17:00-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F450997010%2F25935275466&affiliate_id=18397350825&sub_id=barba",
-"nome": "Kemei 2035 Máquina De Cortar Cabelo Barbeiro Profissional Aparador Sem Fio Motor Magnético Cortador De Masculino 9000 RP",
-"preco": "214,00",
-"preco_de": "428,00",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/cn-11134207-7r98o-lzenf0tw3l9v04",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F450997010%2F25935275466&affiliate_id=18397350825&sub_id=barba",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-18T17:30-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F450997010%2F19243724931&affiliate_id=18397350825&sub_id=barba",
 "nome": "Aparador De Cabelo Kemei Original Sem Fio Para Homens Potente Máquina De Corte Recarregável Elétrica De Barba Ajustável",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820m3-mpankjilperp10",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F482939517%2F58211945542&affiliate_id=18397350825&sub_id=barba",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-27T02:00-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1295467768%2F58214220132&affiliate_id=18397350825&sub_id=barba",
+"nome": "KIT COM BODY SPLASH BARBARIUS + HIDRATANTE DESODORANTE MASCULINO 200G - PRIMACIAL PERFUME AMADEIRADO",
+"preco": "99,90",
+"preco_de": "159,90",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-mqnd6x6wsruo5b",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1295467768%2F58214220132&affiliate_id=18397350825&sub_id=barba",
 "url_produto": "",
 "fb": false
 }
