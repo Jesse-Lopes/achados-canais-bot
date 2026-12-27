@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-18T11:01-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1063922972%2F22093431701&affiliate_id=18397350825&sub_id=pesca",
-"nome": "Barraca Camping Acampamento8-12 Pessoas Impermeavel 4000mm Joyfox Barraca Familiar Grande 380*260*195cm",
-"preco": "1.088,00",
-"preco_de": "2.999,00",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m14zsan3848j7a",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1063922972%2F22093431701&affiliate_id=18397350825&sub_id=pesca",
-"url_produto": "",
-"fb": "2026-12-18T11:01-03:00"
-},
-{
 "ts": "2026-12-18T11:30-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F984366979%2F22197295983&affiliate_id=18397350825&sub_id=pesca",
 "nome": "Colchão Inflável Casal Dura-Beam Classic Downy Full 273Kg Com Válvula 2 em 1 Intex",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820lq-mpc0e4ip48ar48",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1687489154%2F58262303008&affiliate_id=18397350825&sub_id=pesca",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-26T22:00-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1063922972%2F18797628400&affiliate_id=18397350825&sub_id=pesca",
+"nome": "Barraca Camping Automatica Impermeavel 1500mm 3-4 Pessoas 215*215*145cm JOYFOX",
+"preco": "279,00",
+"preco_de": "499,00",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820mg-mqh2a7gkim0y22",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1063922972%2F18797628400&affiliate_id=18397350825&sub_id=pesca",
 "url_produto": "",
 "fb": false
 }
