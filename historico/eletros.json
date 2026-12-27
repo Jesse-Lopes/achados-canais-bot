@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-19T01:30-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1050213612%2F22697351082&affiliate_id=18397350825&sub_id=eletros",
-"nome": "Ventilador de Coluna Mondial Super Power 6 Pás VSP-40C-NB - 40cm 220V",
-"preco": "199,90",
-"preco_de": "289,90",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-821d2-mgzhbb5roetkcb",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1050213612%2F22697351082&affiliate_id=18397350825&sub_id=eletros",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-19T02:00-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F984366979%2F23393580679&affiliate_id=18397350825&sub_id=eletros",
 "nome": "Kit Balcão Turim com Fogão Cooktop 4 Bocas Itatiaia Preto",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-825au-mvoo5azk5sld19",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F648928964%2F21597670743&affiliate_id=18397350825&sub_id=eletros",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-27T11:00-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F340477685%2F20599891482&affiliate_id=18397350825&sub_id=eletros",
+"nome": "Fogão Elétrico Portátil Cooktop 2 Bocas 2000W Extream",
+"preco": "122,90",
+"preco_de": "199,00",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-824h1-mfmwa334b2885c",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F340477685%2F20599891482&affiliate_id=18397350825&sub_id=eletros",
 "url_produto": "",
 "fb": false
 }
