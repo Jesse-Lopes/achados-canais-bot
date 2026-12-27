@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-19T03:00-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F303439692%2F10927625331&affiliate_id=18397350825&sub_id=catolico",
-"nome": "Adesivo Decorativo Terço Nossa Senhora Aparecida Decoração Religiosa",
-"preco": "16,00",
-"preco_de": "",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/68a64e6d1a87725b3e08e30a04786db8",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F303439692%2F10927625331&affiliate_id=18397350825&sub_id=catolico",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-19T03:30-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F762167039%2F58214864350&affiliate_id=18397350825&sub_id=catolico",
 "nome": "ESCAPULÁRIO FEMININO SÃO BENTO FOLHEADO A OURO 18K",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m72gbtlspueo50",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F361204973%2F23493199324&affiliate_id=18397350825&sub_id=catolico",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-27T13:00-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1765833896%2F58220349181&affiliate_id=18397350825&sub_id=catolico",
+"nome": "Presépio de Natal Minimalista 3 Peças Sagrada Família Reis Magos Pastor Decoração Natalina Impressão 3D",
+"preco": "32,90",
+"preco_de": "",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820ll-mu9fk0qz7if6e9",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1765833896%2F58220349181&affiliate_id=18397350825&sub_id=catolico",
 "url_produto": "",
 "fb": false
 }

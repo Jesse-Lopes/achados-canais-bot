@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-19T04:00-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F465344451%2F21397679672&affiliate_id=18397350825&sub_id=papelaria",
-"nome": "Kit Até 50 Adesivos de Frases Variadas do Momento para Carro, Moto, Caderno, Notebook",
-"preco": "16,15",
-"preco_de": "19,00",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m5oe8lpzc6thb9",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F465344451%2F21397679672&affiliate_id=18397350825&sub_id=papelaria",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-19T04:31-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F441234830%2F6788882803&affiliate_id=18397350825&sub_id=papelaria",
 "nome": "Mochila Cavalera Escolar Feminina Passeio Preta Dourada Acetinada 17L",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-mpsdebaiwfep96",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F436723291%2F23693669227&affiliate_id=18397350825&sub_id=papelaria",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-27T13:00-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F436723291%2F22893635718&affiliate_id=18397350825&sub_id=papelaria",
+"nome": "Lápis de Cor 12 Cores Eternal Infinito Lápis de Colorir Borracha Material Escolar Lápis Pintar VMP",
+"preco": "21,90",
+"preco_de": "59,90",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mukphig2h0qq27",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F436723291%2F22893635718&affiliate_id=18397350825&sub_id=papelaria",
 "url_produto": "",
 "fb": false
 }
