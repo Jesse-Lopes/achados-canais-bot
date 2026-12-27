@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-18T18:00-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F651108134%2F15362524370&affiliate_id=18397350825&sub_id=gospel",
-"nome": "Bíblia Sagrada Tamanho Grande com Harpa Palavras de Jesus em Vermelho Capa Vinho",
-"preco": "28,80",
-"preco_de": "31,99",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820ln-mv6dan0axeyq44",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F651108134%2F15362524370&affiliate_id=18397350825&sub_id=gospel",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-18T18:30-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F380531074%2F22493690007&affiliate_id=18397350825&sub_id=gospel",
 "nome": "Bíblia Sagrada Letra Grande e Média Capa Dura e Luxo Couro Soft Flexível Ideal para o Dia a Dia",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259v-mts59p52f2f67d",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F373289765%2F53068662864&affiliate_id=18397350825&sub_id=gospel",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-27T02:30-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F651108134%2F18099036121&affiliate_id=18397350825&sub_id=gospel",
+"nome": "Bíblia de Estudo Da Mulher de Deus - Luxo - Falas de Jesus em Realce - Com índice",
+"preco": "82,65",
+"preco_de": "94,99",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820lq-mvbuxxt5tgxud1",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F651108134%2F18099036121&affiliate_id=18397350825&sub_id=gospel",
 "url_produto": "",
 "fb": false
 }
