@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-18T22:30-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F805449066%2F21399258631&affiliate_id=18397350825&sub_id=ferramentas",
-"nome": "Esmerilhadeira Angular 4.1/2 (115mm) 650W Black Decker",
-"preco": "251,90",
-"preco_de": "333,90",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lvsyl1ubn9ykf4",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F805449066%2F21399258631&affiliate_id=18397350825&sub_id=ferramentas",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-18T23:00-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F484042159%2F22094102325&affiliate_id=18397350825&sub_id=ferramentas",
 "nome": "Chave De Impacto Parafusadeira Trato Sem Fio com Bateria 21V Maleta",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-7qukw-lj5m8e0j1nhxef",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F408128510%2F9898313637&affiliate_id=18397350825&sub_id=ferramentas",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-27T09:00-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1333507062%2F58205531953&affiliate_id=18397350825&sub_id=ferramentas",
+"nome": "Kit Ferramentas Rede RJ45 Alicate Crimpador Testador 10 Peças",
+"preco": "103,99",
+"preco_de": "199,99",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-81zu8-mky3l6epvvuqc2",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1333507062%2F58205531953&affiliate_id=18397350825&sub_id=ferramentas",
 "url_produto": "",
 "fb": false
 }
