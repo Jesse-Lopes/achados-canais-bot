@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-18T13:00-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1125005184%2F28027058322&affiliate_id=18397350825&sub_id=ferramentas",
-"nome": "Chave De Impacto Parafusadeira Furadeira 2 Baterias 21v",
-"preco": "280,99",
-"preco_de": "619,75",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mibcjai47u2vbc",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1125005184%2F28027058322&affiliate_id=18397350825&sub_id=ferramentas",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-18T13:30-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F489001115%2F10464504805&affiliate_id=18397350825&sub_id=ferramentas",
 "nome": "Caixa plástica para ferramentas com rodas 23\" - CAR BOX 5100 - Arqplast",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mvefrv11uyo378",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1125005184%2F21299368074&affiliate_id=18397350825&sub_id=ferramentas",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-26T23:30-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F627790091%2F18299325431&affiliate_id=18397350825&sub_id=ferramentas",
+"nome": "Politriz Automotiva 700W Profissional para Carro Enceradeira Lixadeira",
+"preco": "139,24",
+"preco_de": "399,95",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mszudqrcbnk78b",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F627790091%2F18299325431&affiliate_id=18397350825&sub_id=ferramentas",
 "url_produto": "",
 "fb": false
 }
