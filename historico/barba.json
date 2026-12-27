@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-18T16:30-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1186779187%2F23297507227&affiliate_id=18397350825&sub_id=barba",
-"nome": "Navalha Para Desfiar Reta Dompel 4274 Aço Inox Profissional",
-"preco": "19,54",
-"preco_de": "48,03",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdwg-lyz36jmwmm946b",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1186779187%2F23297507227&affiliate_id=18397350825&sub_id=barba",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-18T17:00-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F450997010%2F25935275466&affiliate_id=18397350825&sub_id=barba",
 "nome": "Kemei 2035 Máquina De Cortar Cabelo Barbeiro Profissional Aparador Sem Fio Motor Magnético Cortador De Masculino 9000 RP",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-822wu-mo5mcfwve51g48",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1414801857%2F47110388866&affiliate_id=18397350825&sub_id=barba",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-27T01:30-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F482939517%2F58211945542&affiliate_id=18397350825&sub_id=barba",
+"nome": "Kit 10 Peças Tesoura Barbeiro Fio Navalha E Desfiadeira + Acessórios",
+"preco": "54,99",
+"preco_de": "97,10",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820m3-mpankjilperp10",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F482939517%2F58211945542&affiliate_id=18397350825&sub_id=barba",
 "url_produto": "",
 "fb": false
 }
