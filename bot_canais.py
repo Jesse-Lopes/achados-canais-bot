@@ -33,7 +33,7 @@ STATE = BASE / "state.json"
 HIST = BASE / "historico"
 BRT = timezone(timedelta(hours=-3))
 LINKS_OK = ("https://s.shopee.com.br/", "https://shope.ee/", "https://meli.la/", "https://mercadolivre.com/sec/")
-ABERTURAS = ["ACHADO DO DIA", "OLHA ESSE PREÇO", "CORRE QUE ACABA", "SEPAREI PRA VOCÊS", "OFERTA CONFERIDA", "TÁ BARATINHO"]
+ABERTURA = "OFERTA CONFERIDA"      # título padrão de todo post (formato definido pelo dono em 27/12/2026)
 SLOTS_FB = [6, 12, 18, 21]          # horários dos posts no Facebook (Brasília)
 NOTA_MIN, VENDAS_MIN = 4.5, 30      # filtro de qualidade dos achados da API
 SEM_REPETIR = 400                   # quantos itens recentes por canal nunca repetem
@@ -123,7 +123,6 @@ def linhas_preco(it: dict, esc=html.escape, html_ok=True) -> list[str]:
     return out
 
 
-LINKS_CURTOS = ("https://s.shopee.com.br/", "https://meli.la/")
 NOME_MAX = 80
 
 
@@ -151,15 +150,15 @@ def cupom_canal(c: dict, it: dict) -> tuple[str, str]:
 
 
 def legenda_tg(c: dict, it: dict, link: str) -> str:
-    linhas = [f"<b>{random.choice(ABERTURAS)}</b> {c['emoji']}", "", html.escape(nome_curto(it["nome"])), ""]
+    linhas = [f"<b>{ABERTURA}</b> {c['emoji']}", "", html.escape(nome_curto(it["nome"])), ""]
     linhas += linhas_preco(it)
-    lk = html.escape(link)
-    compra = f"🛒 Compre aqui: {lk}" if link.startswith(LINKS_CURTOS) else f'🛒 <a href="{lk}"><b>Compre aqui na Shopee</b></a>'
     cupom, destaque = cupom_canal(c, it)
     linhas.append("")
-    if cupom:
-        linhas.append(f"🎟️ Cupom {html.escape(destaque)}: {cupom}" if destaque else f"🎟️ Cupons do dia: {cupom}")
-    linhas += [compra, "",
+    if cupom:  # link embutido na palavra "Cupons"
+        extra = f" {html.escape(destaque)}" if destaque else ""
+        linhas += [f'🎟️ <a href="{html.escape(cupom)}">Cupons</a>{extra}', ""]
+    # link de afiliado à mostra, sem texto por cima
+    linhas += [f"🛒 {html.escape(link)}", "",
                f"<i>{html.escape(random.choice(c['falas']))}</i>", "<i>Preço e estoque podem mudar a qualquer momento.</i>"]
     return "\n".join(linhas)
 
