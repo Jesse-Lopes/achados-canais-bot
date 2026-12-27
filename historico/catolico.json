@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-19T04:00-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F373289765%2F23099004329&affiliate_id=18397350825&sub_id=catolico",
-"nome": "Aos Olhos do pai Nossa Verdadeira Imagem no Espelho de Deus | Regina Franklin",
-"preco": "17,90",
-"preco_de": "",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134201-820lr-mtd87bmntiwxfd",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F373289765%2F23099004329&affiliate_id=18397350825&sub_id=catolico",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-19T04:30-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F983236013%2F58271405302&affiliate_id=18397350825&sub_id=catolico",
 "nome": "Porta crachá personalizado retrátil medalha São Bento",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/782b20641ed73083e63b373ace715e4c",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F357958477%2F16073337277&affiliate_id=18397350825&sub_id=catolico",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-27T14:00-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F614508245%2F23097065769&affiliate_id=18397350825&sub_id=catolico",
+"nome": "Mini Manjedoura 12cm Presépio Natal Decoração Mdf",
+"preco": "16,90",
+"preco_de": "",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-ln30bdihmt4r1f",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F614508245%2F23097065769&affiliate_id=18397350825&sub_id=catolico",
 "url_produto": "",
 "fb": false
 }
