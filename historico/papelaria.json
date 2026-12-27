@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-18T15:00-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F378521219%2F9811865229&affiliate_id=18397350825&sub_id=papelaria",
-"nome": "Caderno Inteligente, Grande, (215x280mm), Basic Black, 80 Folhas",
-"preco": "140,90",
-"preco_de": "169,90",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m5wttw48v5n4cb",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F378521219%2F9811865229&affiliate_id=18397350825&sub_id=papelaria",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-18T15:30-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F441234830%2F15294198025&affiliate_id=18397350825&sub_id=papelaria",
 "nome": "Kit Mochila Escolar Infantil Aranha Menino Menina Espaçosa Estojo Lancheira",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rccm-lte5qzmh4yocb9",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F721033344%2F23597421919&affiliate_id=18397350825&sub_id=papelaria",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-27T00:30-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F479054821%2F8681355093&affiliate_id=18397350825&sub_id=papelaria",
+"nome": "Lápis de cor 48 cores com 24 lápis bicolor 120624G\\314949 Faber-Castell",
+"preco": "55,90",
+"preco_de": "60,23",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-825ah-mrfuce3gcvt23f",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F479054821%2F8681355093&affiliate_id=18397350825&sub_id=papelaria",
 "url_produto": "",
 "fb": false
 }
