@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-18T22:00-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F313968882%2F23997461081&affiliate_id=18397350825&sub_id=gospel",
-"nome": "Livro 365 Atividades Bíblicas Para Crianças | Livro Infantil Bíblia",
-"preco": "22,99",
-"preco_de": "29,90",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfk911sazsavb1",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F313968882%2F23997461081&affiliate_id=18397350825&sub_id=gospel",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-18T22:30-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F313968882%2F22897410718&affiliate_id=18397350825&sub_id=gospel",
 "nome": "Livro Orações Dos Pequenos Corações Bíblia Infantil Orações Para Crianças | Lindas Ilustrações | Capa Dura Almofadada",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-mooe1l4akidi35",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1045133925%2F22198184658&affiliate_id=18397350825&sub_id=gospel",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-27T06:30-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F400905650%2F18397687293&affiliate_id=18397350825&sub_id=gospel",
+"nome": "Bíblia The Purpose Book | A21 | Letra normal | Espaço para anotações | Capa Couro Soft Janela",
+"preco": "249,94",
+"preco_de": "",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lvkfws5f3phlc7",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F400905650%2F18397687293&affiliate_id=18397350825&sub_id=gospel",
 "url_produto": "",
 "fb": false
 }
