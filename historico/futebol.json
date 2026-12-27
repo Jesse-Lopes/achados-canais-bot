@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-19T04:30-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1172340783%2F58210733458&affiliate_id=18397350825&sub_id=futebol",
-"nome": "Chuteira Mizuno Society Regent AS Masculina",
-"preco": "227,91",
-"preco_de": "239,90",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-8258v-mtzlbyvsgdfp5e",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1172340783%2F58210733458&affiliate_id=18397350825&sub_id=futebol",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-19T05:00-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F455834389%2F9375406680&affiliate_id=18397350825&sub_id=futebol",
 "nome": "Forma BWB Com Silicone(3partes) Para Chocolate-Bola Especial 300g.Para Festas Jogos de Futebol (CHOCO)",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-820mr-mntzj30uwmis07",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1337527569%2F53659925468&affiliate_id=18397350825&sub_id=futebol",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-27T15:30-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1337527569%2F52064044399&affiliate_id=18397350825&sub_id=futebol",
+"nome": "Luva Umbro Goleiro Velocita Preta",
+"preco": "138,90",
+"preco_de": "",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-825ah-mqoryfj1hxcd1b",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1337527569%2F52064044399&affiliate_id=18397350825&sub_id=futebol",
 "url_produto": "",
 "fb": false
 }
