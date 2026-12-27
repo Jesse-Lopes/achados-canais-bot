@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-19T00:00-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F939329537%2F58250357502&affiliate_id=18397350825&sub_id=catolico",
-"nome": "Kit 20 Entremeio Anjo Anjinho Vazado Níquel Brilhante Para Fazer Terço Colar Pulseira Religiosa",
-"preco": "56,90",
-"preco_de": "75,00",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgp9zuv1mc5g7b",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F939329537%2F58250357502&affiliate_id=18397350825&sub_id=catolico",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-19T00:30-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F485028135%2F58251800202&affiliate_id=18397350825&sub_id=catolico",
 "nome": "Terço Católico Com Contas Em Coração",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-mv2bjrlbfpxe2c",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1932076654%2F58222102851&affiliate_id=18397350825&sub_id=catolico",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-27T10:00-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1107534543%2F58220905001&affiliate_id=18397350825&sub_id=catolico",
+"nome": "Presépio de Natal para Colorir Infantil Kit com Canetinhas",
+"preco": "59,90",
+"preco_de": "",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820ln-muiokm64k26900",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1107534543%2F58220905001&affiliate_id=18397350825&sub_id=catolico",
 "url_produto": "",
 "fb": false
 }
