@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-19T05:30-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1702440321%2F22499460922&affiliate_id=18397350825&sub_id=pesca",
-"nome": "Vara de Molinete 1,80M 200g 20-50lb 2 Partes JOYFOX",
-"preco": "45,00",
-"preco_de": "119,00",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820lk-mny0foyhr3lt1d",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1702440321%2F22499460922&affiliate_id=18397350825&sub_id=pesca",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-19T06:00-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1702440321%2F23395174173&affiliate_id=18397350825&sub_id=pesca",
 "nome": "Barraca Automática 3-4 Pessoas para Camping Praia Pesca com Tela Mosquiteira e Ventilação JOYFOX",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-mphlleadr3lt08",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1702440321%2F22999497303&affiliate_id=18397350825&sub_id=pesca",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-27T16:30-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1232299933%2F54559444438&affiliate_id=18397350825&sub_id=pesca",
+"nome": "Cooler Fan ARGB 120mm Gamer Gabinete 1300 RPM Silencioso LED RGB 5V 3 Pinos Unitário",
+"preco": "27,88",
+"preco_de": "93,00",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820le-mu7w8j3a7w1t89",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1232299933%2F54559444438&affiliate_id=18397350825&sub_id=pesca",
 "url_produto": "",
 "fb": false
 }
