@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-18T19:30-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1396264576%2F45321202176&affiliate_id=18397350825&sub_id=barba",
-"nome": "BEIERMEI Hidratante Corporal Masculino Perfumado 200ml Loção para Uso Diário",
-"preco": "54,80",
-"preco_de": "118,00",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-mv4k1mabicqq54",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1396264576%2F45321202176&affiliate_id=18397350825&sub_id=barba",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-18T20:00-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F450997010%2F53100838889&affiliate_id=18397350825&sub_id=barba",
 "nome": "Kemei KM-1911 Máquina De Cortar Cabelo Profissional Para Homens Lâmina DLC Rotor Externo Motor Sem Escova Com Carregador",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-mw9246ndgh6o67",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F349777793%2F41434469860&affiliate_id=18397350825&sub_id=barba",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-27T04:30-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F349777793%2F49617924982&affiliate_id=18397350825&sub_id=barba",
+"nome": "Kit Tintura para Barba e Bigode Beautify Pro Castanho Médio 50ml com Oxidante",
+"preco": "49,90",
+"preco_de": "83,17",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820lt-mt6r5g4yp1508a",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F349777793%2F49617924982&affiliate_id=18397350825&sub_id=barba",
 "url_produto": "",
 "fb": false
 }
