@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-19T10:00-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1063922972%2F44409997119&affiliate_id=18397350825&sub_id=pesca",
-"nome": "Forestdog Barraca Camping 8 Pessoas Impermeavel 2000mm Acampamento 240*240*140cm UPF 50+",
-"preco": "269,00",
-"preco_de": "699,00",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mckfbdg2kzsi6e",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1063922972%2F44409997119&affiliate_id=18397350825&sub_id=pesca",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-19T10:30-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F627750190%2F19899385911&affiliate_id=18397350825&sub_id=pesca",
 "nome": "Water Cooler Pichau Lunara, ARGB, 360mm, Preto, PG-LR360-BK01",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rbl0-loo5ngc4gxavfb",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F854590033%2F20099177536&affiliate_id=18397350825&sub_id=pesca",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-27T20:30-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F719930213%2F23291109498&affiliate_id=18397350825&sub_id=pesca",
+"nome": "Caixa Térmica SUV Cooler 32 Litros TERMOLAR",
+"preco": "159,90",
+"preco_de": "179,90",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820l5-mwbgctciv6dc42",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F719930213%2F23291109498&affiliate_id=18397350825&sub_id=pesca",
 "url_produto": "",
 "fb": false
 }

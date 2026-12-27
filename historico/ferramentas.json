@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-19T10:30-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1655406395%2F22794967138&affiliate_id=18397350825&sub_id=ferramentas",
-"nome": "Kit Alicate de Crimpar Terminais Ilhós 0,25 a 10mm² + 2400 Terminais Catraca Luatek",
-"preco": "65,88",
-"preco_de": "498,00",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820l4-mo8eo2421i4h95",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1655406395%2F22794967138&affiliate_id=18397350825&sub_id=ferramentas",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-19T11:00-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1042011939%2F54452459377&affiliate_id=18397350825&sub_id=ferramentas",
 "nome": "Lixadeira de Cinta Modelo 7640, Potência de 900W Com Maleta e Acessórios Skil",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820ln-mv3m3vohbls306",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1708616618%2F23899872250&affiliate_id=18397350825&sub_id=ferramentas",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-27T20:30-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F408128510%2F23513452258&affiliate_id=18397350825&sub_id=ferramentas",
+"nome": "Kit Jogo Brocas Bits Com 125 Peças Profissional Madeira Concreto Ferro Plástico - WESCO WS9958",
+"preco": "269,99",
+"preco_de": "",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134201-23010-u21wdnope6lvda",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F408128510%2F23513452258&affiliate_id=18397350825&sub_id=ferramentas",
 "url_produto": "",
 "fb": false
 }
