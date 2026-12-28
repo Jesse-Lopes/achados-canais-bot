@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-19T13:00-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F299222557%2F22194176086&affiliate_id=18397350825&sub_id=pesca",
-"nome": "Saco de Dormir para Gatos – Cama em Pelúcia 360° Lavável - Ninho Aconchegante para Gatos e Cães Pequenos",
-"preco": "19,99",
-"preco_de": "49,99",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mb3vf90ig03z83",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F299222557%2F22194176086&affiliate_id=18397350825&sub_id=pesca",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-19T13:30-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1932427736%2F58268907626&affiliate_id=18397350825&sub_id=pesca",
 "nome": "Vara de Molinete 1,80M 200g 20-50lb 2 Partes  JOYFOX",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-mwjnpft79m9sb4",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1932427736%2F22195302283&affiliate_id=18397350825&sub_id=pesca",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-27T23:30-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F312562349%2F19397315714&affiliate_id=18397350825&sub_id=pesca",
+"nome": "[Com Caixa] VEITHDIA 6110 Óculos De Sol Polarizados Masculinos E Femininos De Aço Inoxidável + Armação retro Quadrada TR",
+"preco": "88,99",
+"preco_de": "194,00",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/cb89aeb77fd5e3b38dbc987d6714720c",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F312562349%2F19397315714&affiliate_id=18397350825&sub_id=pesca",
 "url_produto": "",
 "fb": false
 }
