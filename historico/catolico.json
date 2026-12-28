@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-20T05:30-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F459809099%2F21297085465&affiliate_id=18397350825&sub_id=catolico",
-"nome": "Terço Decenario em pulseira - Fé, Proteção e Delicadeza no seu dia a dia",
-"preco": "10,00",
-"preco_de": "",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-log3q7fns47b11",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F459809099%2F21297085465&affiliate_id=18397350825&sub_id=catolico",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-20T06:00-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F456561569%2F46369269737&affiliate_id=18397350825&sub_id=catolico",
 "nome": "Terço São Bento e Nossa Sr. Aparecida Vermelho Perfumado com Medalhas Ovais Prateadas e Caixinha Redonda Transparente",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mwvj09752jgid8",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F735707447%2F54065942742&affiliate_id=18397350825&sub_id=catolico",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-28T20:30-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F383185450%2F22097461451&affiliate_id=18397350825&sub_id=catolico",
+"nome": "Terço Sagrada Face de Jesus em Madeira - Religioso Crucifixo Cruz Santa Terezinha do Menino Jesus",
+"preco": "19,53",
+"preco_de": "48,82",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lu3vbnvbqro4bc",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F383185450%2F22097461451&affiliate_id=18397350825&sub_id=catolico",
 "url_produto": "",
 "fb": false
 }
