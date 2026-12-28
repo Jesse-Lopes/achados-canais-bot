@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-19T22:30-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1314243679%2F52360169386&affiliate_id=18397350825&sub_id=pesca",
-"nome": "Isca Artificial Strike Pro EG251S Coyote 7,5cm - Strike Pro Cor RU033G",
-"preco": "29,90",
-"preco_de": "58,90",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-820ny-mnzt5ydo5y4k3a",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1314243679%2F52360169386&affiliate_id=18397350825&sub_id=pesca",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-19T23:00-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1314243679%2F49310195711&affiliate_id=18397350825&sub_id=pesca",
 "nome": "Isca Artificial Strike Pro EG252BF Willy Minnow 9cm - Strike Pro Cor 022PRU",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdw8-lzpw71ms23eff4",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F987178113%2F24785597055&affiliate_id=18397350825&sub_id=pesca",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-28T09:30-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F462858978%2F14317667728&affiliate_id=18397350825&sub_id=pesca",
+"nome": "Mini 100 Bolso Spinning Reel Fishing Tackle Pequeno Molinete 4.3 : 1 Roda De Metal Pesca Carretel Com 100 M",
+"preco": "54,27",
+"preco_de": "108,54",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/6e76ffb1e90dba9d08a447c42dacfa0d",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F462858978%2F14317667728&affiliate_id=18397350825&sub_id=pesca",
 "url_produto": "",
 "fb": false
 }
