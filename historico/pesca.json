@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-19T21:00-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F426547148%2F50215130574&affiliate_id=18397350825&sub_id=pesca",
-"nome": "Isca De Pesca Artificial De 2 Peças , De Design Realista Para Em Água Salgada De Doce",
-"preco": "16,20",
-"preco_de": "32,40",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mr9xru21dc7be2",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F426547148%2F50215130574&affiliate_id=18397350825&sub_id=pesca",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-19T21:30-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F627750190%2F58250568908&affiliate_id=18397350825&sub_id=pesca",
 "nome": "Kit Teclado e Mouse Cooler Master Devastator 3 RGB, ABNT2, SGB-3000-KKMF4-BR",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-82581-mvxe33i8x0ckf1",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1097013207%2F18799613926&affiliate_id=18397350825&sub_id=pesca",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-28T08:00-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F567374315%2F58210115024&affiliate_id=18397350825&sub_id=pesca",
+"nome": "Vara de Pesca Telescópica Atena 4008 4,00mts 8 Partes - Tacom",
+"preco": "25,90",
+"preco_de": "51,90",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-820oa-mnvdeedqjl6q6e",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F567374315%2F58210115024&affiliate_id=18397350825&sub_id=pesca",
 "url_produto": "",
 "fb": false
 }

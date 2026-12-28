@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-19T23:30-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F410522123%2F22092801779&affiliate_id=18397350825&sub_id=papelaria",
-"nome": "Mochila de Trabalho Escolar Faculdade Espaço Notebook Bolsos Resistente",
-"preco": "139,90",
-"preco_de": "309,90",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lqdlse65v4m79b",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F410522123%2F22092801779&affiliate_id=18397350825&sub_id=papelaria",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-20T00:00-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F616550287%2F23992358782&affiliate_id=18397350825&sub_id=papelaria",
 "nome": "Lápis de cor 12 cores Evolution Bic",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mc6rrybfx8sldd",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F441234830%2F40758510467&affiliate_id=18397350825&sub_id=papelaria",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-28T08:00-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F721033344%2F56915619161&affiliate_id=18397350825&sub_id=papelaria",
+"nome": "Kit Mochila de Rodinha Com Lancheira e Estojo Rebecca Bonbon Sweet Dreams",
+"preco": "529,96",
+"preco_de": "800,00",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-825av-mrltwxt0hekl3f",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F721033344%2F56915619161&affiliate_id=18397350825&sub_id=papelaria",
 "url_produto": "",
 "fb": false
 }
