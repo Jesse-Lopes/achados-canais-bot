@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-20T00:30-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F329473945%2F18697461482&affiliate_id=18397350825&sub_id=barba",
-"nome": "Grandha Shampoo Masculino Symbiotic Hair Beard 250ml Cabelos e Barba  óleos essenciais de melaleuca",
-"preco": "81,23",
-"preco_de": "",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134211-7r98o-lqcfm4cd3dif47",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F329473945%2F18697461482&affiliate_id=18397350825&sub_id=barba",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-20T01:00-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1535613525%2F23298921374&affiliate_id=18397350825&sub_id=barba",
 "nome": "Volcano Power Growth Factors 30ml Grandha Crescimento Barba",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/39063ec70cdecb307b32324c0124f0fa",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F450997010%2F14266437206&affiliate_id=18397350825&sub_id=barba",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-28T12:01-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1219505571%2F22398306288&affiliate_id=18397350825&sub_id=barba",
+"nome": "MÁQUINA KEMEI 2 EM 1 KM-1558 BIVOLT PORTATIL SHAVER TRIMMER PARA BARBA/CABEÇA ACABAMENTO/FINALIZAÇÃO POTENCIA 3/5 W",
+"preco": "149,99",
+"preco_de": "700,00",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820m5-msy4mlav0f7p9a",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1219505571%2F22398306288&affiliate_id=18397350825&sub_id=barba",
 "url_produto": "",
 "fb": false
 }
