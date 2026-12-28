@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-19T18:01-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F400905650%2F43358626787&affiliate_id=18397350825&sub_id=gospel",
-"nome": "Bíblia Mulheres | Viviane Martinello | NVT | Espaço Para Anotações | Capa Luxo Para Um Tempo Como Este",
-"preco": "238,65",
-"preco_de": "",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdy1-mcjkgdzwne0n2a",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F400905650%2F43358626787&affiliate_id=18397350825&sub_id=gospel",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-19T18:30-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F373289765%2F20298727991&affiliate_id=18397350825&sub_id=gospel",
 "nome": "Nova Bíblia Viva Com Espaço para Anotação | Letra Normal | Capa Espiral | Colheita Abundante",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-82585-mswwlexbp0xu01",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F217167158%2F46717644881&affiliate_id=18397350825&sub_id=gospel",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-28T04:00-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F217167158%2F55167633392&affiliate_id=18397350825&sub_id=gospel",
+"nome": "Bíblia Sagrada | ACF | Capa Dura | Oração",
+"preco": "22,99",
+"preco_de": "39,99",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-8259d-mswtv2g6wg75c0",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F217167158%2F55167633392&affiliate_id=18397350825&sub_id=gospel",
 "url_produto": "",
 "fb": false
 }
