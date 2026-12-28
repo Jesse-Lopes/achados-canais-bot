@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-20T00:00-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F401422123%2F23593688287&affiliate_id=18397350825&sub_id=barba",
-"nome": "Camiseta California Racing Caveira Barba Preto",
-"preco": "77,90",
-"preco_de": "",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m5udjrdw1lf6cc",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F401422123%2F23593688287&affiliate_id=18397350825&sub_id=barba",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-20T00:30-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F329473945%2F18697461482&affiliate_id=18397350825&sub_id=barba",
 "nome": "Grandha Shampoo Masculino Symbiotic Hair Beard 250ml Cabelos e Barba  óleos essenciais de melaleuca",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-meegzv3z4rnk1e",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F502619181%2F8986417034&affiliate_id=18397350825&sub_id=barba",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-28T11:30-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F450997010%2F14266437206&affiliate_id=18397350825&sub_id=barba",
+"nome": "Kemei Homens Profissional Todo O Metal Kits De Corte De Cabelo Cortador De Barbeiro Combos 0mm Navalha Barbeador Elétric",
+"preco": "406,99",
+"preco_de": "820,00",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/39063ec70cdecb307b32324c0124f0fa",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F450997010%2F14266437206&affiliate_id=18397350825&sub_id=barba",
 "url_produto": "",
 "fb": false
 }
