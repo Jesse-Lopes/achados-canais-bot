@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-20T02:00-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F638399297%2F14467776755&affiliate_id=18397350825&sub_id=pesca",
-"nome": "Barraca Camping Iglu Impermeável 2 Pessoas Mor",
-"preco": "150,90",
-"preco_de": "254,44",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/b5b88f6cadf4d5625e91a0a4d881e0dd",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F638399297%2F14467776755&affiliate_id=18397350825&sub_id=pesca",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-20T02:30-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F334741920%2F40231267210&affiliate_id=18397350825&sub_id=pesca",
 "nome": "Caixa Cooler Térmico SUV Cor Marrom 20 Litros Pra Praia Pesca Camping Cabe Até 26 Latas Termolar",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/19b4b88290c34458900acbb43c873cd7",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F638399297%2F21233913156&affiliate_id=18397350825&sub_id=pesca",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-28T13:30-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1595150949%2F23994306734&affiliate_id=18397350825&sub_id=pesca",
+"nome": "Kit Pesca Completo com Vara Molinete Maleta com Acessórios e Alicate Pega Peixe",
+"preco": "76,30",
+"preco_de": "139,90",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-meuk1a966gow7b",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1595150949%2F23994306734&affiliate_id=18397350825&sub_id=pesca",
 "url_produto": "",
 "fb": false
 }
