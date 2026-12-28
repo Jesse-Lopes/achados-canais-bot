@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-19T16:00-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F373289765%2F21934315628&affiliate_id=18397350825&sub_id=gospel",
-"nome": "Devocional | 3 Minutos de Sabedoria Para Mulheres | Papel",
-"preco": "11,90",
-"preco_de": "13,90",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/11fd70bfa8339b2bc4e8d7d1b59fe99c",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F373289765%2F21934315628&affiliate_id=18397350825&sub_id=gospel",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-19T16:30-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1684739170%2F58274942819&affiliate_id=18397350825&sub_id=gospel",
 "nome": "Camiseta Feminina A Gente Dá Conta Eu e Deus Estampa Crista Jesus 100% Algodão Camisa Blusa",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-82582-mwvy9gw5mo0k57",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F400905650%2F22730833210&affiliate_id=18397350825&sub_id=gospel",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-28T01:30-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F651108134%2F19971821482&affiliate_id=18397350825&sub_id=gospel",
+"nome": "Bíblia Sagrada Tamanho médio 12,5x19 cm Com Harpa palavras de Jesus em vermelho Botão Capa Florida Dourada",
+"preco": "27,84",
+"preco_de": "31,99",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820lp-muw70yp23ochc2",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F651108134%2F19971821482&affiliate_id=18397350825&sub_id=gospel",
 "url_produto": "",
 "fb": false
 }
