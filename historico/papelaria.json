@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-20T00:30-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F588958926%2F18761596596&affiliate_id=18397350825&sub_id=papelaria",
-"nome": "Kit Mochila Escolar Com Estojo Reforçada Moderna Swissport",
-"preco": "99,99",
-"preco_de": "149,90",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-mrb0ik4l23nr31",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F588958926%2F18761596596&affiliate_id=18397350825&sub_id=papelaria",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-20T01:00-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F281898655%2F52153964317&affiliate_id=18397350825&sub_id=papelaria",
 "nome": "Conjunto Mochila Completa 3 Peças Grande Impermeável Com Bolsa Térmica Estojo Escolar Mochila Tippi",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820lk-mu3caejz7n5u93",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F441209003%2F55060865328&affiliate_id=18397350825&sub_id=papelaria",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-28T09:01-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F974041932%2F22599185578&affiliate_id=18397350825&sub_id=papelaria",
+"nome": "Planner Mensal Magnético Imã de Geladeira Calendário Mensal com Caneta que Escreve e Apaga 20x28cm",
+"preco": "19,98",
+"preco_de": "35,00",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mutec4ua4kqq96",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F974041932%2F22599185578&affiliate_id=18397350825&sub_id=papelaria",
 "url_produto": "",
 "fb": false
 }
