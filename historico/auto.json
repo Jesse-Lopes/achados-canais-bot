@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-20T03:30-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1698021301%2F23994799257&affiliate_id=18397350825&sub_id=auto",
-"nome": "Suporte Auxiliar De Luzes De Motocicleta LED-De Holofotes De Moto Para Farol , Braçadeira De Garfo Dianteiro",
-"preco": "22,90",
-"preco_de": "75,00",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkbw1m6xw0leb1",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1698021301%2F23994799257&affiliate_id=18397350825&sub_id=auto",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-20T04:00-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1009324389%2F23692785154&affiliate_id=18397350825&sub_id=auto",
 "nome": "Suporte de Cabeça p/ Carro Soneca Azul",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/f48b11d13374bfc6b7b38fd4a5af62c8",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F346208010%2F4369583396&affiliate_id=18397350825&sub_id=auto",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-28T19:30-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1177319319%2F23893950256&affiliate_id=18397350825&sub_id=auto",
+"nome": "Aspirador de Pó Portátil Para Carro 12V Com Cabo e Acessórios Limpeza Automotiva",
+"preco": "53,99",
+"preco_de": "99,99",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mngpju1n7f9g2f",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1177319319%2F23893950256&affiliate_id=18397350825&sub_id=auto",
 "url_produto": "",
 "fb": false
 }
