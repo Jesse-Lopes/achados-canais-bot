@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-19T14:00-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F455834389%2F7494631356&affiliate_id=18397350825&sub_id=catolico",
-"nome": "1~10 Forma Simples Presépio 171 (h9) em Acetato BWB Para Bombom e Doces Para Natal e Festas Natalinas. (CHOCO)",
-"preco": "9,85",
-"preco_de": "",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mo9pwrv868ebbf",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F455834389%2F7494631356&affiliate_id=18397350825&sub_id=catolico",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-19T14:30-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1267850129%2F58218629663&affiliate_id=18397350825&sub_id=catolico",
 "nome": "Presépio de Natal Completo 13 Peças 7cm",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mg2ky5nsyx3945",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F776725570%2F43275208698&affiliate_id=18397350825&sub_id=catolico",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-28T00:00-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F432796586%2F58270511699&affiliate_id=18397350825&sub_id=catolico",
+"nome": "Camiseta Natalina Feminina Nascimento de Jesus Presépio Sagrada Família Natal Cristão 100% Algodão",
+"preco": "36,50",
+"preco_de": "49,99",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820l5-mua67ym67eo1a9",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F432796586%2F58270511699&affiliate_id=18397350825&sub_id=catolico",
 "url_produto": "",
 "fb": false
 }
