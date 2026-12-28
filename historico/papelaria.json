@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-19T14:00-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F436723291%2F29580181612&affiliate_id=18397350825&sub_id=papelaria",
-"nome": "Calculadora Científica 240 Funções Calculadora Mesa Comercial Escritório Grande 12 Dígitos Bolso",
-"preco": "15,90",
-"preco_de": "39,90",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820lq-mn0ez7xew54wa6",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F436723291%2F29580181612&affiliate_id=18397350825&sub_id=papelaria",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-19T14:30-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F751907905%2F22393629941&affiliate_id=18397350825&sub_id=papelaria",
 "nome": "Mochila e Lancheira Infantil Stitch Tropical Kit Escolar Max Toy",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lqdlakkmq5un49",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F410522123%2F21199179655&affiliate_id=18397350825&sub_id=papelaria",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-27T23:00-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1532501243%2F58220730452&affiliate_id=18397350825&sub_id=papelaria",
+"nome": "Agenda Planner 2027 — Organize Seu Ano com Brilho e Praticidade | Modelo JW618-20115",
+"preco": "24,90",
+"preco_de": "60,00",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820lw-mufcl2o6zsaq2a",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1532501243%2F58220730452&affiliate_id=18397350825&sub_id=papelaria",
 "url_produto": "",
 "fb": false
 }
