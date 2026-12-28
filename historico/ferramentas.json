@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-19T19:00-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1708616618%2F58259404513&affiliate_id=18397350825&sub_id=ferramentas",
-"nome": "Kit De Ferramentas 2 Em 1 Parafusadeira + Esmerilhadeira 48v Luatek LWJ-297",
-"preco": "349,99",
-"preco_de": "1.232,00",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820m7-msws5dw3981yb3",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1708616618%2F58259404513&affiliate_id=18397350825&sub_id=ferramentas",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-19T19:30-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F902146556%2F21498677569&affiliate_id=18397350825&sub_id=ferramentas",
 "nome": "Parafusadeira Furadeira Mandril 3/8\" + Parafusadeira Impacto Mandril 1/4\" Pol 127V 1350rpm - Deko",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjftl2hdzx8h69",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F377194001%2F10646054567&affiliate_id=18397350825&sub_id=ferramentas",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-28T04:30-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1162585947%2F58261735935&affiliate_id=18397350825&sub_id=ferramentas",
+"nome": "Lixadeira Orbital GENAI 1000W 220V para Madeira, Metal e Paredes",
+"preco": "194,99",
+"preco_de": "599,00",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820lk-murfavptvc3ncd",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1162585947%2F58261735935&affiliate_id=18397350825&sub_id=ferramentas",
 "url_produto": "",
 "fb": false
 }
