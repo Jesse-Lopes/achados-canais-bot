@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-21T02:30-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1156398365%2F22298106909&affiliate_id=18397350825&sub_id=papelaria",
-"nome": "Kit Mochila Estojo Escolar Juvenil Espaçosa Moderna Primicia",
-"preco": "259,90",
-"preco_de": "319,90",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m3wi7ldqfumz5d",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1156398365%2F22298106909&affiliate_id=18397350825&sub_id=papelaria",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-21T03:00-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F318525907%2F58252463045&affiliate_id=18397350825&sub_id=papelaria",
 "nome": "Kit Mochila Escolar Lancheira Térmica Estojo Box RB Rebecca Bonbon Juvenil",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m87rn2rxwgdt65",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F952382205%2F23597676564&affiliate_id=18397350825&sub_id=papelaria",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-29T15:01-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F441209003%2F41660803516&affiliate_id=18397350825&sub_id=papelaria",
+"nome": "Mochila Bolsa Yupe Escolar Juvenil Multi Bolsos Chaveiro Reforçada",
+"preco": "159,90",
+"preco_de": "199,99",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcs4ila4zj0hc5",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F441209003%2F41660803516&affiliate_id=18397350825&sub_id=papelaria",
 "url_produto": "",
 "fb": false
 }
