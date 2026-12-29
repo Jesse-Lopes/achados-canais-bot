@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-20T22:30-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F349777793%2F18197839897&affiliate_id=18397350825&sub_id=barba",
-"nome": "Pomada Modeladora Cless Charming Men 50g Extra Forte Matte",
-"preco": "32,52",
-"preco_de": "59,32",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m0349c4sup2he6",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F349777793%2F18197839897&affiliate_id=18397350825&sub_id=barba",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-20T23:00-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1333507062%2F22097747782&affiliate_id=18397350825&sub_id=barba",
 "nome": "Cortador De Cabelo Profissional Vgr Oiv-135 Kit 6 Pentes Dourado Elegante Barba Cabelo Sem Fio",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-mlnr3tlh0flxd2",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1219505571%2F58206658188&affiliate_id=18397350825&sub_id=barba",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-29T12:31-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F526728796%2F23098671371&affiliate_id=18397350825&sub_id=barba",
+"nome": "Kit Cuidados Para Barba Balm, Shampoo, Condicionador e Óleo Hidratante Maquina de Barbear",
+"preco": "79,90",
+"preco_de": "120,00",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820lt-mq4qaltcgxz5aa",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F526728796%2F23098671371&affiliate_id=18397350825&sub_id=barba",
 "url_produto": "",
 "fb": false
 }
