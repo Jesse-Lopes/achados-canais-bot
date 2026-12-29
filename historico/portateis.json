@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-20T12:30-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F445163047%2F47718984884&affiliate_id=18397350825&sub_id=portateis",
-"nome": "Air Fryer Philco Redstone 4L 1500W com Visor Glass",
-"preco": "312,90",
-"preco_de": "425,90",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-8258g-mu3npxd66hhk08",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F445163047%2F47718984884&affiliate_id=18397350825&sub_id=portateis",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-20T13:00-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F340477685%2F22694700412&affiliate_id=18397350825&sub_id=portateis",
 "nome": "Fritadeira Air Fryer Oven Forno Elétrico Digital Extream 10L",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820ln-mwl3loxmfuv4d5",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1925695008%2F58268010130&affiliate_id=18397350825&sub_id=portateis",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-28T23:00-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1051446617%2F22293218784&affiliate_id=18397350825&sub_id=portateis",
+"nome": "CHALEIRA ELETRICA TRONOS 1,8 LITROS 1250W 127V KL1803",
+"preco": "69,90",
+"preco_de": "399,90",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-7raud-mawrudbl9202b3",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1051446617%2F22293218784&affiliate_id=18397350825&sub_id=portateis",
 "url_produto": "",
 "fb": false
 }
