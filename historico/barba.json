@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-21T02:30-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1295467768%2F58264204900&affiliate_id=18397350825&sub_id=barba",
-"nome": "KIT COM BODY SPLASH MIDTOWN + HIDRATANTE DESODORANTE MASCULINO 200G - PRIMACIAL PERFUME FRESCO",
-"preco": "99,90",
-"preco_de": "159,90",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820mf-mqnd6x6sjn5vb8",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1295467768%2F58264204900&affiliate_id=18397350825&sub_id=barba",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-21T03:00-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F349777793%2F19898013528&affiliate_id=18397350825&sub_id=barba",
 "nome": "Maquina De Cortar Cabelo Pro Cut 60hz Wahl 220v Profissional",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m504hzpm3ueq01",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1356924405%2F22493645558&affiliate_id=18397350825&sub_id=barba",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-29T16:30-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1356924405%2F23998196051&affiliate_id=18397350825&sub_id=barba",
+"nome": "Kit 5x unidades - Grecin 5 Color Gel Barba e Bigode Castanho Escuro M-100 28g - Cobre os fios grisalhos em 5 minutos",
+"preco": "247,87",
+"preco_de": "321,90",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m67dvi8gw95c0c",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1356924405%2F23998196051&affiliate_id=18397350825&sub_id=barba",
 "url_produto": "",
 "fb": false
 }

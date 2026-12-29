@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-21T04:30-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F360012700%2F52301129122&affiliate_id=18397350825&sub_id=ferramentas",
-"nome": "Parafusadeira Furadeira Elétrica Sem Fio C/ Impacto 21V Bivolt PB6500K E Maleta Com Acessórios Oz",
-"preco": "179,90",
-"preco_de": "389,00",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkccehp3979e7e",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F360012700%2F52301129122&affiliate_id=18397350825&sub_id=ferramentas",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-21T05:00-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1788024014%2F58214593176&affiliate_id=18397350825&sub_id=ferramentas",
 "nome": "Porta Chaves Organizador 9 Ganchos Com Bandeja Para Hall Entrada Sala Escritório Instalação Por Parafusos Ou Adesivo",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820mg-mskzdxvp4dtw6b",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F482939517%2F58265758260&affiliate_id=18397350825&sub_id=ferramentas",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-29T16:30-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1162585947%2F21699665785&affiliate_id=18397350825&sub_id=ferramentas",
+"nome": "Esmerilhadeira Angular 1800W Lixadeira Genérica Serra elétrica Ferramentas elétricas 220V",
+"preco": "189,99",
+"preco_de": "399,00",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820ly-mv15nt8l2z9f3e",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1162585947%2F21699665785&affiliate_id=18397350825&sub_id=ferramentas",
 "url_produto": "",
 "fb": false
 }
