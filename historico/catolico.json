@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-20T12:30-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1603872995%2F58206091851&affiliate_id=18397350825&sub_id=catolico",
-"nome": "1 a 4 Terços Contemplação Dos Mistérios São Bento Terço Nossa Senhora Aparecida Católico Proteção Fé",
-"preco": "23,98",
-"preco_de": "36,90",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820ly-mmz57r07zd3833",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1603872995%2F58206091851&affiliate_id=18397350825&sub_id=catolico",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-20T13:00-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F328147687%2F22097453226&affiliate_id=18397350825&sub_id=catolico",
 "nome": "Escapulário de Prata 925 Cachorrinho e Pata",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-ms6bc3h56pl2a2",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F411422255%2F58266722012&affiliate_id=18397350825&sub_id=catolico",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-29T05:30-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1540478345%2F18898300623&affiliate_id=18397350825&sub_id=catolico",
+"nome": "Presépio Natal MDF Natalino Festa Fim De Ano Jesus Decoração",
+"preco": "49,90",
+"preco_de": "59,90",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820la-msl9rf654o3p1f",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1540478345%2F18898300623&affiliate_id=18397350825&sub_id=catolico",
 "url_produto": "",
 "fb": false
 }

@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-20T18:01-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F406223656%2F18497460523&affiliate_id=18397350825&sub_id=ferramentas",
-"nome": "Lixadeira Roto Orbital À Bateria Max 20v Stanley Scs220-b2",
-"preco": "549,90",
-"preco_de": "882,23",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134201-7r98o-ls1eptn0mseo22",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F406223656%2F18497460523&affiliate_id=18397350825&sub_id=ferramentas",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-20T18:30-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1346452327%2F23894220055&affiliate_id=18397350825&sub_id=ferramentas",
 "nome": "Lixadeira Orbital Elétrica 1000W 220V GENAI-Lixamento de Madeira, Metal, Parede e Remoção de Tinta e Ferrugem",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ak-mvyzvonu30n924",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1822144272%2F40535343839&affiliate_id=18397350825&sub_id=ferramentas",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-29T05:30-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F965617276%2F22798819511&affiliate_id=18397350825&sub_id=ferramentas",
+"nome": "Alicate Corte Diagonal Isolado 6 Polegadas Mayle 119124 M",
+"preco": "48,90",
+"preco_de": "105,90",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd50-lwd7dhrskrtvc4",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F965617276%2F22798819511&affiliate_id=18397350825&sub_id=ferramentas",
 "url_produto": "",
 "fb": false
 }
