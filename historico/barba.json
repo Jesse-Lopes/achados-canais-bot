@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-20T22:00-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F418396574%2F49857053281&affiliate_id=18397350825&sub_id=barba",
-"nome": "Espanador Vassoura Feito Em Madeira para Barbearia Remove Resto de Pelos Cabelos Barba",
-"preco": "19,99",
-"preco_de": "38,90",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-ms5xnooenapye7",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F418396574%2F49857053281&affiliate_id=18397350825&sub_id=barba",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-20T22:30-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F349777793%2F18197839897&affiliate_id=18397350825&sub_id=barba",
 "nome": "Pomada Modeladora Cless Charming Men 50g Extra Forte Matte",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m5lngw06bl8wa2",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1356924405%2F18999598717&affiliate_id=18397350825&sub_id=barba",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-29T12:01-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1219505571%2F58206658188&affiliate_id=18397350825&sub_id=barba",
+"nome": "Kemei 1817 Zero Gaped Aparador De Cabelo Masculino DLC T-Blade Todo O Metal Máquina De Cortar Baixo",
+"preco": "124,99",
+"preco_de": "160,99",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-mlnr3tlh0flxd2",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1219505571%2F58206658188&affiliate_id=18397350825&sub_id=barba",
 "url_produto": "",
 "fb": false
 }

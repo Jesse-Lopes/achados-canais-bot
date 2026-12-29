@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-20T17:30-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1402168995%2F22694319387&affiliate_id=18397350825&sub_id=catolico",
-"nome": "PRESÉPIO INFANTIL QUEBRA CABECA 3D BÍBLICO NATAL - MDF",
-"preco": "35,70",
-"preco_de": "44,50",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgjg7d5x6bd029",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1402168995%2F22694319387&affiliate_id=18397350825&sub_id=catolico",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-20T18:01-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F400905650%2F27627299862&affiliate_id=18397350825&sub_id=catolico",
 "nome": "Bíblia Sagrada Católica | NTLH | Letra Grande | Couro Soft Marrom",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhgu8k0bm9dub7",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F692436618%2F14954291897&affiliate_id=18397350825&sub_id=catolico",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-29T12:00-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F305138033%2F22922760606&affiliate_id=18397350825&sub_id=catolico",
+"nome": "Chaveiro Divino Espírito Santo Dourado Com Strass",
+"preco": "11,31",
+"preco_de": "11,90",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/08985b93a9ccbcc97aecf1b89f29aafc",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F305138033%2F22922760606&affiliate_id=18397350825&sub_id=catolico",
 "url_produto": "",
 "fb": false
 }

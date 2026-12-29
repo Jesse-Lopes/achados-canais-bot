@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-20T21:00-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F732923009%2F58254363309&affiliate_id=18397350825&sub_id=futebol",
-"nome": "KIT BOLA + BOMBA de Futebol Campo Nº 5 Costurada PVC Cores Variadas Treino e Jogo Oficial",
-"preco": "20,99",
-"preco_de": "38,99",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-8262g-mk3z7n6lgkcj66",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F732923009%2F58254363309&affiliate_id=18397350825&sub_id=futebol",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-20T21:30-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F762356165%2F23698688724&affiliate_id=18397350825&sub_id=futebol",
 "nome": "Luva Futsal Goleiro Poker Profissional Training Infinity",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd6e-m7c6i9mw6o9k1c",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1337527569%2F18199710060&affiliate_id=18397350825&sub_id=futebol",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-29T12:00-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1614877278%2F42036544876&affiliate_id=18397350825&sub_id=futebol",
+"nome": "Chuteira Umbro Society Fifty VII Amarelo e Preto - Masculino",
+"preco": "289,99",
+"preco_de": "",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-8258l-mv651vzbhipz3e",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1614877278%2F42036544876&affiliate_id=18397350825&sub_id=futebol",
 "url_produto": "",
 "fb": false
 }
