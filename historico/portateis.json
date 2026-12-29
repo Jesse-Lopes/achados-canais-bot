@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-20T16:30-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1541348350%2F23899006975&affiliate_id=18397350825&sub_id=portateis",
-"nome": "Gaabor Sanduicheira Antiaderente 500W Para Pão de Forma Misto Quente EH-M02A",
-"preco": "139,00",
-"preco_de": "399,00",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mwmwlhx53e9s57",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1541348350%2F23899006975&affiliate_id=18397350825&sub_id=portateis",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-20T17:00-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F959567682%2F23494423131&affiliate_id=18397350825&sub_id=portateis",
 "nome": "Batedeira Britânia Diamante Inox Turbo Duo 127v 4,3 Litros 4 Velocidades + Turbo 550W Preto",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rbk0-lkzf5538x060a7",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F898761179%2F18762408961&affiliate_id=18397350825&sub_id=portateis",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-29T04:00-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1083800536%2F22294891106&affiliate_id=18397350825&sub_id=portateis",
+"nome": "Liquidificador Portátil BSE20 320W 2 Garrafas Inox Escovado Electrolux",
+"preco": "267,16",
+"preco_de": "",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-8261r-mlgh8l6ilukvb1",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1083800536%2F22294891106&affiliate_id=18397350825&sub_id=portateis",
 "url_produto": "",
 "fb": false
 }

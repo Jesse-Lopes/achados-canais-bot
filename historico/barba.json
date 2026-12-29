@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-20T15:30-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F450997010%2F24137166248&affiliate_id=18397350825&sub_id=barba",
-"nome": "Kemei Profissional Barbeiro Máquina De Cortar Cabelo Conjuntos Aparador Sem Fio Dos Homens Folha Barbeador Corte Navalha",
-"preco": "331,99",
-"preco_de": "696,00",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/cn-11134207-7ras8-m1grwptdq8tp6d",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F450997010%2F24137166248&affiliate_id=18397350825&sub_id=barba",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-20T16:00-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1254184335%2F22593991812&affiliate_id=18397350825&sub_id=barba",
 "nome": "Barbeador Elétrico Lizze Shaver Droon Máquina Profissional Cor Azul-marinho 110v/220v",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mhok56uajh8mcb",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F450997010%2F51652352436&affiliate_id=18397350825&sub_id=barba",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-29T04:00-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F450997010%2F42223405871&affiliate_id=18397350825&sub_id=barba",
+"nome": "Kemei 1690A Zero Gaped Aparador De Cabelo Elétrico Máquina De Cortar Masculino Profissional Recarregável Sem Fio Acabame",
+"preco": "115,00",
+"preco_de": "230,00",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mfmphb51fthnee",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F450997010%2F42223405871&affiliate_id=18397350825&sub_id=barba",
 "url_produto": "",
 "fb": false
 }
