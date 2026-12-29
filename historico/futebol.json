@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-20T13:30-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1716040168%2F23594929891&affiliate_id=18397350825&sub_id=futebol",
-"nome": "Bola de Futebol Campo Topper Samba Oficial Lançamento Original",
-"preco": "99,90",
-"preco_de": "224,85",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mtwz0b15dekh2d",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1716040168%2F23594929891&affiliate_id=18397350825&sub_id=futebol",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-20T14:00-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1220262169%2F47506980224&affiliate_id=18397350825&sub_id=futebol",
 "nome": "Jcolour Kit 6 Meião Treino Futebol Respirável Longas Alta Qualidade Antiderrapante Esportivas",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-7reov-m2sag8wr1gblc6",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F786526144%2F23292803178&affiliate_id=18397350825&sub_id=futebol",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-29T03:00-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F786526144%2F23898411491&affiliate_id=18397350825&sub_id=futebol",
+"nome": "Chuteira Campo Penalty Infantil Rx Locker Y-3",
+"preco": "163,90",
+"preco_de": "",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-me01k7duel1dde",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F786526144%2F23898411491&affiliate_id=18397350825&sub_id=futebol",
 "url_produto": "",
 "fb": false
 }
