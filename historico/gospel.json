@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-20T11:00-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F400905650%2F23797599770&affiliate_id=18397350825&sub_id=gospel",
-"nome": "Bíblia Anote | NVI | Letra Normal | Capa Luxo Azul",
-"preco": "116,46",
-"preco_de": "",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lwwv1fi4nl3m81",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F400905650%2F23797599770&affiliate_id=18397350825&sub_id=gospel",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-20T11:37-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F400905650%2F49659781983&affiliate_id=18397350825&sub_id=gospel",
 "nome": "Bíblia Sagrada Leia e Anote Flor do Campo | NVI | Letra Grande | Capa Luxo Fendi",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820lt-mpjedpg8gq2r08",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F380531074%2F41131763753&affiliate_id=18397350825&sub_id=gospel",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-29T03:30-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F380531074%2F7682461955&affiliate_id=18397350825&sub_id=gospel",
+"nome": "A Bíblia das Descobertas - Capa Ilustrada Rosa",
+"preco": "132,83",
+"preco_de": "",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/8136b454e5d738041dae90a4e7780cdb",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F380531074%2F7682461955&affiliate_id=18397350825&sub_id=gospel",
 "url_produto": "",
 "fb": false
 }
