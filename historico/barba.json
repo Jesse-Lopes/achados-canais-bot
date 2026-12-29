@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-20T14:00-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F450997010%2F42316448862&affiliate_id=18397350825&sub_id=barba",
-"nome": "Kemei Máquina De Cortar Cabelo Sem Fio Para Homens Aparador De Navalha Elétrica Recarregável Barbeador Elétrico Barbeiro",
-"preco": "80,00",
-"preco_de": "160,00",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-me2ndywfyolgdd",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F450997010%2F42316448862&affiliate_id=18397350825&sub_id=barba",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-20T14:30-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F450997010%2F23114092182&affiliate_id=18397350825&sub_id=barba",
 "nome": "Máquina De Cortar Cabelo Kemei Profissional Aparador De Lâmina De Cerâmica Ajustável Salão De Baixo Ruído Turbo Motor Re",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-22120-je69avahz0kv59",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F450997010%2F23212590384&affiliate_id=18397350825&sub_id=barba",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-29T02:30-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F450997010%2F24137166248&affiliate_id=18397350825&sub_id=barba",
+"nome": "Kemei Profissional Barbeiro Máquina De Cortar Cabelo Conjuntos Aparador Sem Fio Dos Homens Folha Barbeador Corte Navalha",
+"preco": "331,99",
+"preco_de": "696,00",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/cn-11134207-7ras8-m1grwptdq8tp6d",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F450997010%2F24137166248&affiliate_id=18397350825&sub_id=barba",
 "url_produto": "",
 "fb": false
 }
