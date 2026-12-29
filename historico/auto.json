@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-20T19:30-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1188055013%2F23198315863&affiliate_id=18397350825&sub_id=auto",
-"nome": "Encosto para bau de moto Proteção para as costas e para Bauleto",
-"preco": "84,90",
-"preco_de": "184,90",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m7tsj5uz9g769b",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1188055013%2F23198315863&affiliate_id=18397350825&sub_id=auto",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-20T20:00-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1231293010%2F23799457031&affiliate_id=18397350825&sub_id=auto",
 "nome": "Capacete X Troy Sv218 Preto Brilhoso Usa Itália Tam 58 60",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/9c60fc81b59bb1e4609e4e79485ff038",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F436682589%2F17140901234&affiliate_id=18397350825&sub_id=auto",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-29T13:00-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F881081998%2F56768107211&affiliate_id=18397350825&sub_id=auto",
+"nome": "EJEAS Q7 1 Pacote Bluetooth 5.0 Motocicleta Interfone Capacete Fone De Ouvido 7 Pilotos Sem Fio À Prova D'água",
+"preco": "239,00",
+"preco_de": "466,00",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/cl-11134201-23030-pd2hefz8aiov33",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F881081998%2F56768107211&affiliate_id=18397350825&sub_id=auto",
 "url_produto": "",
 "fb": false
 }
