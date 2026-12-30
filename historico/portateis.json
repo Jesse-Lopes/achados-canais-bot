@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-22T00:00-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F356560587%2F53552665294&affiliate_id=18397350825&sub_id=portateis",
-"nome": "Fritadeira Air Fryer 1700W – Alta Performance – Cozinha Saudável",
-"preco": "789,97",
-"preco_de": "",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhw9nwmg4d8j3f",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F356560587%2F53552665294&affiliate_id=18397350825&sub_id=portateis",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-22T00:30-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1542039589%2F20998263213&affiliate_id=18397350825&sub_id=portateis",
 "nome": "[Venda em conjunto] Gaabor Air Fryer 1,4L AF20M + Chaleira Elétrica 1,7L EK20M com Regulação Constante",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-82598-mu3jlx5zbwg774",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F445163047%2F52518978529&affiliate_id=18397350825&sub_id=portateis",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-30T15:00-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F433531074%2F23791535009&affiliate_id=18397350825&sub_id=portateis",
+"nome": "Kit 3x Coqueteleira 600ml Mixer Para Academia - Tomar Whey Protein",
+"preco": "29,90",
+"preco_de": "39,90",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-7qukw-li1p4dof0jm613",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F433531074%2F23791535009&affiliate_id=18397350825&sub_id=portateis",
 "url_produto": "",
 "fb": false
 }
