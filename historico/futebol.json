@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-21T20:30-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F407811018%2F23091136937&affiliate_id=18397350825&sub_id=futebol",
-"nome": "Camisa Camiseta Treino Dry Fit Masculina Musculacao Caminhada Plus Size",
-"preco": "34,50",
-"preco_de": "39,99",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820l6-mslrcnsffqpwb0",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F407811018%2F23091136937&affiliate_id=18397350825&sub_id=futebol",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-21T21:00-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1178125772%2F20698089039&affiliate_id=18397350825&sub_id=futebol",
 "nome": "Chuteira Society Mizuno Morelia Club AS Masculina - Branco e Prata",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-mrq9y1ku3w93ba",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1716040168%2F58265894881&affiliate_id=18397350825&sub_id=futebol",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-30T15:30-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F535071110%2F22499500483&affiliate_id=18397350825&sub_id=futebol",
+"nome": "Chuteira Campo Umbro Adamant Top Speed Pro Sg Stp Original com Nota Fiscal e Garantia",
+"preco": "509,90",
+"preco_de": "818,16",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-monzwz7sc9olc2",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F535071110%2F22499500483&affiliate_id=18397350825&sub_id=futebol",
 "url_produto": "",
 "fb": false
 }
