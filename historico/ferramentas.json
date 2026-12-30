@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-21T18:00-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F881405757%2F23197676794&affiliate_id=18397350825&sub_id=ferramentas",
-"nome": "Disco Rebolo de Desbaste Diamantado 115mm Esmerilhadeira",
-"preco": "29,99",
-"preco_de": "54,38",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m0al5iyexsvd4d",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F881405757%2F23197676794&affiliate_id=18397350825&sub_id=ferramentas",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-21T18:30-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F965617276%2F23993533990&affiliate_id=18397350825&sub_id=ferramentas",
 "nome": "Lixadeira Angular 7\" Makita Sa7000 110V",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-muvpfnoda8018c",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1677892241%2F58202842878&affiliate_id=18397350825&sub_id=ferramentas",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-30T06:00-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F377983754%2F9270808760&affiliate_id=18397350825&sub_id=ferramentas",
+"nome": "Kit Jogo de Alicate De Crimpagem Crimpar + Testador De Cabo De Rede Cat5 Cat5e Cat6 RJ11 RJ45",
+"preco": "39,80",
+"preco_de": "79,00",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820lt-mw1lwoo4aosj50",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F377983754%2F9270808760&affiliate_id=18397350825&sub_id=ferramentas",
 "url_produto": "",
 "fb": false
 }
