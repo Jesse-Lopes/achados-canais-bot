@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-21T17:30-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1083800536%2F58259071079&affiliate_id=18397350825&sub_id=barba",
-"nome": "Máquina de Cortar Cabelo PCR04 18W 4 Pentes Cerâmica Philco",
-"preco": "80,00",
-"preco_de": "",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-81zur-mn5rhg22r11k6b",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1083800536%2F58259071079&affiliate_id=18397350825&sub_id=barba",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-21T18:01-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1587699638%2F20699907357&affiliate_id=18397350825&sub_id=barba",
 "nome": "Pente de Madeira Ricca Grande (0401)",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rbkh-lmixkeppheu2ab",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1010974641%2F21997416735&affiliate_id=18397350825&sub_id=barba",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-30T14:00-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F972491984%2F18399073940&affiliate_id=18397350825&sub_id=barba",
+"nome": "SAIA MALANDRA NAVALHA POMBAGIRA 7 BABADOS UMBANDA",
+"preco": "197,00",
+"preco_de": "",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mddhbjbvn86q24",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F972491984%2F18399073940&affiliate_id=18397350825&sub_id=barba",
 "url_produto": "",
 "fb": false
 }
