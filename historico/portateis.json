@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-21T15:00-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1541348350%2F23999006719&affiliate_id=18397350825&sub_id=portateis",
-"nome": "Gaabor Chaleira Eletrica 220V 1,7L Inox Cozinha Fervura Rapida Para Cafe EK20M WH01A",
-"preco": "159,00",
-"preco_de": "319,00",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-8258n-mftirdppnggfe2",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1541348350%2F23999006719&affiliate_id=18397350825&sub_id=portateis",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-21T15:30-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1473114980%2F23699018008&affiliate_id=18397350825&sub_id=portateis",
 "nome": "Liquidificador Mondial L-99-FB Turbo Preto 550W 220V Potente e Prático para Cozinha",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rfha-m9rb22tg117g18",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1296760327%2F22893992381&affiliate_id=18397350825&sub_id=portateis",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-30T05:00-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F337570318%2F22098409078&affiliate_id=18397350825&sub_id=portateis",
+"nome": "Panela Elétrica Grill Mondial Multicook 110v Premium Preto 1200w 5 Temperaturas",
+"preco": "364,91",
+"preco_de": "521,29",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-7renx-m87wptsqasvd18",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F337570318%2F22098409078&affiliate_id=18397350825&sub_id=portateis",
 "url_produto": "",
 "fb": false
 }
