@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-21T19:30-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1782022476%2F58258719432&affiliate_id=18397350825&sub_id=portateis",
-"nome": "Gaabor Kit de Cozinha Portátil 3 em 1 com Air Fryer, Sanduicheira e Liquidificador",
-"preco": "417,00",
-"preco_de": "699,00",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820me-mws6ic50u9kz30",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1782022476%2F58258719432&affiliate_id=18397350825&sub_id=portateis",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-21T20:00-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1083800536%2F58206310937&affiliate_id=18397350825&sub_id=portateis",
 "nome": "Batedeira Pérola 550W Turbo 4 Velocidades 2 Tigelas Britânia",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-82622-mmad0kqtnocv50",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1083800536%2F58257669010&affiliate_id=18397350825&sub_id=portateis",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-30T10:30-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1050213612%2F23892712386&affiliate_id=18397350825&sub_id=portateis",
+"nome": "Sanduicheira e Grill Mondial Master S-20 Preto/Inox - 750W 110V",
+"preco": "119,90",
+"preco_de": "152,99",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-8257y-mwslj8mtlp8lc4",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1050213612%2F23892712386&affiliate_id=18397350825&sub_id=portateis",
 "url_produto": "",
 "fb": false
 }
