@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-21T21:30-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F357239640%2F23113437633&affiliate_id=18397350825&sub_id=ferramentas",
-"nome": "Caixa de Ferramentas 14 POL para Furadeira Parafusadeira 34 x 34 x 13 CM EV-1001 EVALD",
-"preco": "57,90",
-"preco_de": "67,16",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-22120-t668hqmw7dlv1c",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F357239640%2F23113437633&affiliate_id=18397350825&sub_id=ferramentas",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-21T22:00-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F350962329%2F18599584476&affiliate_id=18397350825&sub_id=ferramentas",
 "nome": "Minipa ET-1100B Multimetro Digital Portátil Profissional",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-821ed-mh7tyog40dft07",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1617570446%2F22199172556&affiliate_id=18397350825&sub_id=ferramentas",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-30T10:01-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F902146556%2F22696706423&affiliate_id=18397350825&sub_id=ferramentas",
+"nome": "Esmerilhadeira Angular Brushless 5 Pol. 20V sem Bateria DEKO",
+"preco": "339,99",
+"preco_de": "",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-7rbmr-loe5ncv3m580f3",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F902146556%2F22696706423&affiliate_id=18397350825&sub_id=ferramentas",
 "url_produto": "",
 "fb": false
 }
