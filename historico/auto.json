@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-21T09:00-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F436682589%2F22494692126&affiliate_id=18397350825&sub_id=auto",
-"nome": "Kit Capacete Aberto Protork New Atomic Elite + New Atomic Universe Azul Preto Verde",
-"preco": "315,17",
-"preco_de": "451,08",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgzeoazhd1519e",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F436682589%2F22494692126&affiliate_id=18397350825&sub_id=auto",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-21T09:30-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F356143297%2F22395619296&affiliate_id=18397350825&sub_id=auto",
 "nome": "Baú Bauleto 80 Litros Branco para Moto Plástico Injetado Pro Tork - BP-05BC",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-8260h-mjohek9acykh0a",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F373745451%2F23993098798&affiliate_id=18397350825&sub_id=auto",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-30T04:00-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1241427734%2F29120406272&affiliate_id=18397350825&sub_id=auto",
+"nome": "Pato Preto Com Capacete De Hélice Para Enfeites De Motocicleta/Bicicleta/Carro",
+"preco": "20,65",
+"preco_de": "35,59",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-7rfew-m3nqtr15halhc8",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1241427734%2F29120406272&affiliate_id=18397350825&sub_id=auto",
 "url_produto": "",
 "fb": false
 }
