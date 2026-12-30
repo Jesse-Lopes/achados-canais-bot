@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-22T06:00-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1648122739%2F23694530397&affiliate_id=18397350825&sub_id=eletros",
-"nome": "Geladeira Brastemp Eclipse Collection Frost Free Duplex A+++ 463 Litros cor Black Inox Fresh Box e Cold Room - BRM55FE",
-"preco": "4.254,00",
-"preco_de": "",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-825ad-mty14iyh8zraa6",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1648122739%2F23694530397&affiliate_id=18397350825&sub_id=eletros",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-22T06:30-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1648122739%2F23594539807&affiliate_id=18397350825&sub_id=eletros",
 "nome": "Fogão Brastemp 5 Bocas Cor Branca com Botões Removíveis e Exclusivo Aro Protetor - BFS5NDB",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rfhu-m9yigg4xdnz680",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1526836548%2F22798483271&affiliate_id=18397350825&sub_id=eletros",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-30T17:00-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1275933522%2F23598354199&affiliate_id=18397350825&sub_id=eletros",
+"nome": "Purificador De Água Natural Polar Compact Preto",
+"preco": "158,00",
+"preco_de": "213,00",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m7v5ihbosjo437",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1275933522%2F23598354199&affiliate_id=18397350825&sub_id=eletros",
 "url_produto": "",
 "fb": false
 }

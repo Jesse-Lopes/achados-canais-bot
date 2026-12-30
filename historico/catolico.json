@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-21T16:30-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F328147687%2F19997681213&affiliate_id=18397350825&sub_id=catolico",
-"nome": "Terço de Prata 925 Nossa Senhora Aparecida com Cruz",
-"preco": "349,00",
-"preco_de": "359,90",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdwh-lyxt98bvvw9348",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F328147687%2F19997681213&affiliate_id=18397350825&sub_id=catolico",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-21T17:00-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1572085142%2F58200901131&affiliate_id=18397350825&sub_id=catolico",
 "nome": "Cortador Forminha Forma Carimbo de Biscoito Presépio Natalino Jose Maria Jesus Sagrada Família Molde",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdqlrrfarnw946",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F367892201%2F44164641731&affiliate_id=18397350825&sub_id=catolico",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-30T17:00-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F400124163%2F55950817471&affiliate_id=18397350825&sub_id=catolico",
+"nome": "Enfeite Decorativo com Led - Mini Presépio Transparente - 8x12x5cm - 1 unidade - Artlille - Rizzo",
+"preco": "18,90",
+"preco_de": "",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-821dw-mgo44zevwu8e21",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F400124163%2F55950817471&affiliate_id=18397350825&sub_id=catolico",
 "url_produto": "",
 "fb": false
 }
