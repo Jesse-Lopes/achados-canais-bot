@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-21T21:00-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F344390826%2F47768269072&affiliate_id=18397350825&sub_id=portateis",
-"nome": "Chaleira Elétrica Jarra Bule Smart SM-CH110PR 1.8L 1000W Sumay",
-"preco": "45,99",
-"preco_de": "99,99",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-8259j-mte5u9j05afa37",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F344390826%2F47768269072&affiliate_id=18397350825&sub_id=portateis",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-21T21:30-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F791248992%2F43637132526&affiliate_id=18397350825&sub_id=portateis",
 "nome": "Liquidificador Portátil Recarregável 700ml Blender 240W 18000 RPM Tritura Gelo 6 Lâminas USB-C para Smoothie Shake Suco",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820ln-msy2vma0zsp294",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F333540705%2F48417654385&affiliate_id=18397350825&sub_id=portateis",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-30T12:00-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1771909149%2F58256915943&affiliate_id=18397350825&sub_id=portateis",
+"nome": "Liquidificador Portátil Tritan Blender 2 Garrafas 600ml Com Tampas To Go Bebidas Refrescantes Vitaminas Sucos Shakes Smo",
+"preco": "189,90",
+"preco_de": "319,99",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820mf-mlsa40j0f8cgcd",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1771909149%2F58256915943&affiliate_id=18397350825&sub_id=portateis",
 "url_produto": "",
 "fb": false
 }
