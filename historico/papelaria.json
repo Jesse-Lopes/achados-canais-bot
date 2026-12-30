@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-22T00:30-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F361844470%2F58203848770&affiliate_id=18397350825&sub_id=papelaria",
-"nome": "Agenda 2027 Kids Infantil Planner Escolar Aula Crianças",
-"preco": "42,41",
-"preco_de": "49,89",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820le-mtnxvp3ig3k178",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F361844470%2F58203848770&affiliate_id=18397350825&sub_id=papelaria",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-22T01:01-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F400736454%2F8881349848&affiliate_id=18397350825&sub_id=papelaria",
 "nome": "Lápis de cor 36 cores aquarelável 12.0236G\\314636 Faber-Castell",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820l5-mviu6i38afb7ec",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1374184678%2F58273072434&affiliate_id=18397350825&sub_id=papelaria",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-30T19:00-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F300815474%2F22592383053&affiliate_id=18397350825&sub_id=papelaria",
+"nome": "Mochila Infantil Escolar Menina e Menino Passeio Creche",
+"preco": "47,99",
+"preco_de": "52,99",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lwqlp4l3v5xb54",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F300815474%2F22592383053&affiliate_id=18397350825&sub_id=papelaria",
 "url_produto": "",
 "fb": false
 }
