@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-21T03:30-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F346208010%2F17658438450&affiliate_id=18397350825&sub_id=auto",
-"nome": "Luva X11 Dry Tech 100% Impermeavel Leve Motociclista Moto",
-"preco": "177,99",
-"preco_de": "",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/af78596cd9821f1ca7b3cedcf0865c5a",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F346208010%2F17658438450&affiliate_id=18397350825&sub_id=auto",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-21T04:00-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1681038103%2F58255702642&affiliate_id=18397350825&sub_id=auto",
 "nome": "Capacete Ebf New Spark Black Edition 3 Preto Rosa Fosco",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-mv9bfcp3oqo33b",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1681038103%2F49821335309&affiliate_id=18397350825&sub_id=auto",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-29T21:30-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F328179142%2F8168155566&affiliate_id=18397350825&sub_id=auto",
+"nome": "Central Multimídia Mp5 Corsa Câmera Bluetooth Espelhamento",
+"preco": "275,51",
+"preco_de": "486,78",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/a1dac665c99c4650a342c2d03d970c6b",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F328179142%2F8168155566&affiliate_id=18397350825&sub_id=auto",
 "url_produto": "",
 "fb": false
 }
