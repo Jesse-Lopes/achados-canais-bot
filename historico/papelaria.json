@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-22T17:30-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F441209003%2F23393610161&affiliate_id=18397350825&sub_id=papelaria",
-"nome": "Kit Mochila Escolar Yupe Gatinha Menina Rodinha Estojo Lancheira",
-"preco": "429,00",
-"preco_de": "449,90",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m4j74e6wlbn92b",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F441209003%2F23393610161&affiliate_id=18397350825&sub_id=papelaria",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-22T18:01-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F479054821%2F8681355093&affiliate_id=18397350825&sub_id=papelaria",
 "nome": "Lápis de cor 48 cores com 24 lápis bicolor 120624G\\314949 Faber-Castell",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820l4-mvq5qyno270ge4",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F378521219%2F58251035416&affiliate_id=18397350825&sub_id=papelaria",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-31T12:30-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F441209003%2F23597015174&affiliate_id=18397350825&sub_id=papelaria",
+"nome": "Mochila Ozil Escolar Universitária Faculdade Trabalho Viagem Reforçada 19L",
+"preco": "69,90",
+"preco_de": "99,90",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-mt7ubd3bdhc6ec",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F441209003%2F23597015174&affiliate_id=18397350825&sub_id=papelaria",
 "url_produto": "",
 "fb": false
 }
