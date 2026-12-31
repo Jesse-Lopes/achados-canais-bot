@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-22T14:01-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1125005184%2F28027058322&affiliate_id=18397350825&sub_id=ferramentas",
-"nome": "Chave De Impacto Parafusadeira Furadeira 2 Baterias 21v",
-"preco": "280,99",
-"preco_de": "619,75",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mibcjai47u2vbc",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1125005184%2F28027058322&affiliate_id=18397350825&sub_id=ferramentas",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-22T14:31-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F489001115%2F14391118915&affiliate_id=18397350825&sub_id=ferramentas",
 "nome": "Soprador térmico 400 a 550°C 2 estágios - EST2000 - Wap",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-82587-meyo8a8prh1gb9",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1587699638%2F23893773818&affiliate_id=18397350825&sub_id=ferramentas",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-31T04:00-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F308244953%2F48206473159&affiliate_id=18397350825&sub_id=ferramentas",
+"nome": "WAP Parafusadeira E Furadeira De Impacto WAP WF 12K4.2 12V 10mm 3/8” 18 Níveis de Torque 22000 BPM Maleta Acessórios",
+"preco": "160,00",
+"preco_de": "249,99",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820lx-mldn6vkvsgzpf0",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F308244953%2F48206473159&affiliate_id=18397350825&sub_id=ferramentas",
 "url_produto": "",
 "fb": false
 }
