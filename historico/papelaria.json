@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-22T09:00-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1175741090%2F49362296498&affiliate_id=18397350825&sub_id=papelaria",
-"nome": "KIT Mochila Com Rodas + Estojo Box Escolar Xeryus Minnie Relevo - Infantil",
-"preco": "399,99",
-"preco_de": "469,99",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-824gm-mpi9m7qphuz306",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1175741090%2F49362296498&affiliate_id=18397350825&sub_id=papelaria",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-22T09:30-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F441234830%2F24995964445&affiliate_id=18397350825&sub_id=papelaria",
 "nome": "Mochila Spector Escolar Espaçosa Passeio Reforçada",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820lx-mvewwg3irrwh45",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1363037345%2F23994522508&affiliate_id=18397350825&sub_id=papelaria",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-31T03:30-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F441209003%2F23092779120&affiliate_id=18397350825&sub_id=papelaria",
+"nome": "Mochila Bolsa Feminina Escolar Notebook Reforçada Faculdade Yupe",
+"preco": "109,00",
+"preco_de": "149,90",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lpuu0c2m1mo367",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F441209003%2F23092779120&affiliate_id=18397350825&sub_id=papelaria",
 "url_produto": "",
 "fb": false
 }
