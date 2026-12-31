@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-23T00:30-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F462556384%2F21698000248&affiliate_id=18397350825&sub_id=papelaria",
-"nome": "Kit Mochila Masculina Juvenil Escolar, 4 Rodinhas, Lancheira Termica e Estojo - Adolescente",
-"preco": "599,99",
-"preco_de": "",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-8261a-mjkcrxbq6rr98c",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F462556384%2F21698000248&affiliate_id=18397350825&sub_id=papelaria",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-23T01:00-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F441234830%2F40053848595&affiliate_id=18397350825&sub_id=papelaria",
 "nome": "Kit Mochila Rodinha Infantil Lancheira Caminhão Menino Creche Escola Passeios",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mspaypw46xom93",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F441209003%2F22514391375&affiliate_id=18397350825&sub_id=papelaria",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-31T20:00-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F390780728%2F10033087324&affiliate_id=18397350825&sub_id=papelaria",
+"nome": "Lápis de Cor 10 Cores Tom Pastel -  Multicolor / Papelaria / Material Escolar / Lápis de colorir",
+"preco": "12,95",
+"preco_de": "",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/ee430aac15756ed16c7b7655d5e28cdd",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F390780728%2F10033087324&affiliate_id=18397350825&sub_id=papelaria",
 "url_produto": "",
 "fb": false
 }
