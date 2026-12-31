@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-23T02:00-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1473114980%2F23294164197&affiliate_id=18397350825&sub_id=eletros",
-"nome": "Lava Louças Brastemp 8 Serviços Compacta BLF08BS Cinza para Cozinha 220v",
-"preco": "2.299,00",
-"preco_de": "2.399,00",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-7raud-mb6r37ckc28ze6",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1473114980%2F23294164197&affiliate_id=18397350825&sub_id=eletros",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-23T02:30-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F554629856%2F23897678736&affiliate_id=18397350825&sub_id=eletros",
 "nome": "Fogão 4 Bocas de Embutir Venax Gaudi Prisma Vitreo Bl Gas Glp Preto",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rfez-m33z764acqnkc4",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F443109642%2F23598050471&affiliate_id=18397350825&sub_id=eletros",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-31T13:01-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1648122739%2F22494712337&affiliate_id=18397350825&sub_id=eletros",
+"nome": "Máquina de Lavar Branca 14kg Brastemp com Smart Sensor e Reduzir Tempo - BWJ14AB",
+"preco": "2.314,00",
+"preco_de": "",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-8257t-muxm9evdb0g6c9",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1648122739%2F22494712337&affiliate_id=18397350825&sub_id=eletros",
 "url_produto": "",
 "fb": false
 }
