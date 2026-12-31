@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-22T10:31-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1175741090%2F18899716544&affiliate_id=18397350825&sub_id=papelaria",
-"nome": "Mochila Escolar Xeryus Minnie Classic  Juvenil Faculdade Moderna Elegante",
-"preco": "169,99",
-"preco_de": "199,99",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-82591-mvhl3ctinbi911",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1175741090%2F18899716544&affiliate_id=18397350825&sub_id=papelaria",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-22T11:01-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1614877278%2F54972773201&affiliate_id=18397350825&sub_id=papelaria",
 "nome": "Kit Mochila Escolar Mickey e Amigos + Estojo Duplo Xeryus Disney Mickey e Minnie Rosa e Azul - Infantil",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-7qukw-lhtcbeu4eyd31e",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F441234830%2F18997025090&affiliate_id=18397350825&sub_id=papelaria",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-31T05:30-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F721033344%2F22093531192&affiliate_id=18397350825&sub_id=papelaria",
+"nome": "Lapís de cor mágico Infinito Com Ponta Fina 12/24/36 - MAPED",
+"preco": "19,96",
+"preco_de": "45,00",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-82599-mtv7lzb7l8965e",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F721033344%2F22093531192&affiliate_id=18397350825&sub_id=papelaria",
 "url_produto": "",
 "fb": false
 }
