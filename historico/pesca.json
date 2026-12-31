@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-22T16:30-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1063922972%2F23593085817&affiliate_id=18397350825&sub_id=pesca",
-"nome": "Mochila Cargueira 50L Joyfox Impermeável Acampamento Trilha Viagem Mochilão",
-"preco": "159,00",
-"preco_de": "219,00",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m476eyxcvwox97",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1063922972%2F23593085817&affiliate_id=18397350825&sub_id=pesca",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-22T17:00-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1314243679%2F18298019701&affiliate_id=18397350825&sub_id=pesca",
 "nome": "Cadeira Relax Dobrável de Camping e Pesca Portátil Com Suporte para Copo - Nautika",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820lz-mohp164iu7lya9",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1063922972%2F49452451556&affiliate_id=18397350825&sub_id=pesca",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-31T13:30-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1932427736%2F58268900173&affiliate_id=18397350825&sub_id=pesca",
+"nome": "Kit De Iscas Artificiais De Pesca JOYFOX 48 Peças Com Estojo Articulada Sapo Colher",
+"preco": "79,00",
+"preco_de": "999,00",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-8259y-mti3d9d2nd3513",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1932427736%2F58268900173&affiliate_id=18397350825&sub_id=pesca",
 "url_produto": "",
 "fb": false
 }

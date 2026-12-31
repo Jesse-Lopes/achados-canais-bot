@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-22T23:00-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F674110767%2F54810926479&affiliate_id=18397350825&sub_id=ferramentas",
-"nome": "Caixa de Ferramentas 61cm Com Rodas (O320310B) - Onsite",
-"preco": "262,50",
-"preco_de": "",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-823rs-moimlss9ohkx82",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F674110767%2F54810926479&affiliate_id=18397350825&sub_id=ferramentas",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-22T23:30-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1630032069%2F22298977537&affiliate_id=18397350825&sub_id=ferramentas",
 "nome": "Parafusadeira e Furadeira à Bateria WAP 12V Kit 13 Acessórios Bivolt - BPF-12K3",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfvi8zpu9r7k63",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F356560587%2F22493670357&affiliate_id=18397350825&sub_id=ferramentas",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-31T13:30-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1177319319%2F23697900223&affiliate_id=18397350825&sub_id=ferramentas",
+"nome": "Parafusadeira Furadeira Sem Fio 48V Com 2 Baterias Maleta e Acessórios",
+"preco": "125,99",
+"preco_de": "399,99",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mr7jnxzwosuc18",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1177319319%2F23697900223&affiliate_id=18397350825&sub_id=ferramentas",
 "url_produto": "",
 "fb": false
 }
