@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-22T19:30-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F373289765%2F12756658301&affiliate_id=18397350825&sub_id=papelaria",
-"nome": "Planner Minha Jornada Colagem",
-"preco": "39,90",
-"preco_de": "69,90",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/c344195e8f10ba0a41a0f2722e8c6064",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F373289765%2F12756658301&affiliate_id=18397350825&sub_id=papelaria",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-22T20:00-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1608971773%2F20799888299&affiliate_id=18397350825&sub_id=papelaria",
 "nome": "Kit Mochila Rodinhas Lancheira Estojo Minnie Pré- Escolar Infantil Menina Disney",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-7qukw-lge5od9pc8cm54",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F441234830%2F20248933894&affiliate_id=18397350825&sub_id=papelaria",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-31T15:00-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F345061139%2F22899054074&affiliate_id=18397350825&sub_id=papelaria",
+"nome": "Kit Mochila Lancheira Estojo Escolar Unicornio Infantil Rodinha Rosa Lequeen",
+"preco": "429,90",
+"preco_de": "999,90",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-msdu1o7ugqh116",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F345061139%2F22899054074&affiliate_id=18397350825&sub_id=papelaria",
 "url_produto": "",
 "fb": false
 }
