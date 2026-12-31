@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-22T17:30-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1538553747%2F22399024192&affiliate_id=18397350825&sub_id=ferramentas",
-"nome": "Serra Tico Tico Sem Fio 850W 4 Níveis Profissional 2 Baterias + 10 Lâminas Dobevi",
-"preco": "299,99",
-"preco_de": "699,00",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-mo7mpv15fif482",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1538553747%2F22399024192&affiliate_id=18397350825&sub_id=ferramentas",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-22T18:01-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F408128510%2F6185161496&affiliate_id=18397350825&sub_id=ferramentas",
 "nome": "Kit Jogo De Brocas 13 - 16 - Peças Madeira Concreto Metal A Escolha Profissional Hobbystas",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-7qvfa-lixdj7yy7xn13f",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F357239640%2F22791711092&affiliate_id=18397350825&sub_id=ferramentas",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-31T07:31-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1232299933%2F57208357922&affiliate_id=18397350825&sub_id=ferramentas",
+"nome": "Jogo Escovas de Aço para Furadeira e Parafusadeira Limpeza Ferrugem Luatek 3 ou 6 Peças",
+"preco": "14,96",
+"preco_de": "30,00",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820li-mmrx40p02t4xd5",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1232299933%2F57208357922&affiliate_id=18397350825&sub_id=ferramentas",
 "url_produto": "",
 "fb": false
 }
