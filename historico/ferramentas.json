@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-22T19:30-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1125005184%2F21599368094&affiliate_id=18397350825&sub_id=ferramentas",
-"nome": "Politriz Lixadeira Angular4.1/2 1150w 110v ou 220v Black Decker ECOSEN",
-"preco": "164,99",
-"preco_de": "500,00",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-muimcesga0au8e",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1125005184%2F21599368094&affiliate_id=18397350825&sub_id=ferramentas",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-22T20:00-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F484042159%2F22997004699&affiliate_id=18397350825&sub_id=ferramentas",
 "nome": "Lixadeira Orbital Elétrica Profissional Madeira Lixa 250W",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh60brztqkn492",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1430737023%2F23398855621&affiliate_id=18397350825&sub_id=ferramentas",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-31T09:30-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1491062490%2F45260488456&affiliate_id=18397350825&sub_id=ferramentas",
+"nome": "Lixadeira De Parede E Teto 1000W Profissional 6 Velocidades Base 360 Graus Com LED 6 Lixas Desoon",
+"preco": "429,00",
+"preco_de": "799,00",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820m2-mo7ope00dw5gb0",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1491062490%2F45260488456&affiliate_id=18397350825&sub_id=ferramentas",
 "url_produto": "",
 "fb": false
 }
