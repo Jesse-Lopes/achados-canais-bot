@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-22T04:30-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F465344451%2F23097687732&affiliate_id=18397350825&sub_id=papelaria",
-"nome": "14 Adesivos Grande  Frases 20cm Carro Moto Bike Bag Caderno Notebook Sticker Cartela",
-"preco": "41,57",
-"preco_de": "48,90",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m5oe8lpzm0sle8",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F465344451%2F23097687732&affiliate_id=18397350825&sub_id=papelaria",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-22T05:00-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F465344451%2F22493425186&affiliate_id=18397350825&sub_id=papelaria",
 "nome": "Agenda Planner Semanal Visão Semana Capa Dura A5 100 Páginas Planejamento Semanal Rosa e Verde",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-mtbvel6zod8h09",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1608971773%2F21399883461&affiliate_id=18397350825&sub_id=papelaria",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-30T23:00-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F441234830%2F8456186802&affiliate_id=18397350825&sub_id=papelaria",
+"nome": "Mochila Spector Feminina Espaçosa Escolar Passeio Chaveiro Pelinho 16,5L",
+"preco": "169,90",
+"preco_de": "299,00",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/125e00026938f74b4c6dfa89c0bd11cd",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F441234830%2F8456186802&affiliate_id=18397350825&sub_id=papelaria",
 "url_produto": "",
 "fb": false
 }
