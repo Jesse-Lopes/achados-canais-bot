@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-22T16:01-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F479054821%2F22499179942&affiliate_id=18397350825&sub_id=papelaria",
-"nome": "Lápis de cor SuperSoft 50 cores 210750 Faber-Castell",
-"preco": "139,90",
-"preco_de": "166,14",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-825a5-ms46tt608k5e84",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F479054821%2F22499179942&affiliate_id=18397350825&sub_id=papelaria",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-22T16:30-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1608971773%2F23094427645&affiliate_id=18397350825&sub_id=papelaria",
 "nome": "Kit Mochila de Rodinhas Princesas Pré Escolar Feminina Disney",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-23030-bsciwnwhj4nvc3",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F441209003%2F22728109679&affiliate_id=18397350825&sub_id=papelaria",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-31T11:00-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F390780728%2F21864620077&affiliate_id=18397350825&sub_id=papelaria",
+"nome": "Lápis de Cor 12 24 e 36 Cores - Acrilex  | Material Escolar Colorido",
+"preco": "14,65",
+"preco_de": "",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2cldttt78fl8d",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F390780728%2F21864620077&affiliate_id=18397350825&sub_id=papelaria",
 "url_produto": "",
 "fb": false
 }
