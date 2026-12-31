@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-22T07:30-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F436682589%2F15436129041&affiliate_id=18397350825&sub_id=auto",
-"nome": "Capa de Banco da Moto Honda Titan 150 Pro Tork Preto",
-"preco": "113,14",
-"preco_de": "151,66",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/b7ff149dc55ab17b66252bb8b11d657f",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F436682589%2F15436129041&affiliate_id=18397350825&sub_id=auto",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-22T08:00-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F472579627%2F58223954590&affiliate_id=18397350825&sub_id=auto",
 "nome": "Cadeado Trava de Bicicleta - serve para  Moto e capacete / Aço Reforçado 2 Chaves /  cadeado senha segurança  - PROMOÇÃO",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/0bd8d225becc0af187fdcfc8a8b6fb3f",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F436682589%2F11945990083&affiliate_id=18397350825&sub_id=auto",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-31T04:30-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1177319319%2F23397394733&affiliate_id=18397350825&sub_id=auto",
+"nome": "M312 - Bolsa Organizadora Armazenamento Multifuncional Para Carro/Pasta Automática/Suporte Telefone",
+"preco": "15,99",
+"preco_de": "30,00",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lv7zo0vdxpd507",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1177319319%2F23397394733&affiliate_id=18397350825&sub_id=auto",
 "url_produto": "",
 "fb": false
 }
