@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-22T11:00-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F681343914%2F58256815915&affiliate_id=18397350825&sub_id=catolico",
-"nome": "Kit Pulseiras Masculinas de Couro Medalha São Bento Marrom C/04",
-"preco": "64,90",
-"preco_de": "99,90",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820li-mtvaw7oy86bl67",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F681343914%2F58256815915&affiliate_id=18397350825&sub_id=catolico",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-22T11:30-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F456687450%2F14280271526&affiliate_id=18397350825&sub_id=catolico",
 "nome": "15 Frascos de Vidro Nossa Senhora Aparecida Santinha 120ml + Terço e Coroa Dourada",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820lx-mnvbl6ykiays73",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1094115999%2F58205646284&affiliate_id=18397350825&sub_id=catolico",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-31T18:00-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F692436618%2F18057835031&affiliate_id=18397350825&sub_id=catolico",
+"nome": "Imagem Nossa Senhora Aparecida Com Manto Bordado A Mão 45cm",
+"preco": "85,41",
+"preco_de": "89,90",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mg5q01yfyqyt27",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F692436618%2F18057835031&affiliate_id=18397350825&sub_id=catolico",
 "url_produto": "",
 "fb": false
 }
