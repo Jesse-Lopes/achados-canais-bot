@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-22T13:30-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F441234830%2F23497034740&affiliate_id=18397350825&sub_id=papelaria",
-"nome": "Mochila Estojo Escolar Feminina Reforçada Escolar",
-"preco": "239,99",
-"preco_de": "499,00",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mvybgxbcu03k78",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F441234830%2F23497034740&affiliate_id=18397350825&sub_id=papelaria",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-22T14:01-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F312820805%2F23792809506&affiliate_id=18397350825&sub_id=papelaria",
 "nome": "Kit Escolar Infantil Mochila de Rodinha Meninas Estojo e Lancheira",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-maa68x1860s999",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F378521219%2F4986091325&affiliate_id=18397350825&sub_id=papelaria",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-31T08:30-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1609508474%2F22798955501&affiliate_id=18397350825&sub_id=papelaria",
+"nome": "Kit Mochila Lancheira Hulk Masculino Escolar Marvel",
+"preco": "279,90",
+"preco_de": "1.199,70",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mx3hlctzsow11e",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1609508474%2F22798955501&affiliate_id=18397350825&sub_id=papelaria",
 "url_produto": "",
 "fb": false
 }
