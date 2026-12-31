@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-21T19:30-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F983236013%2F58220113844&affiliate_id=18397350825&sub_id=catolico",
-"nome": "Porta crachá medalha São Bento espelhada",
-"preco": "27,00",
-"preco_de": "",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134201-820li-mv4juze6hog136",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F983236013%2F58220113844&affiliate_id=18397350825&sub_id=catolico",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-21T20:00-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F646006976%2F58261446208&affiliate_id=18397350825&sub_id=catolico",
 "nome": "Kit 25/30/40/50 Cartões Lembrancinha Batizado Personalizado para Mini Terço | Batismo, Crisma e Eucaristia",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258z-mvnf3yw02brc7b",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1167875886%2F58223280360&affiliate_id=18397350825&sub_id=catolico",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-30T21:30-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F285615588%2F22898562481&affiliate_id=18397350825&sub_id=catolico",
+"nome": "Vestido branco luxo realeza batizado primeira comunhão RN a 12 meses",
+"preco": "149,99",
+"preco_de": "",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-7rau9-mak9b70k1sgz80",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F285615588%2F22898562481&affiliate_id=18397350825&sub_id=catolico",
 "url_produto": "",
 "fb": false
 }
