@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-23T15:00-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F530578890%2F23497498085&affiliate_id=18397350825&sub_id=papelaria",
-"nome": "Estojo Escolar Rosa Médio Jacki Design Organizador de Lápis",
-"preco": "27,50",
-"preco_de": "41,90",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd61-lvvtdn6u3npt2c",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F530578890%2F23497498085&affiliate_id=18397350825&sub_id=papelaria",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-23T15:31-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F441234830%2F8590983162&affiliate_id=18397350825&sub_id=papelaria",
 "nome": "Mochila Hang Loose Escolar Estojo Faculdade Trabalho Espaçosa",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820l5-mtdcscn0969ubd",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1620522107%2F58208175796&affiliate_id=18397350825&sub_id=papelaria",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2027-01-01T10:01-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1462563752%2F22393713332&affiliate_id=18397350825&sub_id=papelaria",
+"nome": "Estojo Escolar Masculino Homem de Ferro Vermelho",
+"preco": "29,90",
+"preco_de": "69,90",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-7rcbu-m66zqfjvgr7u39",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1462563752%2F22393713332&affiliate_id=18397350825&sub_id=papelaria",
 "url_produto": "",
 "fb": false
 }
