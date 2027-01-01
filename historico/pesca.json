@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-23T10:01-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1687489154%2F58259270118&affiliate_id=18397350825&sub_id=pesca",
-"nome": "Forestdog Barraca Camping 10 Pessoas Acampamento300*300*185cm Impermeavel 2000mm",
-"preco": "369,00",
-"preco_de": "599,00",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-mqh9nwdgtblt9d",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1687489154%2F58259270118&affiliate_id=18397350825&sub_id=pesca",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-23T10:30-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1687489154%2F58210192748&affiliate_id=18397350825&sub_id=pesca",
 "nome": "Barraca Camping 3-5 Pessoas  210*200*135cm impermeabilização Tenda de praia",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134201-820mg-mwa7wa0rzo5e24",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1563768032%2F23294251820&affiliate_id=18397350825&sub_id=pesca",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2027-01-01T06:00-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1729908507%2F23899347149&affiliate_id=18397350825&sub_id=pesca",
+"nome": "100/300/500M Golaluz Linha De Pesca Trançada 4 Fios Multifilamento Fio Trançado Para Pesca De Carpa / Japonês / Linha Pe",
+"preco": "24,73",
+"preco_de": "59,00",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mlbuzrnyrc3p7a",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1729908507%2F23899347149&affiliate_id=18397350825&sub_id=pesca",
 "url_produto": "",
 "fb": false
 }
