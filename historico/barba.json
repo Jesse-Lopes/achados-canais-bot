@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-23T20:30-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1173089813%2F23694337430&affiliate_id=18397350825&sub_id=barba",
-"nome": "Spray Capilar Ultra D'Lust 120ml 15% USP Tônico Original Barba Cabelo Bigode Crescimento Cuidado Masculino",
-"preco": "19,99",
-"preco_de": "21,90",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820m2-mwlf16rz2xa8df",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1173089813%2F23694337430&affiliate_id=18397350825&sub_id=barba",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-23T21:00-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F408128510%2F19427852209&affiliate_id=18397350825&sub_id=barba",
 "nome": "Espelho Quadrado Para Banheiro Portátil Móvel Pia Barba Maquiagem Penteado Branco PVC - WESTERN",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98q-llxz4cl7yad2a2",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F638380156%2F22320225476&affiliate_id=18397350825&sub_id=barba",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2027-01-01T19:30-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F450997010%2F47552478027&affiliate_id=18397350825&sub_id=barba",
+"nome": "Kemei Profissional Recarregável Máquina De Cortar Cabelo Dos Homens Sem Fio Barbeiro DLC Lâmina Aparador Acabamento Elét",
+"preco": "130,99",
+"preco_de": "305,00",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mhrhptuwhouacf",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F450997010%2F47552478027&affiliate_id=18397350825&sub_id=barba",
 "url_produto": "",
 "fb": false
 }
