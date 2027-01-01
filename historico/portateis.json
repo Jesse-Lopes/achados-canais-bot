@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-23T12:00-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F489001115%2F12937541520&affiliate_id=18397350825&sub_id=portateis",
-"nome": "Panela elétrica para fondue 1.200 watts - Le Gourmet II - Mondial",
-"preco": "329,90",
-"preco_de": "374,53",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-823or-mp5jdgoc6tqa43",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F489001115%2F12937541520&affiliate_id=18397350825&sub_id=portateis",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-23T12:30-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F811034337%2F23493155242&affiliate_id=18397350825&sub_id=portateis",
 "nome": "Espremedor de Frutas Philco PEF700P 2 Cones 70W 1,5L",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/6e8d5dbb6b2a3aeaf3a2c052c079ebb4",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F359168917%2F14384773852&affiliate_id=18397350825&sub_id=portateis",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2027-01-01T04:00-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F842996464%2F19372678884&affiliate_id=18397350825&sub_id=portateis",
+"nome": "Mixer Brinox Descomplica 22x4,5x4,2 cm Preto - Fácil de usar",
+"preco": "15,16",
+"preco_de": "32,99",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lq20jsnpxt0ffe",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F842996464%2F19372678884&affiliate_id=18397350825&sub_id=portateis",
 "url_produto": "",
 "fb": false
 }
