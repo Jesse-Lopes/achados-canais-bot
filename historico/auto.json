@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-23T03:31-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F436682589%2F18901955548&affiliate_id=18397350825&sub_id=auto",
-"nome": "Capacete Moto Aberto Pro Tork Liberty Compact Com Viseira",
-"preco": "190,65",
-"preco_de": "",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-7qukw-li97ndvw69855e",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F436682589%2F18901955548&affiliate_id=18397350825&sub_id=auto",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-23T04:00-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F436682589%2F23098837753&affiliate_id=18397350825&sub_id=auto",
 "nome": "Kit Capacete Aberto Pro Tork New Atomic Universe Brilhante 2 Unidades",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zv4-mieh5g8ukrupd7",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1531072854%2F58252150775&affiliate_id=18397350825&sub_id=auto",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2027-01-01T00:30-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F340680158%2F20134805757&affiliate_id=18397350825&sub_id=auto",
+"nome": "Capa Térmica Protetora De Banco Moto Impermeável Cg Titan Biz Pop 100 125 110 Lander Fazer Twister",
+"preco": "34,00",
+"preco_de": "42,50",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lzouuu2jbtzp53",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F340680158%2F20134805757&affiliate_id=18397350825&sub_id=auto",
 "url_produto": "",
 "fb": false
 }
