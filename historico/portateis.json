@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-23T08:30-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1736335904%2F58256630688&affiliate_id=18397350825&sub_id=portateis",
-"nome": "Panela de Pressão Elétrica 5L NutriPro Inox Midea",
-"preco": "399,00",
-"preco_de": "",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-8258l-mts87zwv2whx82",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1736335904%2F58256630688&affiliate_id=18397350825&sub_id=portateis",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-23T09:00-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1243712796%2F23697606453&affiliate_id=18397350825&sub_id=portateis",
 "nome": "Sanduicheira e Grill Britânia Press 2 em 1 850W (BGR27I)",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-82589-mv4o0905mvwn75",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1608214292%2F22195027750&affiliate_id=18397350825&sub_id=portateis",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2027-01-01T00:00-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1541348350%2F23798525140&affiliate_id=18397350825&sub_id=portateis",
+"nome": "Gaabor Chaleira elétrica 1,7L  resistente ao calor de parede dupla em aço inoxidável Aço inoxidável EK20M-WH01A",
+"preco": "159,00",
+"preco_de": "319,00",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mc1t29wolktjce",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1541348350%2F23798525140&affiliate_id=18397350825&sub_id=portateis",
 "url_produto": "",
 "fb": false
 }

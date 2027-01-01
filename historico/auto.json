@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-23T03:00-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F326290029%2F22596101506&affiliate_id=18397350825&sub_id=auto",
-"nome": "Kit Reparo Viseira Capacete Moto Completo Botão Fixação Fw3 Gt Gtn Ls2 Ff396 Ff358 Com Parafuso",
-"preco": "22,20",
-"preco_de": "33,95",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9238nw4kgle59",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F326290029%2F22596101506&affiliate_id=18397350825&sub_id=auto",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-23T03:31-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F436682589%2F18901955548&affiliate_id=18397350825&sub_id=auto",
 "nome": "Capacete Moto Aberto Pro Tork Liberty Compact Com Viseira",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mt1jeippne2tb9",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1177319319%2F23094547197&affiliate_id=18397350825&sub_id=auto",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2027-01-01T00:00-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1531072854%2F58252150775&affiliate_id=18397350825&sub_id=auto",
+"nome": "Suporte Moldura Protetor de Placa Moto Universal Mercosul Kit Instalação Parafusos e Porca Reforçado",
+"preco": "15,99",
+"preco_de": "80,00",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-81zv4-mieh5g8ukrupd7",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1531072854%2F58252150775&affiliate_id=18397350825&sub_id=auto",
 "url_produto": "",
 "fb": false
 }
