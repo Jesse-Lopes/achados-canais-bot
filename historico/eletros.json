@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-23T17:31-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F554629856%2F21999370662&affiliate_id=18397350825&sub_id=eletros",
-"nome": "Fogão Portátil 2 Bocas Venax Gemini Vetrô a Gas Rosa",
-"preco": "564,90",
-"preco_de": "709,90",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdw6-lzjefc35g2usc3",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F554629856%2F21999370662&affiliate_id=18397350825&sub_id=eletros",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-23T18:00-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F811879342%2F58204706986&affiliate_id=18397350825&sub_id=eletros",
 "nome": "Ventilador de Coluna Britânia 6 Pás de 40cm 160W BVC41A",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259b-mv0s6tyw85xhb4",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1623409915%2F58253589769&affiliate_id=18397350825&sub_id=eletros",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2027-01-01T04:30-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F445163047%2F47356357730&affiliate_id=18397350825&sub_id=eletros",
+"nome": "Climatizador de Ar Potente 60 Litros 150W CLIN60PRO Branco/Cinza Ventisol",
+"preco": "1.051,90",
+"preco_de": "1.579,90",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820m2-mmw3v7vp8ruo07",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F445163047%2F47356357730&affiliate_id=18397350825&sub_id=eletros",
 "url_produto": "",
 "fb": false
 }
