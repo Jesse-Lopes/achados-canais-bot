@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-23T18:30-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F889942432%2F23292640634&affiliate_id=18397350825&sub_id=barba",
-"nome": "Máquina de Cortar Cabelo Britânia 14W INOX 4 Pentes",
-"preco": "120,90",
-"preco_de": "",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lnvj6apxig5jc8",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F889942432%2F23292640634&affiliate_id=18397350825&sub_id=barba",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-23T19:01-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F415568490%2F18207114265&affiliate_id=18397350825&sub_id=barba",
 "nome": "Grandha Texture Shine Beard Oil 30ml Vital Hominis Barba",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mi70jsyag3k77d",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F450997010%2F53353036393&affiliate_id=18397350825&sub_id=barba",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2027-01-01T17:30-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1219505571%2F22398306288&affiliate_id=18397350825&sub_id=barba",
+"nome": "MÁQUINA KEMEI 2 EM 1 KM-1558 BIVOLT PORTATIL SHAVER TRIMMER PARA BARBA/CABEÇA ACABAMENTO/FINALIZAÇÃO POTENCIA 3/5 W",
+"preco": "149,99",
+"preco_de": "700,00",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820m5-msy4mlav0f7p9a",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1219505571%2F22398306288&affiliate_id=18397350825&sub_id=barba",
 "url_produto": "",
 "fb": false
 }
