@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-23T00:30-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F382770191%2F23099026552&affiliate_id=18397350825&sub_id=auto",
-"nome": "Capacete Adesivado Project 46  Vermelho Preto Fosco Com Viseira Fumê",
-"preco": "179,90",
-"preco_de": "214,80",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-8258i-mfuhr2g7ssui78",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F382770191%2F23099026552&affiliate_id=18397350825&sub_id=auto",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-23T01:00-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F951936951%2F20298075613&affiliate_id=18397350825&sub_id=auto",
 "nome": "Capacete Feminino ASX City Start Brilhante",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-825an-meywvdl1vg1zd9",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F382770191%2F23794423027&affiliate_id=18397350825&sub_id=auto",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-31T21:30-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F688225509%2F58260289505&affiliate_id=18397350825&sub_id=auto",
+"nome": "Capacete Moto Aberto Race Tech Play Preto Fosco Urbano Ventilado Original Novo Feminino Masculino",
+"preco": "239,20",
+"preco_de": "299,00",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134201-820lt-mtsfpvlda41vb5",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F688225509%2F58260289505&affiliate_id=18397350825&sub_id=auto",
 "url_produto": "",
 "fb": false
 }
