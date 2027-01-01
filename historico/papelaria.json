@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-23T21:30-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1462563752%2F19098029754&affiliate_id=18397350825&sub_id=papelaria",
-"nome": "Estojo Escolar Masculino Marvel Vingadores Azul",
-"preco": "29,90",
-"preco_de": "69,90",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-7rcch-m66zqi1htm803a",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1462563752%2F19098029754&affiliate_id=18397350825&sub_id=papelaria",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-23T22:00-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F721033344%2F47765851306&affiliate_id=18397350825&sub_id=papelaria",
 "nome": "Kit Escolar Com 6 itens + Lápis De Cor 12 Cores - SkyPaper Modelo:Game",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rfhq-m3tmnr198t5u78",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F572649927%2F23298085472&affiliate_id=18397350825&sub_id=papelaria",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2027-01-01T16:31-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1175741090%2F55202330576&affiliate_id=18397350825&sub_id=papelaria",
+"nome": "Mochila Com Rodas Escolar Xeryus 16 Patrulha Canina 15290 Vermelho e Azul - Infantil",
+"preco": "249,99",
+"preco_de": "",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-825a3-mwnebfhxuha89d",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1175741090%2F55202330576&affiliate_id=18397350825&sub_id=papelaria",
 "url_produto": "",
 "fb": false
 }
