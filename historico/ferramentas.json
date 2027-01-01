@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-24T01:00-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F356560587%2F23693060875&affiliate_id=18397350825&sub_id=ferramentas",
-"nome": "Lixadeira Politriz Polidor E Esmerilhadeira Angular 1050w Multifunções 6 Velocidades Com Acessorios",
-"preco": "244,50",
-"preco_de": "429,99",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lw7j4k9b75hu74",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F356560587%2F23693060875&affiliate_id=18397350825&sub_id=ferramentas",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-24T01:30-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1162585947%2F58262491029&affiliate_id=18397350825&sub_id=ferramentas",
 "nome": "Kit De Macaco Elétrico Para Carro 5t 12v Caixa de Ferramentas Portátil com Luz LED de Emergência de Chave De Impacto",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/1d0da85165da42e30f3da50f3c2612e9",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F397583038%2F15147436112&affiliate_id=18397350825&sub_id=ferramentas",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2027-01-01T16:00-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F333540705%2F10601834576&affiliate_id=18397350825&sub_id=ferramentas",
+"nome": "Esmerilhadeira Angular 4.1/2\" 860w com Punho Auxiliar Ergonômico EAV860 Vonder",
+"preco": "319,90",
+"preco_de": "480,00",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820lw-mp3luect57up35",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F333540705%2F10601834576&affiliate_id=18397350825&sub_id=ferramentas",
 "url_produto": "",
 "fb": false
 }
