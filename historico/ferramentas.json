@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-23T09:00-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1655406395%2F58208301331&affiliate_id=18397350825&sub_id=ferramentas",
-"nome": "Parafusadeira Furadeira Impacto 21V Brushless 2 Baterias Profissional Kit Completo Maleta  Luatek LWJ-275",
-"preco": "198,89",
-"preco_de": "839,00",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820lo-mmrguu09z37l42",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1655406395%2F58208301331&affiliate_id=18397350825&sub_id=ferramentas",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-23T09:30-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1491062490%2F51955403085&affiliate_id=18397350825&sub_id=ferramentas",
 "nome": "Lixadeira Orbital 240w Real Triangular Elétrica Professional 13000rpm Autossucção Com 15 Lixas E Coletor De Pó Desoon",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkhklrmy0uf6bd",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F979730489%2F22299367882&affiliate_id=18397350825&sub_id=ferramentas",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-31T23:30-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F357239640%2F10848806766&affiliate_id=18397350825&sub_id=ferramentas",
+"nome": "Estojo de Brocas e Pontas Bits Kit com 41 Peças V-Line BOSCH",
+"preco": "114,90",
+"preco_de": "158,90",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/6c2f20f8168a5406996d475b978e5b32",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F357239640%2F10848806766&affiliate_id=18397350825&sub_id=ferramentas",
 "url_produto": "",
 "fb": false
 }
