@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-24T01:00-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F899352264%2F21199499786&affiliate_id=18397350825&sub_id=papelaria",
-"nome": "Lancheira Térmica e Estojo Infantil Escolar Menino Homem Spider Aranha 2027 Passeio e Creche",
-"preco": "32,90",
-"preco_de": "74,90",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mvq7jdtk61a94d",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F899352264%2F21199499786&affiliate_id=18397350825&sub_id=papelaria",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-24T01:30-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1370146044%2F18999847169&affiliate_id=18397350825&sub_id=papelaria",
 "nome": "Mochila Masculina E FemininaVersátil Leve De 20L Escolar Resistente Com Compartimento Para Laptop De Carregamento USB",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134201-820li-mr6b8j00nm6df5",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F482840775%2F48514133667&affiliate_id=18397350825&sub_id=papelaria",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2027-01-01T20:00-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F441234830%2F23597116963&affiliate_id=18397350825&sub_id=papelaria",
+"nome": "Mochila Cavalera Escolar Reforçada Trabalho Faculdade",
+"preco": "329,90",
+"preco_de": "",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lnubfxdrxkgc07",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F441234830%2F23597116963&affiliate_id=18397350825&sub_id=papelaria",
 "url_produto": "",
 "fb": false
 }

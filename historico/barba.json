@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-23T21:00-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F408128510%2F19427852209&affiliate_id=18397350825&sub_id=barba",
-"nome": "Espelho Quadrado Para Banheiro Portátil Móvel Pia Barba Maquiagem Penteado Branco PVC - WESTERN",
-"preco": "24,99",
-"preco_de": "26,99",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/d837b71a380aca0ba918d5ce60632ce8",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F408128510%2F19427852209&affiliate_id=18397350825&sub_id=barba",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-23T21:30-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F442555366%2F20897797229&affiliate_id=18397350825&sub_id=barba",
 "nome": "Máquina para Cortar Bloco Manual  - Vonder",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mhrhptuwhouacf",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F450997010%2F47552478027&affiliate_id=18397350825&sub_id=barba",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2027-01-01T20:00-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F328666563%2F18597310539&affiliate_id=18397350825&sub_id=barba",
+"nome": "Kit cuidados masculinos - Barbeador e aparador de pelos Maquina cortar cabelo dragão",
+"preco": "11,99",
+"preco_de": "39,99",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-mwc1h8qxkv7l7d",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F328666563%2F18597310539&affiliate_id=18397350825&sub_id=barba",
 "url_produto": "",
 "fb": false
 }
