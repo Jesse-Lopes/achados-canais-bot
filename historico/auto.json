@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-23T11:31-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1088013647%2F20299178006&affiliate_id=18397350825&sub_id=auto",
-"nome": "Baú Bauleto Moto Traseiro 80 Litros Plástico Injetado BP-06PT Pro Tork Motoboy Delivery Motofrete",
-"preco": "189,00",
-"preco_de": "219,00",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-7rbln-lq26tsnxhl6s1b",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1088013647%2F20299178006&affiliate_id=18397350825&sub_id=auto",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-23T12:00-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F218996205%2F28621091969&affiliate_id=18397350825&sub_id=auto",
 "nome": "UGREEN 2-Em-1 Bluetooth 5.4 Receptor Transmissor Suporte Decodificação SBC/AAC Aplicável Para TV/Carro/Avião/Alto-Falant",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259w-mswdsk9js6q25b",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1672861664%2F49067623127&affiliate_id=18397350825&sub_id=auto",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2027-01-01T07:00-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F688225509%2F23794429084&affiliate_id=18397350825&sub_id=auto",
+"nome": "Viseira Capacete Asx Axxis Eagle Draken City Segment V18b Nova Vmvision Lançamento",
+"preco": "49,95",
+"preco_de": "99,90",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf3yqpdx2mmee3",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F688225509%2F23794429084&affiliate_id=18397350825&sub_id=auto",
 "url_produto": "",
 "fb": false
 }
