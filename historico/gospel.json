@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-22T20:30-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F380531074%2F23998144496&affiliate_id=18397350825&sub_id=gospel",
-"nome": "Capa Dura Bíblia Sagrada NVI Jovem Cristão",
-"preco": "32,01",
-"preco_de": "",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m5ekb67j3gcl3d",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F380531074%2F23998144496&affiliate_id=18397350825&sub_id=gospel",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-22T21:00-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F400905650%2F18397687293&affiliate_id=18397350825&sub_id=gospel",
 "nome": "Bíblia The Purpose Book | A21 | Letra normal | Espaço para anotações | Capa Couro Soft Janela",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820lt-muc53lshr56r69",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F217167158%2F41308499918&affiliate_id=18397350825&sub_id=gospel",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-31T22:00-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F373289765%2F12723254908&affiliate_id=18397350825&sub_id=gospel",
+"nome": "Bíblia Sagrada NVI Letra Normal Capa Dura - Asas do Pensamento",
+"preco": "38,90",
+"preco_de": "40,90",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/93cbc974fb44c95cbc7cae778b94d6c7",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F373289765%2F12723254908&affiliate_id=18397350825&sub_id=gospel",
 "url_produto": "",
 "fb": false
 }
