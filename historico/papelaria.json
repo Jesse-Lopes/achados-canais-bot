@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-23T05:30-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F441234830%2F21897998928&affiliate_id=18397350825&sub_id=papelaria",
-"nome": "Kit Mochila Rodinhas Spector Juvenil Escolar Resistente Estrela Reforçada",
-"preco": "799,00",
-"preco_de": "1.499,00",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m4kon8otwj7903",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F441234830%2F21897998928&affiliate_id=18397350825&sub_id=papelaria",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-23T06:00-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F441234830%2F23597116963&affiliate_id=18397350825&sub_id=papelaria",
 "nome": "Mochila Cavalera Escolar Reforçada Trabalho Faculdade",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/7589bb670ec765cb0fb1bfe7b1ca791f",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F441234830%2F17164261901&affiliate_id=18397350825&sub_id=papelaria",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2027-01-01T01:00-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1616052629%2F58257205187&affiliate_id=18397350825&sub_id=papelaria",
+"nome": "Lapis para sobrancelha e gel com cor 2 em 1 SACE LADY À prova d'água e à prova de manchas",
+"preco": "58,99",
+"preco_de": "129,00",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820l6-mm02g17dy4g095",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1616052629%2F58257205187&affiliate_id=18397350825&sub_id=papelaria",
 "url_produto": "",
 "fb": false
 }
