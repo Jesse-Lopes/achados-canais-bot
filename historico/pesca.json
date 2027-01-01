@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-23T19:31-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F567374315%2F22894184919&affiliate_id=18397350825&sub_id=pesca",
-"nome": "Caixa de Pesca Balde Porta Isca com 45 Compartimentos Divisórios DYX0509-BKR - Daiyama",
-"preco": "99,90",
-"preco_de": "339,90",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-7ra1d-mbige1donwnuf9",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F567374315%2F22894184919&affiliate_id=18397350825&sub_id=pesca",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-23T20:00-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1932427736%2F58218893547&affiliate_id=18397350825&sub_id=pesca",
 "nome": "Barraca Camping JOYFOX Grande 290*250*158cm Automatica 5-8Pessoas Barraca de Acampamento Impermeavel",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdxx-lyxo13v0knru92",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1314243679%2F19199367591&affiliate_id=18397350825&sub_id=pesca",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2027-01-01T15:30-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1494184486%2F23198672165&affiliate_id=18397350825&sub_id=pesca",
+"nome": "Colchão Inflável Queen Casal Grosso Reforçado Antiderrapante com Bomba Elétrica Embutida",
+"preco": "349,00",
+"preco_de": "699,00",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820m2-mlhfjl0cln2fa4",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1494184486%2F23198672165&affiliate_id=18397350825&sub_id=pesca",
 "url_produto": "",
 "fb": false
 }
