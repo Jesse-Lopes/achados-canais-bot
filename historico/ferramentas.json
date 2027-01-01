@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-23T13:30-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F791248992%2F25891969877&affiliate_id=18397350825&sub_id=ferramentas",
-"nome": "Kit 4em1 Ferramentas Martelete Esmerilhadeira Lixadeira Parafusadeira Chave Impacto Bateria 68v Com Acessórios E Caixas",
-"preco": "929,99",
-"preco_de": "1.019,99",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m6qi06bhw6sn88",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F791248992%2F25891969877&affiliate_id=18397350825&sub_id=ferramentas",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-23T14:00-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1475272551%2F23694620621&affiliate_id=18397350825&sub_id=ferramentas",
 "nome": "Parafusadeira Sem Fio STANLEY FMHT66719-0 4V USB-C",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820ly-mwgmwtazt69u6b",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F482939517%2F58272240778&affiliate_id=18397350825&sub_id=ferramentas",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2027-01-01T03:30-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1162585947%2F23893334519&affiliate_id=18397350825&sub_id=ferramentas",
+"nome": "Adaptador Conector Cortador Parafusadeira De Folha Chapa Metal Corte",
+"preco": "42,99",
+"preco_de": "99,00",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-musk7lq201z539",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1162585947%2F23893334519&affiliate_id=18397350825&sub_id=ferramentas",
 "url_produto": "",
 "fb": false
 }

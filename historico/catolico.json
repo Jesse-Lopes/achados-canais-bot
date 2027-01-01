@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-22T20:00-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F400124163%2F50515901620&affiliate_id=18397350825&sub_id=catolico",
-"nome": "Neve Artificial Decorativa - Fina Ou Média - 50g ou 100g - 1 unidade | Decoração Natal, Árvore, Presépio",
-"preco": "43,90",
-"preco_de": "",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820lr-mt5bnbzwwcn80b",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F400124163%2F50515901620&affiliate_id=18397350825&sub_id=catolico",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-22T20:30-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F340468765%2F47362478987&affiliate_id=18397350825&sub_id=catolico",
 "nome": "Escapulário Prata 925 com Pedras Azul Bebê Elegante",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2pvu98e5o1x0a",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1349877431%2F20399558862&affiliate_id=18397350825&sub_id=catolico",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2027-01-01T03:30-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F393770812%2F58211773573&affiliate_id=18397350825&sub_id=catolico",
+"nome": "Chaveiro Dourado Divino Espirito Santo Lembrancinha Religioso",
+"preco": "12,90",
+"preco_de": "34,90",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-mrhjyrjymux01c",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F393770812%2F58211773573&affiliate_id=18397350825&sub_id=catolico",
 "url_produto": "",
 "fb": false
 }
