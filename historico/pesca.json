@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-23T17:00-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F889973435%2F22994067411&affiliate_id=18397350825&sub_id=pesca",
-"nome": "Cadeira de Rodas Dobrável Dellamed em Aço 120KG D400 T46 5591",
-"preco": "708,93",
-"preco_de": "2.000,00",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-7ratv-mak25weirdxt5d",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F889973435%2F22994067411&affiliate_id=18397350825&sub_id=pesca",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-23T17:31-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1687489154%2F58216207219&affiliate_id=18397350825&sub_id=pesca",
 "nome": "Saco de Dormir JOYFOX 2 Unidades com Zíper à Direita, Quente e Confortável para Camping, Trilha e Viagem",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mp3brse0onb53c",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1687489154%2F58208964401&affiliate_id=18397350825&sub_id=pesca",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2027-01-01T13:00-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1314243679%2F58204914016&affiliate_id=18397350825&sub_id=pesca",
+"nome": "Barraca para Camping Cherokee GT - Nautika",
+"preco": "599,90",
+"preco_de": "884,90",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-8261z-mkibdiwba6130d",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1314243679%2F58204914016&affiliate_id=18397350825&sub_id=pesca",
 "url_produto": "",
 "fb": false
 }
