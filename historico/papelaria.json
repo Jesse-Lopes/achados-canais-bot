@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-23T16:31-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F345061139%2F19599095071&affiliate_id=18397350825&sub_id=papelaria",
-"nome": "Kit Mochila Roxa Lancheira Térmica Estojo Infantil Rodinha Flamingo Lequeen",
-"preco": "499,90",
-"preco_de": "999,90",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mtg488nipxj5df",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F345061139%2F19599095071&affiliate_id=18397350825&sub_id=papelaria",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-23T17:00-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F436723291%2F29376851289&affiliate_id=18397350825&sub_id=papelaria",
 "nome": "Estojo Grande Escolar Decorado Ursinho Gatinha Estojo Kawai Fofo A prova D'agua",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820lr-mv6i3kxk8uf582",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1363037345%2F26997043632&affiliate_id=18397350825&sub_id=papelaria",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2027-01-01T11:30-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F952382205%2F22092847171&affiliate_id=18397350825&sub_id=papelaria",
+"nome": "Super Kit 40 Adesivos Cartela Anime Naruto Shippuden Uzumaki Personagem Caderno Notebook Bike Moto",
+"preco": "21,17",
+"preco_de": "24,90",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lrevg92o1ij10f",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F952382205%2F22092847171&affiliate_id=18397350825&sub_id=papelaria",
 "url_produto": "",
 "fb": false
 }

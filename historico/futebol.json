@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-23T13:00-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1614877278%2F45621670382&affiliate_id=18397350825&sub_id=futebol",
-"nome": "Chuteira Umbro Society UX Jr Infantil Juvenil Menino Sem Cadarço Original",
-"preco": "213,99",
-"preco_de": "279,99",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mvhdnp4g1iiq8a",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1614877278%2F45621670382&affiliate_id=18397350825&sub_id=futebol",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-23T13:30-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F325735487%2F14791755072&affiliate_id=18397350825&sub_id=futebol",
 "nome": "Bamoer Beads Pulseira De Bola De Futebol Esportivo De Prata 925 Sterling",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/5effe21b098b9b8627b0e44c8dd25d2d",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F429392805%2F20850366945&affiliate_id=18397350825&sub_id=futebol",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2027-01-01T11:30-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1303713519%2F58255344504&affiliate_id=18397350825&sub_id=futebol",
+"nome": "20 unidades baleiro / Tubete bola de futebol 50ml para lembrancinhas, festas de aniversário",
+"preco": "25,99",
+"preco_de": "",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-81zti-mktmmup9b6rm71",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1303713519%2F58255344504&affiliate_id=18397350825&sub_id=futebol",
 "url_produto": "",
 "fb": false
 }
