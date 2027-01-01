@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-22T15:00-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F654493409%2F18699887212&affiliate_id=18397350825&sub_id=catolico",
-"nome": "Imagem Nossa Senhora de Fatima com Pastorinho 21cm em Gesso Cru",
-"preco": "14,00",
-"preco_de": "17,00",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mesq71ek54w08d",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F654493409%2F18699887212&affiliate_id=18397350825&sub_id=catolico",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-22T15:30-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F381889720%2F49266781946&affiliate_id=18397350825&sub_id=catolico",
 "nome": "Adesivo vinil Medalha São Bento Caminhão Ônibus carro moto vidro parede porta",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820m7-muounahhmk1t2b",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1636568500%2F58271319661&affiliate_id=18397350825&sub_id=catolico",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2026-12-31T22:30-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F415685826%2F7089213697&affiliate_id=18397350825&sub_id=catolico",
+"nome": "Imagem Nossa Senhora Aparecida 20cm em Resina Terra Cota Oficial com Coroa",
+"preco": "98,90",
+"preco_de": "",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-mu21alfc9wcif7",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F415685826%2F7089213697&affiliate_id=18397350825&sub_id=catolico",
 "url_produto": "",
 "fb": false
 }
