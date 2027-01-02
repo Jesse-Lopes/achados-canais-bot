@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-24T11:30-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F735707447%2F41277145803&affiliate_id=18397350825&sub_id=papelaria",
-"nome": "Mochila Infantil Escolar Menina e Menino De Pinguim Animado",
-"preco": "33,90",
-"preco_de": "63,90",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mi2zrcgrlgxt8a",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F735707447%2F41277145803&affiliate_id=18397350825&sub_id=papelaria",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-24T12:00-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1462563752%2F18899612405&affiliate_id=18397350825&sub_id=papelaria",
 "nome": "Mochila Escolar Masculina de Rodinhas Sonic Azul",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-md4rlu5h8fsxd7",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1548029796%2F22198812861&affiliate_id=18397350825&sub_id=papelaria",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2027-01-02T07:00-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F323654528%2F22539220444&affiliate_id=18397350825&sub_id=papelaria",
+"nome": "KIT 3 Refil Compativel Caderno Inteligente Grande 200x275mm Refil Caderno de 11 Discos Furos 300fls",
+"preco": "59,90",
+"preco_de": "92,90",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-7qukw-lgld0rwk7d5255",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F323654528%2F22539220444&affiliate_id=18397350825&sub_id=papelaria",
 "url_produto": "",
 "fb": false
 }
