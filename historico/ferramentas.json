@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-24T15:00-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F397583038%2F9449571618&affiliate_id=18397350825&sub_id=ferramentas",
-"nome": "Jogo de Chaves de Fenda e Phillips Tramontina com 6 Peças 41110/506",
-"preco": "55,00",
-"preco_de": "",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8xkzyf4wc1u23",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F397583038%2F9449571618&affiliate_id=18397350825&sub_id=ferramentas",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-24T15:30-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1063151358%2F57163182469&affiliate_id=18397350825&sub_id=ferramentas",
 "nome": "Estante Metálica com 54 Gaveteiros Nº 5 Preta Organizador para Parafusos Ferramentas e Peças 160kg",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-8257w-mszp2loy69l43c",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1509845472%2F53117719735&affiliate_id=18397350825&sub_id=ferramentas",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2027-01-02T06:00-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F442506479%2F23598558345&affiliate_id=18397350825&sub_id=ferramentas",
+"nome": "Aplicador De Silicone Tubo Cola Selantes Pistola Manual Profissional Aço Carbono Hutz",
+"preco": "18,59",
+"preco_de": "41,31",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-7rauu-majtpi42yw7kf2",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F442506479%2F23598558345&affiliate_id=18397350825&sub_id=ferramentas",
 "url_produto": "",
 "fb": false
 }

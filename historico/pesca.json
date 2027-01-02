@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-24T10:00-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1932427736%2F58218879572&affiliate_id=18397350825&sub_id=pesca",
-"nome": "Kit Vara Pesca Carretilha Leve Rápida 1,80M 100g 20-50lb 2 Partes Para Iniciantes e Experientes JOYFOX",
-"preco": "179,00",
-"preco_de": "299,00",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-8258g-mti3dabw9t6s96",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1932427736%2F58218879572&affiliate_id=18397350825&sub_id=pesca",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-24T10:30-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F335160199%2F53402404651&affiliate_id=18397350825&sub_id=pesca",
 "nome": "Vara Para Pesqueiro Transformers Molinete 3 em 1 2,15m/2,45m/2,75m 20-60lbs 6 Partes - Tacom",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd6j-lwra30on3egke8",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F627750190%2F18897749701&affiliate_id=18397350825&sub_id=pesca",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2027-01-02T06:00-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1552226494%2F58211904874&affiliate_id=18397350825&sub_id=pesca",
+"nome": "Water Cooler ASRock Pro 360, ARGB, 360mm, Intel-AMD, PWM, Preto, 90-APRA36-BAAGA6",
+"preco": "504,99",
+"preco_de": "781,98",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-823p5-mp162sdia0oxfe",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1552226494%2F58211904874&affiliate_id=18397350825&sub_id=pesca",
 "url_produto": "",
 "fb": false
 }
