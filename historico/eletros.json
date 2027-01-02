@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-24T22:30-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1215229492%2F18998274045&affiliate_id=18397350825&sub_id=eletros",
-"nome": "Aspirador Robô Philco Função MOP Seco Antiqueda PASE10 Bivolt",
-"preco": "375,90",
-"preco_de": "",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-8259m-mgdqent8vjez9a",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1215229492%2F18998274045&affiliate_id=18397350825&sub_id=eletros",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-24T23:00-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F939334135%2F23997560971&affiliate_id=18397350825&sub_id=eletros",
 "nome": "Purificador De Água Vitale Branco Bica Móvel Lorenzetti Bebedouro Filtro Para Bancada Parede Água Natural",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd4s-lwft9ycidieze2",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1082747237%2F20097723808&affiliate_id=18397350825&sub_id=eletros",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2027-01-02T09:30-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1630032069%2F22094743184&affiliate_id=18397350825&sub_id=eletros",
+"nome": "Fogão a Gás de Piso 4 Bocas com Acendimento Automático Consul - CFO4NAR",
+"preco": "1.420,19",
+"preco_de": "",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-8224z-mhhl727s72f5ea",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1630032069%2F22094743184&affiliate_id=18397350825&sub_id=eletros",
 "url_produto": "",
 "fb": false
 }
