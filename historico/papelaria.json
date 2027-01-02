@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-24T06:30-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F441234830%2F21847805676&affiliate_id=18397350825&sub_id=papelaria",
-"nome": "Estojo Spector Duplo de Tecido De Grande Capacidade / Papelaria",
-"preco": "59,99",
-"preco_de": "79,90",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134201-22120-1s16m44on5kv2c",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F441234830%2F21847805676&affiliate_id=18397350825&sub_id=papelaria",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-24T07:00-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F356143297%2F47750966425&affiliate_id=18397350825&sub_id=papelaria",
 "nome": "Kit Lápis de Cor 12 Cores Fini Leo&Leo Leonora - 10329",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjfm77mu88oz1a",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F436723291%2F24593875167&affiliate_id=18397350825&sub_id=papelaria",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2027-01-02T02:00-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F378521219%2F18098967394&affiliate_id=18397350825&sub_id=papelaria",
+"nome": "Estojo Aquarela Giotto Em Pastilha Mini 24 Cores 23mm Escolar + 1 Pincel",
+"preco": "39,99",
+"preco_de": "",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lz0zs0pwmasl62",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F378521219%2F18098967394&affiliate_id=18397350825&sub_id=papelaria",
 "url_produto": "",
 "fb": false
 }
