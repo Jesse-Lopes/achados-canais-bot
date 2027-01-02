@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-23T19:30-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F400905650%2F23597497241&affiliate_id=18397350825&sub_id=gospel",
-"nome": "Bíblia Botão de Rosa | ARC | Letra Grande | Capa Dura | Harpa Avivada e Corinhos",
-"preco": "32,90",
-"preco_de": "",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-823oz-mp16iec7277le9",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F400905650%2F23597497241&affiliate_id=18397350825&sub_id=gospel",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-23T20:00-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F400905650%2F29830439516&affiliate_id=18397350825&sub_id=gospel",
 "nome": "Bíblia Sagrada | NTLH | Rosetan | Capa Dura",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-7qve1-lgw5s5ty6nf0a9",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F373289765%2F22191238740&affiliate_id=18397350825&sub_id=gospel",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2027-01-01T21:30-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F373289765%2F15282775460&affiliate_id=18397350825&sub_id=gospel",
+"nome": "Bíblia De Estudo Joyce Meyer | NVI | Letra Média | Azul Tifany",
+"preco": "149,90",
+"preco_de": "169,90",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/27faa154bf813455cb0b1c1f98e92e17",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F373289765%2F15282775460&affiliate_id=18397350825&sub_id=gospel",
 "url_produto": "",
 "fb": false
 }
