@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-24T13:01-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F335244857%2F29080427058&affiliate_id=18397350825&sub_id=ferramentas",
-"nome": "Parafusadeira A Bateria 3,6V  Ideal para Pequenos Reparos Domésticos WS2001 - Wesco",
-"preco": "172,90",
-"preco_de": "233,00",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-mt5ee7i0su8658",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F335244857%2F29080427058&affiliate_id=18397350825&sub_id=ferramentas",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-24T13:30-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1655406395%2F58207505641&affiliate_id=18397350825&sub_id=ferramentas",
 "nome": "Jogo 10 Bits Ponteira Phillips Imantada Antiderrapante para Furadeira Parafusadeira LWJ-2234",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820lw-ms6358ktzf2f19",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F988566789%2F53714653151&affiliate_id=18397350825&sub_id=ferramentas",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2027-01-02T04:00-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1350083755%2F22694464183&affiliate_id=18397350825&sub_id=ferramentas",
+"nome": "Kit De 12pçs Pontas Bits Soquetes Tipo Cachimbo Magnéticos 8-1/4mm Em Aço P/ Parafusadeira Ferramenta Profissional",
+"preco": "41,99",
+"preco_de": "97,76",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfav9xe5c2di9a",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1350083755%2F22694464183&affiliate_id=18397350825&sub_id=ferramentas",
 "url_produto": "",
 "fb": false
 }
