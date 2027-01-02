@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-24T02:00-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F899352264%2F21697926430&affiliate_id=18397350825&sub_id=papelaria",
-"nome": "Estojo Duplo Escolar Infantil Menino Spider Aranha 2 Divisórias Reforçado 2027",
-"preco": "32,90",
-"preco_de": "74,90",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m17qqxk5ssxf4d",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F899352264%2F21697926430&affiliate_id=18397350825&sub_id=papelaria",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-24T02:31-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F441209003%2F15638543182&affiliate_id=18397350825&sub_id=papelaria",
 "nome": "Mochila Escolar Juvenil Reforçada Espaçosa Cat Teen Original Yupe",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/sg-11134201-824j4-meeptcm7x0jo2d",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F479054821%2F16773914598&affiliate_id=18397350825&sub_id=papelaria",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2027-01-01T21:01-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F390780728%2F22598924604&affiliate_id=18397350825&sub_id=papelaria",
+"nome": "Refil Fichário Colegial Caderno Argolado Alice no País das Maravilhas 80 Folhas 17,9x24,1cm - Animativa",
+"preco": "25,50",
+"preco_de": "",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-muc0do461b0i7a",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F390780728%2F22598924604&affiliate_id=18397350825&sub_id=papelaria",
 "url_produto": "",
 "fb": false
 }
