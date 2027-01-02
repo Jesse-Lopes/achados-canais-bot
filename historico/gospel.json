@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-23T20:00-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F400905650%2F29830439516&affiliate_id=18397350825&sub_id=gospel",
-"nome": "Bíblia Sagrada | NTLH | Rosetan | Capa Dura",
-"preco": "36,02",
-"preco_de": "",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd42-m7miiovbbm2g20",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F400905650%2F29830439516&affiliate_id=18397350825&sub_id=gospel",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-23T20:30-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F380531074%2F20697634264&affiliate_id=18397350825&sub_id=gospel",
 "nome": "Bíblia Sagrada ACF Leão Alteza Capa Dura",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/27faa154bf813455cb0b1c1f98e92e17",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F373289765%2F15282775460&affiliate_id=18397350825&sub_id=gospel",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2027-01-01T22:00-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F380531074%2F53067967190&affiliate_id=18397350825&sub_id=gospel",
+"nome": "Devocional Mulheres 2027 | Capa Dura | 365 dias | Viviane Martinello",
+"preco": "75,03",
+"preco_de": "",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820lp-mt84g43nsmiq02",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F380531074%2F53067967190&affiliate_id=18397350825&sub_id=gospel",
 "url_produto": "",
 "fb": false
 }
