@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-24T09:00-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F951290141%2F23893123915&affiliate_id=18397350825&sub_id=ferramentas",
-"nome": "Jogo de Ferramentas Com Maleta 129 Peças Chaves Martelo Bits Sparta",
-"preco": "66,90",
-"preco_de": "139,99",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-824g6-mpm73nup416o49",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F951290141%2F23893123915&affiliate_id=18397350825&sub_id=ferramentas",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-24T09:30-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F356560587%2F23693060875&affiliate_id=18397350825&sub_id=ferramentas",
 "nome": "Lixadeira Politriz Polidor E Esmerilhadeira Angular 1050w Multifunções 6 Velocidades Com Acessorios",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820ly-mw6ujqwlkz5v0f",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F482939517%2F22195411970&affiliate_id=18397350825&sub_id=ferramentas",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2027-01-02T00:00-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1137412789%2F58269192833&affiliate_id=18397350825&sub_id=ferramentas",
+"nome": "Alicate Multifuncional Decapador Crimpador Eletricista Descascador de Fios Aço Inoxidável",
+"preco": "39,90",
+"preco_de": "80,00",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-8258s-mto8kco5do1xfd",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1137412789%2F58269192833&affiliate_id=18397350825&sub_id=ferramentas",
 "url_produto": "",
 "fb": false
 }
