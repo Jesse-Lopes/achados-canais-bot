@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-24T05:00-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1232299933%2F56111179806&affiliate_id=18397350825&sub_id=pesca",
-"nome": "Cooler Fan 120mm RGB 45 CFM Ventoinha Silenciosa PC Gamer 12V",
-"preco": "19,96",
-"preco_de": "48,00",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820m7-mopujqik3k00ef",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1232299933%2F56111179806&affiliate_id=18397350825&sub_id=pesca",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-24T05:30-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F408128510%2F18296996254&affiliate_id=18397350825&sub_id=pesca",
 "nome": "Caixa De Ferramentas Grande Reforçada Maleta Tática Com Fecho Metal 18.3\" Pesca Camping Profissional",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-moa6inwki9dxb4",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F320275364%2F49360610453&affiliate_id=18397350825&sub_id=pesca",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2027-01-02T01:00-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F357239640%2F18622487850&affiliate_id=18397350825&sub_id=pesca",
+"nome": "Colchão Inflável de Solteiro 185 X 76 CM BEL c/ Inflador Elétrico",
+"preco": "154,90",
+"preco_de": "171,90",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/5c1857db65c902e9364e7a970c168053",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F357239640%2F18622487850&affiliate_id=18397350825&sub_id=pesca",
 "url_produto": "",
 "fb": false
 }
