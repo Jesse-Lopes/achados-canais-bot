@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-23T22:00-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1031603159%2F23597584766&affiliate_id=18397350825&sub_id=catolico",
-"nome": "Terço Pulseira Nossa Senhora Aparecida de Cristal/Para Pulso/Preto/Rosa/Transparente",
-"preco": "18,81",
-"preco_de": "20,90",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lweclu2j2cad26",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1031603159%2F23597584766&affiliate_id=18397350825&sub_id=catolico",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-23T22:30-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F373289765%2F23898213256&affiliate_id=18397350825&sub_id=catolico",
 "nome": "Bíblia Sagrada Católica | NTLH | Letra Grande | Leitura Perfeita | Molduras | Couro Marrom",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-820lq-mu2optuejke857",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F300692985%2F52818932338&affiliate_id=18397350825&sub_id=catolico",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2027-01-02T05:00-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F328147687%2F17555391974&affiliate_id=18397350825&sub_id=catolico",
+"nome": "Escapulário medalha Nossa Senhora Aparecida 60cm",
+"preco": "159,00",
+"preco_de": "299,99",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd5o-lvkf0yc5ny7wf6",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F328147687%2F17555391974&affiliate_id=18397350825&sub_id=catolico",
 "url_produto": "",
 "fb": false
 }
