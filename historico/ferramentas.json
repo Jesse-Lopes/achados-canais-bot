@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-24T08:30-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1655406395%2F58257460231&affiliate_id=18397350825&sub_id=ferramentas",
-"nome": "Nível Laser Profissional Trena Tripé Horizontal Vertical Nivelador a laser",
-"preco": "29,88",
-"preco_de": "90,00",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/br-11134207-820lr-mnn7428ecl4w8e",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1655406395%2F58257460231&affiliate_id=18397350825&sub_id=ferramentas",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-24T09:00-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F951290141%2F23893123915&affiliate_id=18397350825&sub_id=ferramentas",
 "nome": "Jogo de Ferramentas Com Maleta 129 Peças Chaves Martelo Bits Sparta",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbiii6xr496g24",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F418205294%2F21999834442&affiliate_id=18397350825&sub_id=ferramentas",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2027-01-01T23:30-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F482939517%2F22195411970&affiliate_id=18397350825&sub_id=ferramentas",
+"nome": "Kit Alicate Rebitador de Rosca M3 a M12 com Alavanca 90 Porcas Rebite e Maleta",
+"preco": "165,99",
+"preco_de": "351,98",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-820ly-mw6ujqwlkz5v0f",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F482939517%2F22195411970&affiliate_id=18397350825&sub_id=ferramentas",
 "url_produto": "",
 "fb": false
 }

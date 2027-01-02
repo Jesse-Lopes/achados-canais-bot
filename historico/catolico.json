@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-23T16:30-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1842137843%2F44870074571&affiliate_id=18397350825&sub_id=catolico",
-"nome": "MAIKAO Bethlehem Star LED Pendurado Na Parede Decoração De Presépio De Natal Luz Quente br",
-"preco": "62,22",
-"preco_de": "104,38",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mv5nrp15nsau4f",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1842137843%2F44870074571&affiliate_id=18397350825&sub_id=catolico",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-23T17:00-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1767629666%2F58267679419&affiliate_id=18397350825&sub_id=catolico",
 "nome": "Escapulário Católico Aço Inox 60cm Nossa Senhora Masculino Feminino Não Escurece",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m4nf9lz64l6d98",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1106841742%2F19198015695&affiliate_id=18397350825&sub_id=catolico",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2027-01-01T23:30-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F694042773%2F23897090351&affiliate_id=18397350825&sub_id=catolico",
+"nome": "Casinha de Madeira 35cm para Presépio de Natal Manjedoura Pequena Decorativa Rústica Pinus",
+"preco": "89,90",
+"preco_de": "",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/br-11134207-81zts-mktmsod4hssg9d",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F694042773%2F23897090351&affiliate_id=18397350825&sub_id=catolico",
 "url_produto": "",
 "fb": false
 }
