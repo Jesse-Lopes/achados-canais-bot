@@ -1,17 +1,5 @@
 [
 {
-"ts": "2026-12-24T07:00-03:00",
-"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F356143297%2F47750966425&affiliate_id=18397350825&sub_id=papelaria",
-"nome": "Kit Lápis de Cor 12 Cores Fini Leo&Leo Leonora - 10329",
-"preco": "41,00",
-"preco_de": "45,87",
-"cupom": "",
-"imagem": "https://cf.shopee.com.br/file/sg-11134201-821ek-mgqo9f51b7k8f0",
-"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F356143297%2F47750966425&affiliate_id=18397350825&sub_id=papelaria",
-"url_produto": "",
-"fb": false
-},
-{
 "ts": "2026-12-24T07:30-03:00",
 "item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F899352264%2F20797493742&affiliate_id=18397350825&sub_id=papelaria",
 "nome": "Mochila Infantil Menina Rodinha Escolar Unicórnio Com Chifre 3D e Lancheira Térmica e Estojo",
@@ -4796,6 +4784,18 @@
 "cupom": "",
 "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lz0zs0pwmasl62",
 "link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F378521219%2F18098967394&affiliate_id=18397350825&sub_id=papelaria",
+"url_produto": "",
+"fb": false
+},
+{
+"ts": "2027-01-02T02:30-03:00",
+"item_id": "csv:https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F346271016%2F49767665298&affiliate_id=18397350825&sub_id=papelaria",
+"nome": "Mochila Porco Espinho Elefante Jacaré Resistente Menino Leve Escolar Passeio Viagem",
+"preco": "94,90",
+"preco_de": "149,90",
+"cupom": "",
+"imagem": "https://cf.shopee.com.br/file/sg-11134201-825a2-mswybi0iqghzc2",
+"link_tg": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F346271016%2F49767665298&affiliate_id=18397350825&sub_id=papelaria",
 "url_produto": "",
 "fb": false
 }
